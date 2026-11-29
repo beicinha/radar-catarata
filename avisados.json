@@ -609,8 +609,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-11-28T19:14:28.218330-03:00",
-      "tentativas": 14,
+      "ultima_tentativa": "2026-11-29T00:16:28.319870-03:00",
+      "tentativas": 15,
       "aceitas": 0
     }
   },
@@ -623,8 +623,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-11-28T19:14:28.218330-03:00",
-      "tentativas": 13,
+      "ultima_tentativa": "2026-11-29T00:16:28.319870-03:00",
+      "tentativas": 14,
       "aceitas": 0
     }
   },
@@ -693,8 +693,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-11-28T19:14:28.218330-03:00",
-      "tentativas": 7,
+      "ultima_tentativa": "2026-11-29T00:16:28.319870-03:00",
+      "tentativas": 8,
       "aceitas": 0
     }
   },
@@ -707,8 +707,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-11-28T19:14:28.218330-03:00",
-      "tentativas": 6,
+      "ultima_tentativa": "2026-11-29T00:16:28.319870-03:00",
+      "tentativas": 7,
       "aceitas": 0
     }
   },
@@ -716,6 +716,20 @@
     "email": {
       "status": "enviado",
       "ultima_tentativa": "2026-11-27T13:11:53.720187-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "dou:https://data.queridodiario.ok.org.br/3170107/2026-11-27/c4188fb29f0d32d534bfacdacda4bf103b75489f.pdf": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-11-29T00:16:28.319870-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    },
+    "whatsapp": {
+      "status": "resposta_desconhecida",
+      "ultima_tentativa": "2026-11-29T00:16:28.319870-03:00",
       "tentativas": 1,
       "aceitas": 0
     }
