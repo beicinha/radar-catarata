@@ -291,6 +291,8 @@ input[type=range]{width:100%;accent-color:var(--accent)}
           <option value="prazo">Prazo mais próximo</option>
           <option value="faco">Maior valor por catarata</option>
           <option value="dist">Mais perto</option>
+          <option value="hab">Mais habitantes</option>
+          <option value="habmenos">Menos habitantes</option>
           <option value="total">Maior valor total</option>
           <option value="vig">Vigência mais próxima</option>
         </select>
@@ -422,7 +424,9 @@ function ordenar(r,o){
     prazo:(a,b)=>enc(a)-enc(b),
     faco:(a,b)=>((b.faco&&b.faco.valor)||0)-((a.faco&&a.faco.valor)||0),
     dist:(a,b)=>(a.dist_km??9e9)-(b.dist_km??9e9),
-    total:(a,b)=>(b.valor_total||0)-(a.valor_total||0)}[o]);
+    total:(a,b)=>(b.valor_total||0)-(a.valor_total||0),
+    hab:(a,b)=>(b.habitantes||0)-(a.habitantes||0),
+    habmenos:(a,b)=>(a.habitantes??9e9)-(b.habitantes??9e9)}[o]);
 }
 
 /* ---------- Barra lateral ---------- */
