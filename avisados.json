@@ -609,8 +609,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-11-30T08:22:58.028072-03:00",
-      "tentativas": 19,
+      "ultima_tentativa": "2026-11-30T21:37:40.422951-03:00",
+      "tentativas": 20,
       "aceitas": 0
     }
   },
@@ -623,8 +623,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-11-30T08:22:58.028072-03:00",
-      "tentativas": 18,
+      "ultima_tentativa": "2026-11-30T21:37:40.422951-03:00",
+      "tentativas": 19,
       "aceitas": 0
     }
   },
@@ -693,8 +693,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-11-30T08:22:58.028072-03:00",
-      "tentativas": 12,
+      "ultima_tentativa": "2026-11-30T21:37:40.422951-03:00",
+      "tentativas": 13,
       "aceitas": 0
     }
   },
@@ -729,8 +729,38 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-11-30T08:22:58.028072-03:00",
-      "tentativas": 5,
+      "ultima_tentativa": "2026-11-30T21:37:40.422951-03:00",
+      "tentativas": 6,
+      "aceitas": 0
+    }
+  },
+  "pncp:11324516000108/2026/127": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-11-30T21:37:40.422951-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    },
+    "whatsapp": {
+      "status": "resposta_desconhecida",
+      "ultima_tentativa": "2026-11-30T21:37:40.422951-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "pncp:18338202000103/2026/82": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-11-30T21:37:40.422951-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "pncp:11472134000121/2026/38": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-11-30T21:37:40.422951-03:00",
+      "tentativas": 1,
       "aceitas": 0
     }
   }
