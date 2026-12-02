@@ -609,8 +609,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-01T10:16:34.375845-03:00",
-      "tentativas": 21,
+      "ultima_tentativa": "2026-12-02T09:18:43.980724-03:00",
+      "tentativas": 22,
       "aceitas": 0
     }
   },
@@ -623,8 +623,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-01T10:16:34.375845-03:00",
-      "tentativas": 20,
+      "ultima_tentativa": "2026-12-02T09:18:43.980724-03:00",
+      "tentativas": 21,
       "aceitas": 0
     }
   },
@@ -693,8 +693,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-01T10:16:34.375845-03:00",
-      "tentativas": 14,
+      "ultima_tentativa": "2026-12-02T09:18:43.980724-03:00",
+      "tentativas": 15,
       "aceitas": 0
     }
   },
@@ -729,8 +729,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-01T10:16:34.375845-03:00",
-      "tentativas": 7,
+      "ultima_tentativa": "2026-12-02T09:18:43.980724-03:00",
+      "tentativas": 8,
       "aceitas": 0
     }
   },
@@ -743,8 +743,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-01T10:16:34.375845-03:00",
-      "tentativas": 2,
+      "ultima_tentativa": "2026-12-02T09:18:43.980724-03:00",
+      "tentativas": 3,
       "aceitas": 0
     }
   },
@@ -776,6 +776,46 @@
     "email": {
       "status": "enviado",
       "ultima_tentativa": "2026-12-01T10:16:34.375845-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "pncp:12775279000164/2026/12": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-02T09:18:43.980724-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "dou:https://www.diariomunicipal.com.br/amupe/materia/B6007802": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-02T09:18:43.980724-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "dou:https://www.diariomunicipal.com.br/famep/materia/8083A478": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-02T09:18:43.980724-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "dou:https://www.diariomunicipal.com.br/famep/materia/DC1689C1": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-02T09:18:43.980724-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "priv:lista:df0c2ee81255451d": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-02T09:18:43.980724-03:00",
       "tentativas": 1,
       "aceitas": 0
     }
