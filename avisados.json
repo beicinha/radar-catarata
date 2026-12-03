@@ -609,8 +609,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-02T09:18:43.980724-03:00",
-      "tentativas": 22,
+      "ultima_tentativa": "2026-12-03T11:39:49.803744-03:00",
+      "tentativas": 23,
       "aceitas": 0
     }
   },
@@ -623,8 +623,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-02T09:18:43.980724-03:00",
-      "tentativas": 21,
+      "ultima_tentativa": "2026-12-03T11:39:49.803744-03:00",
+      "tentativas": 22,
       "aceitas": 0
     }
   },
@@ -729,8 +729,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-02T09:18:43.980724-03:00",
-      "tentativas": 8,
+      "ultima_tentativa": "2026-12-03T11:39:49.803744-03:00",
+      "tentativas": 9,
       "aceitas": 0
     }
   },
@@ -743,8 +743,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-02T09:18:43.980724-03:00",
-      "tentativas": 3,
+      "ultima_tentativa": "2026-12-03T11:39:49.803744-03:00",
+      "tentativas": 4,
       "aceitas": 0
     }
   },
@@ -816,6 +816,44 @@
     "email": {
       "status": "enviado",
       "ultima_tentativa": "2026-12-02T09:18:43.980724-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "pncp:13173908000149/2026/6": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-03T11:39:49.803744-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    },
+    "whatsapp": {
+      "status": "resposta_desconhecida",
+      "ultima_tentativa": "2026-12-03T11:39:49.803744-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "dou:https://www.diariomunicipal.com.br/amm-mg/materia/959C82EC": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-03T11:39:49.803744-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "priv:pcp:527778": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-03T11:39:49.803744-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "priv:pcp:527765": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-03T11:39:49.803744-03:00",
       "tentativas": 1,
       "aceitas": 0
     }
