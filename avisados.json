@@ -609,8 +609,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-03T11:39:49.803744-03:00",
-      "tentativas": 23,
+      "ultima_tentativa": "2026-12-04T06:14:49.774121-03:00",
+      "tentativas": 24,
       "aceitas": 0
     }
   },
@@ -623,8 +623,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-03T11:39:49.803744-03:00",
-      "tentativas": 22,
+      "ultima_tentativa": "2026-12-04T06:14:49.774121-03:00",
+      "tentativas": 23,
       "aceitas": 0
     }
   },
@@ -729,8 +729,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-03T11:39:49.803744-03:00",
-      "tentativas": 9,
+      "ultima_tentativa": "2026-12-04T06:14:49.774121-03:00",
+      "tentativas": 10,
       "aceitas": 0
     }
   },
@@ -743,8 +743,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-03T11:39:49.803744-03:00",
-      "tentativas": 4,
+      "ultima_tentativa": "2026-12-04T06:14:49.774121-03:00",
+      "tentativas": 5,
       "aceitas": 0
     }
   },
@@ -829,8 +829,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-03T11:39:49.803744-03:00",
-      "tentativas": 1,
+      "ultima_tentativa": "2026-12-04T06:14:49.774121-03:00",
+      "tentativas": 2,
       "aceitas": 0
     }
   },
@@ -854,6 +854,22 @@
     "email": {
       "status": "enviado",
       "ultima_tentativa": "2026-12-03T11:39:49.803744-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "pncp:01203485000183/2026/134": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-04T06:14:49.774121-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "pncp:10572048001523/2027/6": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-04T06:14:49.774121-03:00",
       "tentativas": 1,
       "aceitas": 0
     }
