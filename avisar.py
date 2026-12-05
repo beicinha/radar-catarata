@@ -110,6 +110,19 @@ def interpretar_whatsapp(resposta):
     return "resposta_desconhecida"
 
 
+def resumo_seguro(resposta, fone, chave):
+    # Repositório público: remover chave, telefone, URLs e números longos antes de mostrar.
+    t = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", resposta)
+    t = re.sub(r"<[^>]+>", " ", t)
+    for segredo in (chave, fone):
+        if segredo:
+            t = t.replace(segredo, "[oculto]")
+    t = re.sub(r"https?://\S+", "[url]", t)
+    t = re.sub(r"(?i)apikey\S*", "apikey=[oculto]", t)
+    t = re.sub(r"\+?\d[\d\s().-]{5,}\d", "[número]", t)
+    return re.sub(r"\s+", " ", t).strip()[:300]
+
+
 def enviar_whatsapp(texto):
     fone = re.sub(r"\D", "", os.environ.get("CALLMEBOT_PHONE", ""))
     chave = os.environ.get("CALLMEBOT_APIKEY", "").strip()
@@ -121,7 +134,11 @@ def enviar_whatsapp(texto):
         {"phone": "+" + fone, "text": texto, "apikey": chave})
     try:
         with urllib.request.urlopen(url, timeout=45) as resposta:
-            return interpretar_whatsapp(resposta.read(65536).decode("utf-8", "replace"))
+            bruto = resposta.read(65536).decode("utf-8", "replace")
+            status = interpretar_whatsapp(bruto)
+            if status == "resposta_desconhecida":
+                print("whatsapp: trecho da resposta (sem telefone/chave): " + resumo_seguro(bruto, fone, chave))
+            return status
     except urllib.error.HTTPError as erro:
         # A exceção pode incluir a URL com a chave. Mostrar só o código HTTP.
         return f"http_{erro.code}"
