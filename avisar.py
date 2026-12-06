@@ -120,7 +120,10 @@ def resumo_seguro(resposta, fone, chave):
     t = re.sub(r"https?://\S+", "[url]", t)
     t = re.sub(r"(?i)apikey\S*", "apikey=[oculto]", t)
     t = re.sub(r"\+?\d[\d\s().-]{5,}\d", "[número]", t)
-    return re.sub(r"\s+", " ", t).strip()[:300]
+    t = re.sub(r"\s+", " ", t).strip()
+    # O serviço repete o texto enviado; o motivo vem depois dele.
+    t = re.sub(r"(?is)Text to send:.*?(?=(APIKey|Message|Error|Your|The|Please|Bloqu|Limit)\b|$)", "Text to send: [texto] ", t)
+    return t[-300:]
 
 
 def enviar_whatsapp(texto):
