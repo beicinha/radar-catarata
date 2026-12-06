@@ -1,5 +1,6 @@
 <meta charset="utf-8">
 <title>Radar Catarata</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -60,61 +61,74 @@ button{font:inherit;color:inherit}
 .main{min-width:0;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:22px 48px}
 .main-in{max-width:980px;margin:0 auto}
 .topo{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between}
+.topo>div{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;min-width:0}
+.topo>div>p{flex-basis:100%}
+.btn-menu.btn{padding:6px 10px}
 .topo h1{font-family:var(--f-display);font-weight:700;font-size:clamp(22px,3vw,30px);letter-spacing:-.015em;margin:0;line-height:1.1}
-.topo p{margin:4px 0 0;color:var(--muted);font-size:13.5px}
+.topo p{margin:4px 0 0;color:var(--muted);font-size:13px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer;max-width:760px}
+.topo p.aberto{-webkit-line-clamp:unset}
+.topo p b{color:var(--ink);font-weight:600}
 .ferr{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:16px}
 .ferr input[type=search]{flex:1 1 240px;min-width:0;font:inherit;font-size:14px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 12px}
 .ferr select{font:inherit;font-size:14px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 10px}
 .btn{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:9px 14px;cursor:pointer;font-size:14px;font-weight:500;display:inline-flex;gap:8px;align-items:center}
 .btn .n{background:var(--accent);color:var(--on-accent);border-radius:999px;font-size:11px;padding:1px 7px;font-family:var(--f-mono)}
 .btn-menu{display:none}
+.modo{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.modo button{border:none;background:none;padding:9px 12px;font-size:13.5px;cursor:pointer;color:var(--muted)}
+.modo button[aria-pressed="true"]{background:var(--surface-2);color:var(--ink);font-weight:600}
+.modo[hidden]{display:none}
 .ativos{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .ativos:empty{display:none}
 .ativo{font-size:12px;background:var(--accent-soft);color:var(--accent);border:none;border-radius:999px;padding:4px 10px;cursor:pointer}
 .ativo::after{content:" ×";font-weight:600}
 
 /* Cartões de edital */
-.atalhos{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.atalho{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer}
+.atalhos{display:flex;gap:6px;margin-top:12px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent);mask-image:linear-gradient(90deg,#000 92%,transparent)}
+.atalhos::-webkit-scrollbar{display:none}
+.atalho{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 11px;font-size:12.5px;cursor:pointer;white-space:nowrap;flex:none}
+.atalhos .fim{flex:none;width:24px}
 .atalho[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.eds{display:grid;gap:12px;margin-top:14px}
-.ed{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;gap:12px;cursor:pointer;transition:border-color .15s,box-shadow .15s;position:relative}
+.eds{display:grid;gap:10px;margin-top:12px}
+.ed{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px 12px 18px;display:grid;gap:8px;cursor:pointer;transition:border-color .15s,box-shadow .15s;position:relative}
 .ed:hover{border-color:var(--accent);box-shadow:var(--shadow)}
 .ed.descartado{opacity:.5}
-.ed::before{content:"";position:absolute;left:0;top:16px;bottom:16px;width:4px;border-radius:0 4px 4px 0;background:var(--muted)}
+.ed::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:4px;border-radius:0 4px 4px 0;background:var(--muted)}
 .ed[data-sit="aberto"]::before{background:var(--ok)} .ed[data-sit="vencedor"]::before{background:var(--warn)}
 .ed[data-sit="diario"]::before{background:var(--dia)} .ed[data-sit="oss"]::before{background:var(--oss)} .ed[data-sit="privada"]::before{background:var(--priv)} .ed[data-sit="mapa"]::before{background:var(--map)}
 .ed-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;align-items:flex-start}
 .ed-loc{min-width:0}
-.ed-loc b{font-family:var(--f-display);font-weight:650;font-size:20px;letter-spacing:-.01em;line-height:1.15}
+.ed-loc b{font-family:var(--f-display);font-weight:650;font-size:18px;letter-spacing:-.01em;line-height:1.15}
 .ed-loc .uf{font-family:var(--f-mono);font-size:12.5px;color:var(--muted);margin-left:6px}
-.ed-org{font-size:13px;color:var(--muted);margin-top:2px;overflow-wrap:anywhere}
+.ed-org{font-size:12.5px;color:var(--muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ed-pills{display:flex;flex-wrap:wrap;gap:6px}
-.fatos{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
-.fato{background:var(--surface-2);border-radius:10px;padding:10px 12px;min-width:0}
-.fato .k{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.fato .v{font-family:var(--f-mono);font-size:16px;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
-.fato .s{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.fato.dest .v{color:var(--ok);font-weight:500}
-.fato.urg .v{color:var(--bad)}
-.ed-obj{margin:0;font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.fl{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13.5px;align-items:baseline}
+.fl .f{white-space:nowrap;color:var(--muted)}
+.fl .f i{font-style:normal;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;margin-right:6px;opacity:.8}
+.fl .f b{font-family:var(--f-mono);font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums}
+.fl .f.dest b{color:var(--ok)}
+.fl .f.urg b{color:var(--bad)}
+.ed-obj{margin:0;font-size:13px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
 .ed-venc{font-size:13px;color:var(--warn);overflow-wrap:anywhere}
-.ed-acoes{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.ed-acoes a,.ed-acoes button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:9px;padding:7px 12px;font-size:13.5px;font-weight:500;text-decoration:none;cursor:pointer}
+.ed-acoes{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:2px}
+.ed-acoes a,.ed-acoes button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:5px 11px;font-size:13px;font-weight:500;text-decoration:none;cursor:pointer}
+.ed-acoes .leve{border-color:transparent;background:none;color:var(--muted)}
+.ed-acoes .leve:hover{color:var(--ink)}
 .ed-acoes a.pri{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .ed-acoes button[aria-pressed="true"]{background:var(--gold-soft);border-color:var(--gold);color:var(--gold)}
 .ed-acoes .dir{margin-left:auto}
-@media (max-width:700px){.fatos{grid-template-columns:repeat(2,minmax(0,1fr))} .ed-acoes .dir{margin-left:0}}
+@media (max-width:700px){.ed-acoes .dir{margin-left:0}}
 
 /* Requisitos rápidos */
-.req{display:grid;gap:6px;border-top:1px dashed var(--line);padding-top:10px}
+.req{display:flex;flex-wrap:wrap;gap:5px;align-items:center;border-top:1px dashed var(--line);padding-top:8px;font-size:12.5px}
+.req-k{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 2px 0 6px}
 .req-l{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12.5px}
 .req-l > b{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;min-width:96px}
-.tag{border-radius:7px;padding:3px 8px;font-size:12.5px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line)}
+.tag{border-radius:7px;padding:2px 8px;font-size:12px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line)}
 .tag.es{background:var(--accent-soft);border-color:transparent;color:var(--accent)}
 .tag.of{background:var(--ok-soft);border-color:transparent;color:var(--ok)}
 .tag.forte{background:var(--warn-soft);border-color:transparent;color:var(--warn);font-weight:600}
-.veredito{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;border-radius:8px;padding:4px 10px}
+.veredito{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;border-radius:7px;padding:2px 9px}
 .veredito.bom{background:var(--ok-soft);color:var(--ok)}
 .veredito.atn{background:var(--warn-soft);color:var(--warn)}
 .veredito.neu{background:var(--surface-2);color:var(--muted)}
@@ -196,7 +210,7 @@ input[type=range]{width:100%;accent-color:var(--accent)}
 .btn.pri{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 
 .badges{display:flex;flex-wrap:wrap;gap:6px}
-.pill{font-size:10.5px;font-weight:600;letter-spacing:.05em;border-radius:999px;padding:3px 9px;text-transform:uppercase;white-space:nowrap}
+.pill{font-size:11.5px;font-weight:600;border-radius:999px;padding:2px 9px;white-space:nowrap}
 .p-ok{background:var(--ok-soft);color:var(--ok)} .p-warn{background:var(--warn-soft);color:var(--warn)} .p-dia{background:var(--dia-soft);color:var(--dia)} .p-oss{background:var(--oss-soft);color:var(--oss)} .p-priv{background:var(--priv-soft);color:var(--priv)} .p-map{background:var(--map-soft);color:var(--map)}
 .p-acc{background:var(--accent-soft);color:var(--accent)} .p-gold{background:var(--gold-soft);color:var(--gold)} .p-bad{background:var(--bad-soft);color:var(--bad)}
 .destaque{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
@@ -230,7 +244,12 @@ input[type=range]{width:100%;accent-color:var(--accent)}
   .resumo{grid-template-columns:repeat(2,minmax(0,1fr))}
   .paineis{grid-template-columns:minmax(0,1fr)}
 }
+.eds>.ed,.ed>*{min-width:0}
 @media (max-width:600px){
+  .ferr input[type=search]{flex:1 1 100%}
+  .ferr select{flex:1 1 0;min-width:0}
+  .modo button{padding:9px 10px}
+  .ed{padding:12px 12px 10px 15px}
   .cab{display:none}
   .row{grid-template-columns:10px minmax(0,1fr) auto;grid-template-areas:"st tit est" "st inf inf";row-gap:6px}
   .row .st{grid-area:st;align-self:start;margin-top:6px}
@@ -251,7 +270,8 @@ input[type=range]{width:100%;accent-color:var(--accent)}
   @keyframes gavetaE{from{transform:translateX(-30px);opacity:.6}to{transform:none;opacity:1}}
 }
 @media (prefers-reduced-motion:reduce){.side{transition:none}}
-.hab{font-size:13px;color:var(--text,inherit);margin-left:8px;font-weight:600;white-space:nowrap;opacity:.85}
+.hab{font-size:11.5px;color:var(--muted);margin-left:8px;white-space:nowrap}
+.saude{margin:0 0 14px;padding:8px 12px;font-size:12.5px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--warn);border-radius:8px}
 </style>
 
 <div class="app">
@@ -274,8 +294,8 @@ input[type=range]{width:100%;accent-color:var(--accent)}
   </nav>
 
   <main class="main">
-    <p id="saude-radar" role="status" style="padding:12px;background:var(--surface-2);border-radius:10px" hidden></p>
     <div class="main-in">
+      <p id="saude-radar" class="saude" role="status" hidden></p>
       <div class="topo">
         <div>
           <button type="button" class="btn btn-menu" id="btn-menu" aria-controls="side" aria-expanded="false">☰ Menu</button>
@@ -296,6 +316,7 @@ input[type=range]{width:100%;accent-color:var(--accent)}
           <option value="total">Maior valor total</option>
           <option value="vig">Vigência mais próxima</option>
         </select>
+        <div class="modo" role="group" aria-label="Como mostrar"><button type="button" data-modo="cartao">Cartões</button><button type="button" data-modo="lista">Lista</button></div>
         <button type="button" class="btn" id="btn-filtros">Filtros</button>
       </div>
       <div class="ativos" id="ativos"></div>
@@ -365,6 +386,7 @@ const CAT0 = ["Catarata","Oftalmologia","Mutirão cirúrgico","Chamamento médic
 const SITS = [["aberto","Sem vencedor"],["vencedor","Com credenciado"]];
 
 const habTxt=i=>i.habitantes?"👥 "+i.habitantes.toLocaleString("pt-BR")+" habitantes":"";
+const habCurto=h=>!h?"":h>=1e6?(h/1e6).toLocaleString("pt-BR",{maximumFractionDigits:1})+" mi hab.":h>=1e4?Math.round(h/1e3).toLocaleString("pt-BR")+" mil hab.":h.toLocaleString("pt-BR")+" hab.";
 D.itens.forEach(it=>{
   it.priv = it.fonte==="Plataforma privada";
   it.mapa = it.fonte==="Mapeamento";
@@ -394,7 +416,8 @@ const VISOES = [
   {id:"desc", nome:"Descartados", grupo:"Fontes", cor:"var(--muted)", desc:"Itens que você descartou. Abra um item para restaurar.", f:i=>marc[i.id]==="desc", mostraDesc:true}];
 
 const novoF = () => ({q:"",cat:new Set(CAT0),sit:new Set(["aberto","vencedor"]),pal:new Set(),uf:new Set(),vmin:0,dmax:3000,ordem:"relev"});
-let F = novoF(), visao = "editais", limite = PAG;
+let F = novoF(), visao = "editais", limite = PAG, modo = "cartao";
+try { const m=localStorage.getItem("radar-modo"); if(m==="lista"||m==="cartao") modo=m; } catch(e){}
 try { const v=sessionStorage.getItem("radar-visao"); if(VISOES.some(x=>x.id===v)) visao=v; } catch(e){}
 
 function filtrar(vf, semUf){
@@ -463,68 +486,68 @@ function veredito(i){
   if((q.exige||[]).some(x=>/estrutura própria/.test(x.r))) return '<span class="veredito atn">Menção a estrutura própria: conferir obrigação no edital</span>';
   return '<span class="veredito neu">Local de execução não identificado: ver detalhes</span>';
 }
-function linhaEstr(i){
-  const s=i.estr; if(!s) return "";
-  if(!s.total) return `<div class="req-l"><b>Na cidade</b><span class="tag">Nenhum centro cirúrgico retornado na consulta</span></div>`;
-  const pub=s.est.find(e=>e.hosp&&e.nat==="público"), fil=s.est.find(e=>e.hosp&&e.nat==="filantrópico"), olho=s.est.find(e=>e.olho);
-  const tags=[];
-  if(pub) tags.push(`<span class="tag es">Hospital público: ${esc(pub.nome)}</span>`);
-  if(fil) tags.push(`<span class="tag es">Filantrópico: ${esc(fil.nome)}</span>`);
-  if(olho) tags.push(`<span class="tag es">Clínica de olhos: ${esc(olho.nome)}</span>`);
-  if(!tags.length) tags.push(`<span class="tag es">${s.total} com centro cirúrgico (privados)</span>`);
-  else if(s.total>tags.length) tags.push(`<span class="tag">+${s.total-tags.length} com centro cirúrgico</span>`);
-  return `<div class="req-l"><b>Na cidade</b>${tags.join("")}</div>`;
+function veredCurto(i){
+  const q=i.req; if(!q) return "";
+  if(q.status==="sem_texto") return '<span class="veredito neu">Edital escaneado</span>';
+  if(q.status==="sem_arquivo") return '<span class="veredito neu">Sem edital anexado</span>';
+  if(q.status!=="ok") return "";
+  if(i.semClinica) return '<span class="veredito bom">Indício: estrutura do órgão</span>';
+  if((q.exige||[]).some(x=>/estrutura própria/.test(x.r))) return '<span class="veredito atn">Menciona estrutura própria</span>';
+  return "";
 }
-function blocoReq(i){
-  const q=i.req; if(!q||q.status!=="ok") return (q||i.estr)?`<div class="req">${q?veredito(i):""}${linhaEstr(i)}</div>`:"";
+function reqLinha(i){
+  const q=i.req, v=veredCurto(i);
+  const hp=i.estr&&i.estr.publico>0?'<span class="tag es">Hospital público na cidade</span>':"";
+  if(!q||q.status!=="ok") return (v||hp)?`<div class="req">${v}${hp}</div>`:"";
   const of=(q.oferece||[]).map(x=>`<span class="tag of">${esc(rotCurto(x.r))}</span>`).join("");
-  const ex=(q.exige||[]).map(x=>{const c=rotCurto(x.r);return `<span class="tag ${FORTES.test(c)?"forte":""}">${esc(c)}</span>`;}).join("");
-  return `<div class="req">${veredito(i)}
-    ${of?`<div class="req-l"><b>Órgão oferece</b>${of}</div>`:""}
-    ${ex?`<div class="req-l"><b>Conferir no edital</b>${ex}</div>`:""}
-    ${linhaEstr(i)}
-    ${(q.emails||[]).length?`<div class="req-l"><b>Contato</b><span class="tag">${esc(q.emails.join(" · "))}</span></div>`:""}
-  </div>`;
+  const exs=(q.exige||[]).map(x=>rotCurto(x.r)).sort((a,b)=>FORTES.test(b)-FORTES.test(a));
+  const ex=exs.slice(0,4).map(c=>`<span class="tag ${FORTES.test(c)?"forte":""}">${esc(c)}</span>`).join("");
+  const resto=exs.length>4?`<span class="tag" title="${esc(exs.slice(4).join(", "))}">+${exs.length-4}</span>`:"";
+  if(!(v||of||ex||hp)) return "";
+  return `<div class="req">${v}${of}${hp}${ex?`<span class="req-k">conferir</span>${ex}${resto}`:""}</div>`;
 }
+const fato=(rot,val,cls)=>val?`<span class="f ${cls||""}"><i>${rot}</i>${val}</span>`:"";
+const km=i=>i.dist_km!=null?`<b>${i.dist_km.toLocaleString("pt-BR")}</b> km`:"";
 function cartao(i,idx){
   const m=marc[i.id], x=i.faco?i.faco.valor/SUS:0;
   const sit={aberto:'<span class="pill p-ok">Sem vencedor</span>',vencedor:'<span class="pill p-warn">Com credenciado</span>',diario:'<span class="pill p-dia">Diário oficial</span>',oss:'<span class="pill p-oss">Site OSS/AME</span>',privada:`<span class="pill p-priv">${esc(i.plataforma_nome||"Plataforma privada")}</span>`,mapa:`<span class="pill p-map">${esc(i.tipo_mapa||"Contrato")}</span>`}[i.sit];
   const urg=i.d!=null&&i.d>=0&&i.d<=10;
   let fatos="";
+  const hab=i.habitantes?`<b>${habCurto(i.habitantes).replace(/ hab\.$/,"")}</b> hab.`:"";
   if(i.fonte==="PNCP"||i.priv){
-    fatos=`<div class="fatos">
-      <div class="fato ${x>=1.8?"dest":""}"><div class="k">Por catarata</div><div class="v">${i.faco?brl(i.faco.valor,0):"–"}</div><div class="s">${i.faco?x.toLocaleString("pt-BR",{maximumFractionDigits:1})+"× tabela SUS":"valor no edital"}</div></div>
-      <div class="fato"><div class="k">Cirurgias</div><div class="v">${i.faco&&i.faco.qtd>1?Math.round(i.faco.qtd).toLocaleString("pt-BR"):"–"}</div><div class="s">${i.valor_total?curto(i.valor_total)+" no total":"previstas"}</div></div>
-      <div class="fato ${urg?"urg":""}"><div class="k">Encerra</div><div class="v">${i.encerramento?fdata(i.encerramento):"–"}</div><div class="s">${i.d!=null?prazoTxt(i.d):"sem data"}</div></div>
-      <div class="fato"><div class="k">Distância</div><div class="v">${i.dist_km!=null?i.dist_km.toLocaleString("pt-BR")+" km":"–"}</div><div class="s">de Monte Alto</div></div><div class="fato"><div class="k">Habitantes</div><div class="v">${i.habitantes?i.habitantes.toLocaleString("pt-BR"):"–"}</div><div class="s">IBGE 2025</div></div>
+    fatos=`<div class="fl">
+      ${fato("catarata",i.faco?`<b>${brl(i.faco.valor,0)}</b> · ${x.toLocaleString("pt-BR",{maximumFractionDigits:1})}× SUS`:"sem valor no PNCP",x>=1.8?"dest":"")}
+      ${i.faco&&i.faco.qtd>1?fato("cirurgias",`<b>${Math.round(i.faco.qtd).toLocaleString("pt-BR")}</b>${i.valor_total?" · "+curto(i.valor_total):""}`):fato("total",i.valor_total?`<b>${curto(i.valor_total)}</b>`:"")}
+      ${fato("encerra",i.encerramento?`<b>${fdata(i.encerramento)}</b> · ${prazoTxt(i.d)}`:"sem data",urg?"urg":"")}
+      ${fato("distância",km(i))}${fato("cidade",hab)}
     </div>`;
   } else if(i.mapa){
-    fatos=`<div class="fatos">
-      <div class="fato"><div class="k">Fornecedor</div><div class="v" style="font-size:13px">${esc((i.vencedores||[])[0]||"ver documento")}</div><div class="s">${esc(i.fornecedor_cnpj||i.diario_nome||"")}</div></div>
-      <div class="fato"><div class="k">Valor</div><div class="v">${i.valor_total?curto(i.valor_total):"–"}</div><div class="s">${i.assinatura?"assinado "+fdata(i.assinatura):"publicado "+fdata(i.publicado)}</div></div>
-      <div class="fato ${i.vig!=null&&i.vig<=90?"urg":""}"><div class="k">Vigência até</div><div class="v">${i.vigencia_fim?fdata(i.vigencia_fim):"–"}</div><div class="s">${i.vig!=null?(i.vig<0?"encerrado":prazoTxt(i.vig)):"não informada"}</div></div>
-      <div class="fato"><div class="k">Distância</div><div class="v">${i.dist_km!=null?i.dist_km.toLocaleString("pt-BR")+" km":"–"}</div><div class="s">de Monte Alto</div></div><div class="fato"><div class="k">Habitantes</div><div class="v">${i.habitantes?i.habitantes.toLocaleString("pt-BR"):"–"}</div><div class="s">IBGE 2025</div></div>
+    fatos=`<div class="fl">
+      ${fato("fornecedor",`<b>${esc((i.vencedores||[])[0]||"ver documento")}</b>`)}
+      ${fato("valor",i.valor_total?`<b>${curto(i.valor_total)}</b>`:"")}
+      ${fato("vigência",i.vigencia_fim?`<b>${fdata(i.vigencia_fim)}</b> · ${i.vig<0?"encerrado":prazoTxt(i.vig)}`:"não informada",i.vig!=null&&i.vig<=90?"urg":"")}
+      ${fato("distância",km(i))}${fato("cidade",hab)}
     </div>${i.credenciamento_aberto?'<div class="ed-venc">Credenciamento: outros prestadores podem conseguir entrar — conferir o edital.</div>':""}`;
-  } else if(i.fonte==="Diário Oficial"){
-    fatos=`<div class="fatos"><div class="fato"><div class="k">Publicado</div><div class="v">${fdata(i.publicado)}</div><div class="s">diário municipal</div></div><div class="fato"><div class="k">Distância</div><div class="v">${i.dist_km!=null?i.dist_km.toLocaleString("pt-BR")+" km":"–"}</div><div class="s">de Monte Alto</div></div><div class="fato"><div class="k">Habitantes</div><div class="v">${i.habitantes?i.habitantes.toLocaleString("pt-BR"):"–"}</div><div class="s">IBGE 2025</div></div></div>`;
+  } else {
+    fatos=`<div class="fl">${fato("publicado",i.publicado?`<b>${fdata(i.publicado)}</b>`:"")}${fato("distância",km(i))}${fato("cidade",hab)}</div>`;
   }
   const venc=(i.vencedores||[]).length?`<div class="ed-venc">Já credenciados: ${esc(i.vencedores.slice(0,3).join(" · "))}${i.vencedores.length>3?" e outros":""}</div>`:"";
   const abrir=i.mapa?"Abrir documento":i.priv?"Abrir na plataforma":i.fonte==="PNCP"?"Abrir edital":i.fonte==="Diário Oficial"?"Abrir diário":"Abrir no site";
   const plat=!i.priv&&i.plataforma&&/^https?:/.test(i.plataforma)?`<a href="${esc(i.plataforma)}" target="_blank" rel="noopener">Plataforma ↗</a>`:"";
   return `<article class="ed entra ${m==="desc"?"descartado":""}" data-id="${esc(i.id)}" data-sit="${i.sit}" tabindex="0" style="animation-delay:${Math.min(idx,10)*25}ms">
     <div class="ed-top">
-      <div class="ed-loc"><b>${esc(i.municipio||i.orgao)}</b>${i.uf?`<span class="uf">${esc(i.uf)}</span>`:""}${i.habitantes?`<span class="hab">${habTxt(i)}</span>`:""}<div class="ed-org">${i.municipio?esc(i.orgao)+" · ":""}${esc((i.modalidade||"").replace("Pregão - Eletrônico","Pregão eletrônico"))}</div></div>
+      <div class="ed-loc"><b>${esc(i.municipio||i.orgao)}</b>${i.uf?`<span class="uf">${esc(i.uf)}</span>`:""}<div class="ed-org">${i.municipio?esc(i.orgao)+" · ":""}${esc((i.modalidade||"").replace("Pregão - Eletrônico","Pregão eletrônico"))}</div></div>
       <div class="ed-pills">${i.novo?'<span class="pill p-gold">Novo</span>':""}${sit}<span class="pill p-acc">${esc(i.categoria)}</span>${urg?'<span class="pill p-bad">Prazo curto</span>':""}</div>
     </div>
     ${fatos}
     <p class="ed-obj">${esc(i.objeto)}</p>
     ${venc}
-    ${blocoReq(i)}
+    ${reqLinha(i)}
     <div class="ed-acoes">
       <a class="pri" href="${esc(i.link)}" target="_blank" rel="noopener">${abrir} ↗</a>${plat}
-      <button type="button" data-det>Ver detalhes</button>
-      <button type="button" class="dir" data-estrela aria-pressed="${m==="acomp"}">${m==="acomp"?"★ Acompanhando":"☆ Acompanhar"}</button>
-      <button type="button" data-descarta aria-pressed="${m==="desc"}">${m==="desc"?"Restaurar":"Descartar"}</button>
+      <button type="button" data-det>Detalhes</button>
+      <button type="button" class="dir leve" data-estrela aria-pressed="${m==="acomp"}">${m==="acomp"?"★ Acompanhando":"☆ Acompanhar"}</button>
+      <button type="button" class="leve" data-descarta aria-pressed="${m==="desc"}">${m==="desc"?"Restaurar":"Descartar"}</button>
     </div>
   </article>`;
 }
@@ -544,7 +567,7 @@ function linha(i,idx){
   const prz = (i.fonte==="PNCP"||i.priv) ? (i.d==null?'<span class="prz">sem data</span>':`<span class="prz ${i.d<=10?"urg":i.d>60?"ok":""}">${prazoTxt(i.d)}</span>`) : i.mapa ? `<span class="prz ${i.vig!=null&&i.vig<=90?"urg":""}">${i.vigencia_fim?"até "+fdata(i.vigencia_fim):"contrato"}</span>` : `<span class="prz">${i.fonte==="Diário Oficial"?"diário":"OSS"}</span>`;
   return `<div class="row entra ${m==="desc"?"descartado":""}" data-id="${esc(i.id)}" tabindex="0" role="button" style="animation-delay:${Math.min(idx,14)*18}ms">
     <span class="st ${i.sit}"></span>
-    <div class="tit"><div class="t1"><b>${esc(i.municipio||i.orgao)}</b>${i.uf?`<span class="uf">${esc(i.uf)}</span>`:""}${i.habitantes?`<span class="hab">${habTxt(i)}</span>`:""}${i.novo?'<span class="novo">novo</span>':""}</div><div class="t2">${esc(sub)}</div></div>
+    <div class="tit"><div class="t1"><b>${esc(i.municipio||i.orgao)}</b>${i.uf?`<span class="uf">${esc(i.uf)}</span>`:""}${i.habitantes?`<span class="hab">${habCurto(i.habitantes)}</span>`:""}${i.novo?'<span class="novo">novo</span>':""}</div><div class="t2">${esc(sub)}</div></div>
     <div class="inf"><div class="val ${x>=1.8?"alto":""}">${i.faco?brl(i.faco.valor,0)+`<small>${x.toLocaleString("pt-BR",{maximumFractionDigits:1})}× SUS</small>`:'<small>–</small>'}</div>${prz}</div>
     <button type="button" class="estrela" data-estrela aria-pressed="${m==="acomp"}" aria-label="${m==="acomp"?"Deixar de acompanhar":"Acompanhar"}">${m==="acomp"?"★":"☆"}</button>
   </div>`;
@@ -576,12 +599,16 @@ function conteudo(){
   $("ferr").querySelector("#ordem").hidden = visao==="geral";
   if(visao==="geral"){ $("desc").textContent=V.desc; $("conteudo").innerHTML=geral(); return; }
   const r=ordenar(filtrar(visao),F.ordem);
-  $("desc").textContent=`${r.length} ${V.grupo==="Mercado"?(r.length===1?"registro":"registros"):(r.length===1?"oportunidade":"oportunidades")} · ${V.desc}`;
-  $("conteudo").innerHTML = `<div class="atalhos" role="group" aria-label="Atalhos de filtro">${ATALHOS.map(([k,t,on])=>`<button type="button" class="atalho" data-atalho="${k}" aria-pressed="${on()}">${t}</button>`).join("")}</div>
-    <div class="eds">
-    ${r.length?r.slice(0,limite).map(cartao).join(""):`<div class="vazio lista">${D.itens.length?"Nada com esses filtros. Desligue um atalho ou limpe a busca.":"Ainda não há dados. Rode o coletor para preencher o radar."}</div>`}
-    </div>
-    ${r.length>limite?`<div class="lista"><button type="button" class="mais" id="mais">Mostrar mais ${Math.min(PAG,r.length-limite)} de ${r.length-limite}</button></div>`:""}`;
+  $("desc").innerHTML=`<b>${r.length} ${V.grupo==="Mercado"?(r.length===1?"registro":"registros"):(r.length===1?"oportunidade":"oportunidades")}</b> · ${esc(V.desc)}`;
+  $("desc").title="Clique para ler tudo";
+  const vazio=`<div class="vazio">${D.itens.length?"Nada com esses filtros. Desligue um atalho ou limpe a busca.":"Ainda não há dados. Rode o coletor para preencher o radar."}</div>`;
+  const mais=r.length>limite?`<button type="button" class="mais" id="mais">Mostrar mais ${Math.min(PAG,r.length-limite)} de ${r.length-limite}</button>`:"";
+  const atalhos=`<div class="atalhos" role="group" aria-label="Atalhos de filtro">${ATALHOS.map(([k,t,on])=>`<button type="button" class="atalho" data-atalho="${k}" aria-pressed="${on()}">${t}</button>`).join("")}<span class="fim"></span></div>`;
+  if(modo==="lista"){
+    $("conteudo").innerHTML = atalhos+`<div class="lista">${r.length?`<div class="cab"><span></span><span>Município</span><span>${V.grupo==="Mercado"?"":"Por catarata"}</span><span>${V.grupo==="Mercado"?"Vigência":"Prazo"}</span><span></span></div>`+r.slice(0,limite).map(linha).join(""):vazio}${mais}</div>`;
+  } else {
+    $("conteudo").innerHTML = atalhos+`<div class="eds">${r.length?r.slice(0,limite).map(cartao).join(""):`<div class="lista">${vazio}</div>`}</div>${mais?`<div class="lista" style="margin-top:12px">${mais}</div>`:""}`;
+  }
 }
 
 /* ---------- Filtros ---------- */
@@ -610,7 +637,7 @@ function ativos(){
   $("ativos").innerHTML=a.map(([k,t])=>`<button type="button" class="ativo" data-k="${esc(k)}" title="Remover filtro">${esc(t)}</button>`).join("");
   const n=nFiltros(); $("btn-filtros").innerHTML="Filtros"+(n?` <span class="n">${n}</span>`:"");
 }
-function tudo(){ nav(); conteudo(); ativos(); if($("dlg-filtros").open) filtrosUI(); }
+function tudo(){ nav(); conteudo(); ativos(); if(typeof modoUI==="function") modoUI(); if($("dlg-filtros").open) filtrosUI(); }
 
 /* ---------- Detalhes ---------- */
 function detalhe(id){
@@ -690,6 +717,9 @@ $("vmin").addEventListener("input",e=>{ F.vmin=+e.target.value; filtrosUI(); tud
 $("dmax").addEventListener("input",e=>{ F.dmax=+e.target.value; filtrosUI(); tudo(); });
 $("q").addEventListener("input",e=>{ F.q=e.target.value; limite=PAG; if(visao==="geral"&&F.q){ visao="pncp"; } tudo(); });
 $("ordem").addEventListener("change",e=>{ F.ordem=e.target.value; conteudo(); });
+function modoUI(){ document.querySelectorAll("[data-modo]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.modo===modo)); $("ferr").querySelector(".modo").hidden = visao==="geral"; }
+document.querySelector(".modo").addEventListener("click",e=>{ const b=e.target.closest("[data-modo]"); if(!b) return; modo=b.dataset.modo; try{ localStorage.setItem("radar-modo",modo); }catch(x){} modoUI(); conteudo(); });
+$("desc").addEventListener("click",()=>$("desc").classList.toggle("aberto"));
 $("ativos").addEventListener("click",e=>{
   const b=e.target.closest(".ativo"); if(!b) return; const k=b.dataset.k;
   if(k==="q"){F.q="";$("q").value="";} else if(k==="vmin"){F.vmin=0;$("vmin").value=0;} else if(k==="dmax"){F.dmax=3000;$("dmax").value=3000;}
