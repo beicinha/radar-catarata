@@ -609,8 +609,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-11T07:12:25.763093-03:00",
-      "tentativas": 41,
+      "ultima_tentativa": "2026-12-12T00:20:26.071606-03:00",
+      "tentativas": 42,
       "aceitas": 0
     }
   },
@@ -743,8 +743,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-11T07:12:25.763093-03:00",
-      "tentativas": 22,
+      "ultima_tentativa": "2026-12-12T00:20:26.071606-03:00",
+      "tentativas": 23,
       "aceitas": 0
     }
   },
@@ -829,8 +829,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-11T07:12:25.763093-03:00",
-      "tentativas": 19,
+      "ultima_tentativa": "2026-12-12T00:20:26.071606-03:00",
+      "tentativas": 20,
       "aceitas": 0
     }
   },
@@ -908,6 +908,34 @@
     "email": {
       "status": "enviado",
       "ultima_tentativa": "2026-12-08T22:24:06.373835-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "pncp:18659334000137/2026/711": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-12T00:20:26.071606-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    },
+    "whatsapp": {
+      "status": "resposta_desconhecida",
+      "ultima_tentativa": "2026-12-12T00:20:26.071606-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "dou:https://data.queridodiario.ok.org.br/3111200/2026-12-11/c0f909ee5fae9ec585af81be288d7c33240c0d77.pdf": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-12T00:20:26.071606-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    },
+    "whatsapp": {
+      "status": "resposta_desconhecida",
+      "ultima_tentativa": "2026-12-12T00:20:26.071606-03:00",
       "tentativas": 1,
       "aceitas": 0
     }
