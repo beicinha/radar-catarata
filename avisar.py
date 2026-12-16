@@ -26,15 +26,23 @@ P = lambda f: os.path.join(AQUI, f)
 AGORA = datetime.now(timezone(timedelta(hours=-3)))
 HOJE = AGORA.strftime("%Y-%m-%d")
 
-from regras import cirurgia_ofertada, credenciamento, diario_contratacao
+from regras import cirurgia_ofertada, credenciamento, diario_contratacao, normalizar, valor_cirurgia
 import informes
+
+
+def catarata_nos_itens(i):
+    # Muitos editais têm título genérico ("procedimentos oftalmológicos") e a catarata só aparece nos itens.
+    f = i.get("faco") or {}
+    desc = f.get("desc") or ""
+    return bool((f.get("valor") or 0) >= 200 and "materia" not in normalizar(desc)
+                and valor_cirurgia({"descricao": desc}))
 
 
 def relevante(i):
     texto = i.get("objeto") or ""
     if i.get("fonte") == "Mapeamento":  # contrato já assinado: só mapeamento de mercado
         return False
-    if i.get("categoria") == "Material/compra" or not cirurgia_ofertada(texto):
+    if i.get("categoria") == "Material/compra" or not (cirurgia_ofertada(texto) or catarata_nos_itens(i)):
         return False
     if i.get("vencedores") and not credenciamento(i):
         return False

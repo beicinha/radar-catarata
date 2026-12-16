@@ -48,6 +48,16 @@ class Filtros(unittest.TestCase):
                        'Locação de microscópio cirúrgico oftalmológico com manutenção integral'):
             self.assertFalse(avisar.relevante({'objeto': objeto}))
 
+    def test_catarata_so_nos_itens_do_edital(self):
+        base = {'categoria': 'Oftalmologia', 'encerramento': '2099-12-29T08:59',
+                'objeto': 'Contratação de empresa especializada na realização de procedimentos oftalmológicos'}
+        self.assertFalse(avisar.relevante(base))
+        item = dict(base, faco={'valor': 2375.04, 'qtd': 3000.0, 'desc': 'LOTE ÚNICO - CIRURGIA DE CATARATA I'})
+        self.assertTrue(avisar.relevante(item))
+        material = dict(base, faco={'valor': 3.37, 'qtd': 68400.0,
+                                    'desc': 'Material Especial Oftalmologia p/ uso em facoemulsificador'})
+        self.assertFalse(avisar.relevante(material))
+
     def test_prazo_hora_encerrada(self):
         item = {'objeto': 'Credenciamento de cirurgia de catarata',
                 'encerramento': (avisar.AGORA - timedelta(minutes=1)).isoformat()}
