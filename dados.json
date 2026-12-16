@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15 04:46",
+ "atualizado": "2026-12-16 00:15",
  "base": "Monte Alto/SP",
  "itens": [
   {
@@ -10719,37 +10719,6 @@
    "habitantes": 47896
   },
   {
-   "id": "pncp:05816630000152/2026/9487",
-   "fonte": "PNCP",
-   "categoria": "Material/compra",
-   "uf": "BA",
-   "municipio": "Ipiaú",
-   "orgao": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
-   "modalidade": "Dispensa",
-   "objeto": "ATROPINA sulfato 5mg solucao oftalmologica frasco com 5ml",
-   "valor_total": null,
-   "faco": null,
-   "abertura": "",
-   "encerramento": "2026-12-15T10:30",
-   "publicado": "2026-12-10",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://pncp.gov.br/app/editais/05816630000152/2026/9487",
-   "dist_km": 1221,
-   "primeira_vez": "2026-12-10",
-   "termos": [
-    "oftalmologia",
-    "oftalmológico",
-    "oftalmológicos",
-    "oftalmologista",
-    "oftalmológica",
-    "oftalmológicas"
-   ],
-   "chamada_diario": false,
-   "habitantes": 42429
-  },
-  {
    "id": "pncp:20356747000194/2026/85",
    "fonte": "PNCP",
    "categoria": "Oftalmologia",
@@ -10823,38 +10792,6 @@
    "estr": null,
    "chamada_diario": false,
    "habitantes": 15157
-  },
-  {
-   "id": "pncp:03560440000191/2026/104",
-   "fonte": "PNCP",
-   "categoria": "Material/compra",
-   "uf": "MS",
-   "municipio": "Campo Grande",
-   "orgao": "SESC ADMINISTRACAO REGIONAL NO ESTADO DO MATO GROSSO DO SUL",
-   "modalidade": "Pregão - Eletrônico",
-   "objeto": "Contratação de empresa(s) especializada(s) para FORNECIMENTO, MONTAGEM, INSTALAÇÃO E TESTES DE FUNCIONAMENTO DOS EQUIPAMENTOS E MOBILIÁRIOS DESTINADOS AOS SERVIÇOS DE AUDIOMETRIA E OFTALMOLOGIA da Unidade Móvel de Saúde do Sesc, incluindo os acessórios, componentes e fixações necessários à sua instalação e operação, em conformidade com as especificações técnicas e demais condições estabelecidas no",
-   "valor_total": null,
-   "faco": null,
-   "abertura": "",
-   "encerramento": "2026-12-15T09:30",
-   "publicado": "2026-12-09",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://pncp.gov.br/app/editais/03560440000191/2026/104",
-   "dist_km": 644,
-   "primeira_vez": "2026-12-09",
-   "termos": [
-    "oftalmologia",
-    "oftalmológico",
-    "oftalmológicos",
-    "oftalmologista",
-    "oftalmo",
-    "oftalmológica",
-    "oftalmológicas"
-   ],
-   "chamada_diario": false,
-   "habitantes": 962883
   },
   {
    "id": "pncp:60747318000162/2026/1719",
@@ -11435,70 +11372,6 @@
    ],
    "chamada_diario": false,
    "habitantes": 25569
-  },
-  {
-   "id": "pncp:03162872000144/2026/94",
-   "fonte": "PNCP",
-   "categoria": "Oftalmologia",
-   "uf": "MT",
-   "municipio": "Poconé",
-   "orgao": "MUNICIPIO DE POCONE",
-   "modalidade": "Pregão - Eletrônico",
-   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS OFTALMOLOGICOS COMPREENDENDO CONSULTAS MEDICAS, EXAMES E FORNECIMENTO DE OCÚLOS COMPLETOS(ARMAÇÃO E LENTES DE GRAU).",
-   "valor_total": 1817750.0,
-   "faco": null,
-   "abertura": "2026-11-28T08:00",
-   "encerramento": "2026-12-15T08:00",
-   "publicado": "2026-12-03",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "https://transparencia.pocone.mt.gov.br/prefpoconemt/licitacoes/licitacao?id=1982",
-   "link": "https://pncp.gov.br/app/editais/03162872000144/2026/94",
-   "dist_km": 1020,
-   "primeira_vez": "2026-12-04",
-   "termos": [
-    "oftalmologia",
-    "oftalmológico",
-    "oftalmológicos",
-    "oftalmologista",
-    "olho",
-    "procedimentos oftalmológicos",
-    "oftalmológica",
-    "oftalmológicas"
-   ],
-   "req": {
-    "status": "sem_texto",
-    "oferece": [],
-    "exige": [],
-    "emails": [],
-    "lidos": [
-     "EDITAL DE ABERTURA OU CONVITE E RESPECTIVOS ANEXOS, QUANDO FOR O CASO",
-     "142 - ESTUDO TECNICO PRELIMINAR - ETP"
-    ],
-    "conferencia_necessaria": true
-   },
-   "estr": {
-    "publico": 0,
-    "filantropico": 1,
-    "olho": 0,
-    "privado": 0,
-    "total": 1,
-    "est": [
-     {
-      "cnes": 2391449,
-      "nome": "Hospital Geral De Pocone",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "filantrópico",
-      "olho": false,
-      "sus": true,
-      "tel": ""
-     }
-    ],
-    "data": "2026-12-04"
-   },
-   "chamada_diario": false,
-   "habitantes": 31203
   },
   {
    "id": "pncp:60448040000122/2026/784",
@@ -22877,32 +22750,6 @@
    "habitantes": 516787
   },
   {
-   "id": "pncp:18241349000180/2026/193",
-   "fonte": "PNCP",
-   "categoria": "Material/compra",
-   "uf": "MG",
-   "municipio": "São Sebastião do Paraíso",
-   "orgao": "MUNICIPIO DE SAO SEBASTIAO DO PARAISO",
-   "modalidade": "Dispensa",
-   "objeto": "Fornecimento de medicamentos e materiais médico-hospitalares, compreendendo soluções oftálmicas e dispositivos para gastrostomia, destinados a suprir as necessidades assistenciais imediatas da Secretaria Municipal de Saúde de São Sebastião do Paraíso, Estado de Minas Gerais, para atendimento aos pacientes da rede municipal de saúde e da Unidade de Pronto Atendimento (UPA), com os medicamentos dire",
-   "valor_total": null,
-   "faco": null,
-   "abertura": "",
-   "encerramento": "2026-12-15T08:50",
-   "publicado": "2026-12-09",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://pncp.gov.br/app/editais/18241349000180/2026/193",
-   "dist_km": 162,
-   "primeira_vez": "2026-12-09",
-   "termos": [
-    "oftalmo"
-   ],
-   "chamada_diario": false,
-   "habitantes": 75179
-  },
-  {
    "id": "pncp:13864377000130/2026/1967",
    "fonte": "PNCP",
    "categoria": "Material/compra",
@@ -23031,32 +22878,6 @@
    ],
    "chamada_diario": false,
    "habitantes": 27142
-  },
-  {
-   "id": "pncp:00394700000108/2026/485",
-   "fonte": "PNCP",
-   "categoria": "Material/compra",
-   "uf": "DF",
-   "municipio": "Brasília",
-   "orgao": "DISTRITO FEDERAL SECRETARIA DE SAUDE",
-   "modalidade": "Pregão - Eletrônico",
-   "objeto": "Aquisição regular do medicamento não padronizado, DEXPANTENOL GEL OFTALMICO 50MG/G BISNAGA 10G, e outros, em sistema de registro de preços, visando atendimento às demandas judiciais nos termos da tabela abaixo, conforme condições e exigências estabelecidas neste instrumento.",
-   "valor_total": null,
-   "faco": null,
-   "abertura": "",
-   "encerramento": "2026-12-15T08:29",
-   "publicado": "2026-11-26",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://pncp.gov.br/app/editais/00394700000108/2026/485",
-   "dist_km": 613,
-   "primeira_vez": "2026-11-26",
-   "termos": [
-    "oftalmo"
-   ],
-   "chamada_diario": false,
-   "habitantes": 2996899
   },
   {
    "id": "pncp:44855443000130/2026/160",
@@ -25152,103 +24973,6 @@
    "habitantes": 21155
   },
   {
-   "id": "pncp:12257765000190/2025/23",
-   "fonte": "PNCP",
-   "categoria": "Oftalmologia",
-   "uf": "PE",
-   "municipio": "São Lourenço da Mata",
-   "orgao": "FUNDO MUNICIPAL DE SAUDE",
-   "modalidade": "Credenciamento",
-   "objeto": "Credenciamento de prestadores de serviços em saúde, pessoa jurídica que possua condições necessárias para prestação de serviços especializados em oftalmologia, para atendimento aos usuários do Sistema Único de Saúde que são atendidos na Secretaria de Saúde do Município de São Lourenço da Mata – PE, conforme condições descritas no Edital e seus anexos.",
-   "valor_total": 128000.0,
-   "faco": null,
-   "abertura": "2025-12-15T06:20",
-   "encerramento": "2026-12-15T00:00",
-   "publicado": "2025-12-15",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "https://bnccompras.com/Process/ProcessView?param1=[gkz]ftshfcq00jcWtqXvsJTo_z5TMyV3UB3QPwwYXzH0n3btOJFSgZg5hYFW8x4GaKeNQ8LRUW8ohVgO__SGkb4F1HQtnubLvivTeHDpGuies_g=",
-   "link": "https://pncp.gov.br/app/editais/12257765000190/2025/23",
-   "dist_km": 2066,
-   "primeira_vez": "2026-10-17",
-   "termos": [
-    "olho"
-   ],
-   "req": {
-    "status": "ok",
-    "oferece": [],
-    "exige": [
-     {
-      "r": "CNES ativo",
-      "t": "…egibilidade) emitida pelo Conselho Nacional de Justiça; c) Possuir registro ativo no CNES e licença sanitária válida. d) Apresentar profissionais com registro no RQE em oftalmologia. 6.3.6 DECLARAÇÕES a) Declaração, Anexo III deste Edital, de que não possui e…"
-     },
-     {
-      "r": "Licença sanitária/alvará",
-      "t": "…dade) emitida pelo Conselho Nacional de Justiça; c) Possuir registro ativo no CNES e licença sanitária válida. d) Apresentar profissionais com registro no RQE em oftalmologia. 6.3.6 DECLARAÇÕES a) Declaração, Anexo III deste Edital, de que não possui em seu quadro de pess…"
-     },
-     {
-      "r": "Atestado de capacidade técnica",
-      "t": "…cedor for a filial, todos os documentos deverão estar em nome da filial, exceto para atestados de capacidade técnica, caso exigidos, e no caso daqueles documen tos que, pela própria natureza, comprovadamente, forem emitidos somente em nome da matriz. 12.12 Serão aceitos registros de CN…"
-     },
-     {
-      "r": "RQE / título de especialista",
-      "t": "…tivo no CNES e licença sanitária válida. d) Apresentar profissionais com registro no RQE em oftalmologia. 6.3.6 DECLARAÇÕES a) Declaração, Anexo III deste Edital, de que não possui em seu quadro de pessoal, atuando em trabalho noturno, perigoso ou insalubre…"
-     },
-     {
-      "r": "Balanço e índices financeiros",
-      "t": "…EM 1º E 2º GRAU) no site: (https://www.tjpe.jus.br/certidaopje/xhtml/main.xhtml . c) Balanço patrimonial, demonstração de r esultado de exercício e demais demonstrações contábeis dos 2 (dois) últimos exercícios sociais, comprovando: c.1) Índices de Liquidez Geral (LG), Liqu…"
-     },
-     {
-      "r": "Capital/patrimônio mínimo",
-      "t": "…Solvência Geral (SG) e Liquidez Corrente (LC), será exigido para fins de habilitação patrimônio líquido mínimo de 10% (dez por cento) d o valor estimado do item ou do somatório dos quais o licitante for declarado classificado. e) As empresas criadas no exercício financeiro da lic…"
-     },
-     {
-      "r": "Empresa fornece LIO/insumos",
-      "t": "…h Materiais a serem disponibilizados 10.13 Para a perfeita execuçã o dos serviços, a Contratada deverá disponibilizar os materiais, equipamentos, ferramentas e utensílios e insumos necessários, nas quantidades estimadas e qualidades a seguir estabelecidas, promovendo sua substituição quando necessário. Página 9 de 41 PRAÇA DOUTOR ARAÚJO SOBRINHO, S…"
-     }
-    ],
-    "emails": [
-     "cpl@slm.pe.gov.br"
-    ],
-    "lidos": [
-     "EDITAL_CREDENCIAMENTO_03.25__OFTALMO"
-    ],
-    "conferencia_necessaria": true
-   },
-   "estr": {
-    "publico": 1,
-    "filantropico": 1,
-    "olho": 0,
-    "privado": 0,
-    "total": 2,
-    "est": [
-     {
-      "cnes": 2432048,
-      "nome": "Hospital E Maternidades Petronila Campos",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "público",
-      "olho": false,
-      "sus": true,
-      "tel": "(81)35251120"
-     },
-     {
-      "cnes": 6525296,
-      "nome": "Sociedade Hospitalar Maria Vitoria",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "filantrópico",
-      "olho": false,
-      "sus": false,
-      "tel": "8135194776"
-     }
-    ],
-    "data": "2026-11-18"
-   },
-   "chamada_diario": false,
-   "habitantes": 118258
-  },
-  {
    "id": "pncp:18151467000106/2026/1",
    "fonte": "PNCP",
    "categoria": "Material/compra",
@@ -25445,32 +25169,6 @@
    },
    "chamada_diario": false,
    "habitantes": 761835
-  },
-  {
-   "id": "pncp:83021865000161/2026/4",
-   "fonte": "PNCP",
-   "categoria": "Material/compra",
-   "uf": "SC",
-   "municipio": "Quilombo",
-   "orgao": "MUNICIPIO DE QUILOMBO",
-   "modalidade": "Concorrência - Eletrônica",
-   "objeto": "CONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DE OBRA DE PAVIMENTAÇÃO ASFÁLTICA EM TRECHO DA RODOVIA PREFEITO ANTÔNIO ROSSETTO, DE ACESSO AO PARQUE DAS CATARATAS – SALTO SAUDADES, NO MUNICÍPIO DE QUILOMBO/SC, COMPREENDENDO UMA ÁREA DE 9.966,30 M², COM FORNECIMENTO DE MATERIAIS E MÃO DE OBRA, CONFORME PROJETOS, MEMORIAIS DESCRITIVOS, PLANILHAS ORÇAMENTÁRIAS E CRONOGRAMA FÍSICO-FINANCEIRO, VINCULADA AO CONTR",
-   "valor_total": null,
-   "faco": null,
-   "abertura": "",
-   "encerramento": "2026-12-15T08:30",
-   "publicado": "2026-11-30",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://pncp.gov.br/app/editais/83021865000161/2026/4",
-   "dist_km": 744,
-   "primeira_vez": "2026-11-30",
-   "termos": [
-    "catarata"
-   ],
-   "chamada_diario": false,
-   "habitantes": 11433
   },
   {
    "id": "pncp:01617317000134/2026/5",
@@ -28388,6 +28086,38 @@
    "habitantes": 17065
   },
   {
+   "id": "dou:https://www.diariomunicipal.com.br/famep/materia/A141EB47",
+   "fonte": "Diário Oficial",
+   "categoria": "Catarata",
+   "uf": "PA",
+   "municipio": "Tucuruí",
+   "orgao": "Prefeitura Municipal de Tucuruí",
+   "modalidade": "Diário FAMEP",
+   "objeto": "AVISO DE LICITAÇÃO PREGÃO ELETRONICO Nº 8.2026-034 SRP — COMISSÃO PERMANENTE DE LICITAÇÃO - AVISO DE LICITAÇÃO PREGÃO ELETRONICO Nº 8.2026-034 SRP A Prefeitura Municipal de Tucuruí-PA, através da SECRETARIA MUNICIPAL DE SAÚDE torna público para conhecimento dos interessados, que realizará licitação na Modalidade PREGÃO ELETRONICO sob o n° 8.2026-034, tipo Menor Preço item, tendo por objeto REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE PESSOA JURÍDICA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS MÉDICOS AMBULATORIAIS EM OFTALMOLOGIA, COMPREENDENDO CONSULTAS ESPECIALIZADAS, EXAMES DIAGNÓSTICOS E PROCEDIMENTOS CIRÚRGICOS AMBULATORIAIS (FACOEMULSIFICAÇÃO COM IMPLANTE DE LENTE INTRAOCULAR DOBRÁVEL E TRATAMENTO CIRÚRGICO DE PTERÍGIO), EM CARÁTER COMPLEMENTAR AO SISTEMA ÚNICO DE SAÚDE, DESTINADOS AOS USUÁRIOS DO SUS REGULADOS PELA SECRETARIA MUNICIPAL DE SAÚDE. Abertura dia 05/01/2027 às 09:00 horas , no po",
+   "valor_total": null,
+   "faco": null,
+   "abertura": "",
+   "encerramento": "",
+   "publicado": "2026-12-16",
+   "vencedores": [],
+   "docs_resultado": [],
+   "plataforma": "",
+   "link": "https://www.diariomunicipal.com.br/famep/materia/A141EB47",
+   "dist_km": 1950,
+   "primeira_vez": "2026-12-16",
+   "termos": [
+    "facoemulsificação",
+    "oftalmologia",
+    "oftalmológicos",
+    "oftalmológicas"
+   ],
+   "diario_rede": "associacoes",
+   "diario_nome": "FAMEP",
+   "estr": null,
+   "chamada_diario": true,
+   "habitantes": 96119
+  },
+  {
    "id": "dou:https://www.diariomunicipal.com.br/famep/materia/2AF29991",
    "fonte": "Diário Oficial",
    "categoria": "Catarata",
@@ -29368,6 +29098,34 @@
    },
    "chamada_diario": false,
    "habitantes": 135369
+  },
+  {
+   "id": "priv:pcp:532384",
+   "fonte": "Plataforma privada",
+   "plataforma_nome": "Portal de Compras Públicas",
+   "categoria": "Oftalmologia",
+   "uf": "RS",
+   "municipio": "Gravataí",
+   "orgao": "Departamento de Licitações e Contratos",
+   "modalidade": "Credenciamento 022/2026 · Recebendo Propostas",
+   "objeto": "Credenciamento para prestação de serviços de oftalmologia.",
+   "valor_total": null,
+   "faco": null,
+   "abertura": "2026-12-15T14:00",
+   "encerramento": "2027-12-14T14:00",
+   "publicado": "2026-12-15",
+   "vencedores": [],
+   "docs_resultado": [],
+   "plataforma": "https://www.portaldecompraspublicas.com.br/processos/rs/prefeitura-municipal-de-gravatai-44/cred-022-2026-2026-532384",
+   "link": "https://www.portaldecompraspublicas.com.br/processos/rs/prefeitura-municipal-de-gravatai-44/cred-022-2026-2026-532384",
+   "dist_km": 996,
+   "primeira_vez": "2026-12-16",
+   "termos": [
+    "oftalmol"
+   ],
+   "estr": null,
+   "chamada_diario": false,
+   "habitantes": 275430
   },
   {
    "id": "priv:pcp:502535",
@@ -40505,9 +40263,9 @@
  "fontes_status": [
   {
    "nome": "PNCP (Portal Nacional de Contratações Públicas)",
-   "ok": true,
-   "obs": "procura parcial: 3 de 96 consultas sem resposta",
-   "itens": 248
+   "ok": false,
+   "erro": "Coleta incompleta; dados anteriores preservados",
+   "itens": 241
   },
   {
    "nome": "Diários Oficiais municipais (Querido Diário)",
@@ -40519,7 +40277,7 @@
    "nome": "Diários Oficiais – associações de municípios",
    "ok": true,
    "associacoes": 12,
-   "itens": 60
+   "itens": 61
   },
   {
    "nome": "PNCP – contratos e atas assinados (mapeamento)",
@@ -40530,7 +40288,7 @@
   {
    "nome": "Portal de Compras Públicas",
    "ok": true,
-   "itens": 6
+   "itens": 7
   },
   {
    "nome": "BLL Compras",
@@ -40565,7 +40323,8 @@
   },
   {
    "nome": "AME Ituverava (Santa Casa de Ituverava)",
-   "ok": true,
+   "ok": false,
+   "erro": "Fonte indisponível; dados anteriores preservados",
    "itens": 0
   },
   {
@@ -40662,6 +40421,6 @@
    "itens": 0
   }
  ],
- "rodada": "49491031849",
- "concluido": "2026-12-15 05:55"
+ "rodada": "49708331897",
+ "concluido": "2026-12-16 01:03"
 }
