@@ -743,8 +743,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-16T12:26:26.370394-03:00",
-      "tentativas": 30,
+      "ultima_tentativa": "2026-12-16T20:24:59.877805-03:00",
+      "tentativas": 31,
       "aceitas": 0
     }
   },
@@ -829,8 +829,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-16T12:26:26.370394-03:00",
-      "tentativas": 27,
+      "ultima_tentativa": "2026-12-16T20:24:59.877805-03:00",
+      "tentativas": 28,
       "aceitas": 0
     }
   },
@@ -921,8 +921,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-16T12:26:26.370394-03:00",
-      "tentativas": 8,
+      "ultima_tentativa": "2026-12-16T20:24:59.877805-03:00",
+      "tentativas": 9,
       "aceitas": 0
     }
   },
@@ -935,8 +935,8 @@
     },
     "whatsapp": {
       "status": "resposta_desconhecida",
-      "ultima_tentativa": "2026-12-16T12:26:26.370394-03:00",
-      "tentativas": 8,
+      "ultima_tentativa": "2026-12-16T20:24:59.877805-03:00",
+      "tentativas": 9,
       "aceitas": 0
     }
   },
@@ -960,6 +960,60 @@
     "email": {
       "status": "enviado",
       "ultima_tentativa": "2026-12-16T01:03:56.794927-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "pncp:12600146000157/2026/89": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-16T20:24:59.877805-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    },
+    "whatsapp": {
+      "status": "resposta_desconhecida",
+      "ultima_tentativa": "2026-12-16T20:24:59.877805-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "pncp:11193159000196/2026/17": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-16T20:24:59.877805-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "priv:lista:9fd2f5d22efb7bfa": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-16T20:24:59.877805-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "pncp:05193057000178/2026/216": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-16T20:24:59.877805-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "pncp:04876710000130/2026/13": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-16T20:24:59.877805-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "pncp:12755971000120/2026/92": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-16T20:24:59.877805-03:00",
       "tentativas": 1,
       "aceitas": 0
     }
