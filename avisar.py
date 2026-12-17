@@ -107,6 +107,8 @@ def enviar_email(novos, texto, assunto=None):
 def interpretar_whatsapp(resposta):
     # Nunca registrar resposta bruta: pode conter telefone, chave e URL.
     t = re.sub(r"<[^>]+>", " ", resposta).lower()
+    if re.search(r"account is paused|send the word\W{0,5}resume", t):
+        return "conta_pausada"
     if re.search(r"error|failed|not sent|not activated|invalid|unauthorized|not allowed|not authorized", t):
         if re.search(r"apikey|api key|key.*invalid|invalid.*key|not activated|not authorized|not allowed", t):
             return "erro_configuracao"
@@ -296,6 +298,10 @@ def main():
         print(f"{canal}: {status}")
         if canal == "whatsapp" and status == "aceito_sem_confirmacao":
             print("::warning::WhatsApp aceito pelo serviço; entrega ao celular não confirmada.")
+        elif canal == "whatsapp" and status == "conta_pausada":
+            # Situação conhecida: só o dono do número reativa. Não marcar a execução como falha.
+            print("::warning::WhatsApp pausado pelo CallMeBot. Para reativar, mande a palavra resume "
+                  "para o bot no seu WhatsApp. As mensagens ficam guardadas.")
         elif status != "enviado":
             print(f"::warning::{canal}: {status}; será tentado novamente.")
         for i in lote:
@@ -317,7 +323,8 @@ def main():
     if not teste:
         salvar_json("status_avisos.json", saude)
         erros = [e for e in saude["canais"].values()
-                 if e["status"] not in ("enviado", "aceito_sem_confirmacao", "confirmado_pelo_usuario", "sem_pendencias")]
+                 if e["status"] not in ("enviado", "aceito_sem_confirmacao", "confirmado_pelo_usuario", "sem_pendencias",
+                                     "conta_pausada")]
         if erros:
             raise SystemExit(1)
 

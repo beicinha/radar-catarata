@@ -739,6 +739,7 @@ $("veu").addEventListener("click",fecharMenu);
   const w=D.avisos_status?.canais?.whatsapp?.status;
   if(w) avisos.push(w==="confirmado_pelo_usuario"?"WhatsApp confirmado pelo usuário.":
     w==="aceito_sem_confirmacao"?"WhatsApp: solicitação aceita pelo serviço, entrega ao celular não confirmada.":
+    w==="conta_pausada"?"WhatsApp pausado pelo serviço CallMeBot: mande a palavra resume para o bot no seu WhatsApp. As mensagens ficam guardadas.":
     "WhatsApp: entrega pendente; funcionamento ainda não confirmado.");
   if(avisos.length){ $("saude-radar").hidden=false; $("saude-radar").textContent=avisos.join(" "); }
   $("ordem").value=F.ordem; tudo();

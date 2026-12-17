@@ -198,6 +198,10 @@ class Avisos(unittest.TestCase):
         self.assertEqual(avisar.interpretar_whatsapp('Message queued. You will receive it soon.'), 'aceito_sem_confirmacao')
         self.assertEqual(avisar.interpretar_whatsapp('Message sent successfully'), 'aceito_sem_confirmacao')
         self.assertEqual(avisar.interpretar_whatsapp('Unexpected page'), 'resposta_desconhecida')
+        pausada = ('Message to: +[x] Text to send: oi Your Account is Paused due to technical issues. '
+                   'Please send the word " resume " to your bot to re-enable the service for your number.')
+        self.assertEqual(avisar.interpretar_whatsapp(pausada), 'conta_pausada')
+        self.assertTrue(avisar.pendente({'whatsapp': {'status': 'conta_pausada'}}, 'whatsapp'))
 
 
 if __name__ == '__main__':
