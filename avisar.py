@@ -88,13 +88,30 @@ def linha(i):
     return " · ".join(partes)
 
 
+def enviar_brevo(assunto, texto):
+    # Servidor próprio (desde 18/12/2026): e-mail pela API do Brevo, sem senha do Gmail.
+    corpo = json.dumps({"sender": {"name": "Radar Catarata", "email": os.environ["MAIL_FROM_EMAIL"]},
+                        "to": [{"email": os.environ["EMAIL_TO"]}], "subject": assunto,
+                        "textContent": texto}).encode("utf-8")
+    pedido = urllib.request.Request("https://api.brevo.com/v3/smtp/email", data=corpo, method="POST",
+                                    headers={"api-key": os.environ["BREVO_API_KEY"],
+                                             "content-type": "application/json", "accept": "application/json"})
+    with urllib.request.urlopen(pedido, timeout=45) as resposta:
+        resposta.read(4096)
+    print("e-mail enviado (Brevo)")
+    return True
+
+
 def enviar_email(novos, texto, assunto=None):
+    assunto = assunto or f"[Radar Catarata] {len(novos)} caso(s) novo(s) – {data_br(HOJE)}"
     user, senha = os.environ.get("GMAIL_USER"), os.environ.get("GMAIL_APP_PASSWORD")
     if not (user and senha):
-        print("e-mail não configurado (faltam GMAIL_USER/GMAIL_APP_PASSWORD)")
+        if all(os.environ.get(v) for v in ("BREVO_API_KEY", "MAIL_FROM_EMAIL", "EMAIL_TO")):
+            return enviar_brevo(assunto, texto)
+        print("e-mail não configurado (faltam GMAIL_USER/GMAIL_APP_PASSWORD ou BREVO_API_KEY)")
         return False
     msg = EmailMessage()
-    msg["Subject"] = assunto or f"[Radar Catarata] {len(novos)} caso(s) novo(s) – {data_br(HOJE)}"
+    msg["Subject"] = assunto
     msg["From"], msg["To"] = user, os.environ.get("EMAIL_TO") or user
     msg.set_content(texto)
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=45) as s:

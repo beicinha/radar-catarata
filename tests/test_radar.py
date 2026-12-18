@@ -205,6 +205,17 @@ class Avisos(unittest.TestCase):
 
 
 
+class EmailBrevo(unittest.TestCase):
+    def test_sem_gmail_usa_brevo(self):
+        env = {'BREVO_API_KEY': 'k', 'MAIL_FROM_EMAIL': 'a@b.c', 'EMAIL_TO': 'd@e.f'}
+        with patch.dict('os.environ', env, clear=True), patch.object(avisar, 'enviar_brevo', return_value=True) as b:
+            self.assertTrue(avisar.enviar_email([{}], 'texto'))
+        self.assertTrue(b.call_args[0][0].startswith('[Radar Catarata]'))
+
+    def test_sem_configuracao(self):
+        with patch.dict('os.environ', {}, clear=True), contextlib.redirect_stdout(io.StringIO()):
+            self.assertFalse(avisar.enviar_email([{}], 'texto'))
+
 class Distancia(unittest.TestCase):
     def test_base_barretos_e_coordenada(self):
         i = {'municipio': 'Barretos', 'uf': 'SP', 'dist_km': 79}
