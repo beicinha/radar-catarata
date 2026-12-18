@@ -15,6 +15,12 @@ O contexto do negócio (regras, contatos e andamento) está em `../AGENTS.md`, n
 - Painel: https://beicinha.github.io/radar-catarata/
 - Secrets usados (configurados no GitHub, nunca no código): `GMAIL_USER`, `GMAIL_APP_PASSWORD`, `CALLMEBOT_PHONE`, `CALLMEBOT_APIKEY`, opcional `EMAIL_TO`.
 
+## Servidor próprio (18/12/2026)
+- O radar também roda num servidor próprio, de hora em hora. A cada procura ele baixa daqui **só o código**; dados e caches ficam no servidor. Detalhes (endereço, acesso) em `../AGENTS.md`, fora deste repositório público.
+- Enquanto o fluxo do GitHub estiver ligado, e-mail e WhatsApp continuam saindo daqui e o servidor só procura e publica o painel. Quando o dono passar os avisos para o servidor, `radar.yml` fica desligado e os `dados.json`/caches deste repositório deixam de ser atualizados.
+- `avisar.py` aceita e-mail pela API do Brevo (`BREVO_API_KEY`, `MAIL_FROM_EMAIL`, `EMAIL_TO`) quando não há Gmail configurado.
+- Distâncias a partir de Barretos/SP (desde 18/12/2026); o painel deixa trocar para Monte Alto. Cada item guarda `coord` (latitude, longitude do município).
+
 ## Cuidados
 - Dependências: só Python 3, `curl` e `pypdf`.
 - Antes de mexer nos filtros de relevância, teste com `python3 avisar.py --teste`.
