@@ -13,6 +13,7 @@ from datetime import datetime, timezone, timedelta
 from html.parser import HTMLParser
 import unicodedata
 import analise_editais
+import consorcios
 import estrutura_municipal
 import plataformas
 import diarios_municipais
@@ -578,6 +579,9 @@ def revisar_dados(dados):
     revisados, ids = [], set()
     # Distâncias guardadas com outra base (ex.: Monte Alto até 18/12/2026) não valem mais sem coordenada.
     base_antiga = dados.get("base") not in (None, BASE_NOME)
+    # População de consórcio = soma das cidades consorciadas (não só a cidade-sede); 18/12/2026.
+    cache_cons = consorcios._carregar(consorcios.CACHE, {})
+    manual_cons = consorcios._carregar(consorcios.MANUAL, {})
     for item in dados.get("itens", []):
         i = regras.revisar_item(item)
         if not i or i.get("id") in ids:
@@ -601,6 +605,13 @@ def revisar_dados(dados):
         completar_coord(i)
         if base_antiga and not i.get("coord"):
             i["dist_km"] = None
+        sede = plataformas.ibge7(i.get("municipio"), i.get("uf"), IDX_MUN) if i.get("municipio") else None
+        i["publico"] = consorcios.publico(i, MUN, POP, str(sede) if sede else None, cache_cons, manual_cons)
+        pot = consorcios.potencial(i)
+        if pot:
+            i["potencial"] = pot
+        else:
+            i.pop("potencial", None)
         ids.add(i["id"])
         revisados.append(i)
     dados["itens"] = revisados
@@ -715,6 +726,11 @@ def main():
         aplicar_estrutura(pncp + diarios + privadas)
     except Exception:
         print("::warning::Falha na consulta de estrutura municipal; não concluir ausência de estrutura.")
+    try:
+        n = consorcios.aplicar(pncp, cache, MUN, HOJE)
+        print(f"  consórcios: {n} edital(is) lido(s) para achar as cidades consorciadas", flush=True)
+    except Exception:
+        print("::warning::Falha ao ler as cidades dos consórcios; população do consórcio fica sem soma.")
     print("4/4 Varrendo sites de OSS/AMEs...", flush=True)
     oss, status_oss = coletar_oss(vistos)
     dados = revisar_dados({"atualizado": AGORA.strftime("%Y-%m-%d %H:%M"), "base": BASE_NOME,

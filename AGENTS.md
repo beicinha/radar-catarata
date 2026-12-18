@@ -52,3 +52,8 @@ O contexto do negócio (regras, contatos e andamento) está em `../AGENTS.md`, n
 ## Mudança em 12/11/2026 (pedido do usuário)
 - Pedido: "atualizar a cada 1h e mandar caso apareça algo novo". Os informes a cada procura (mesmo sem novidade) foram **desligados** no fluxo; `--informe` continua disponível para uso manual.
 - Motivo da troca do agendamento: de 08/11 a 12/11 o cron `27 * * * *` gerou só 11 execuções (intervalos de 5 a 10 h). Cada procura leva 15 a 25 min.
+
+## Potencial de ganho e população de consórcio (18/12/2026, pedido do usuário)
+- `consorcios.py`: para órgão que é consórcio, lê a lista de municípios consorciados no próprio edital do PNCP (grupo de 4 ou mais cidades da UF citadas em sequência) e guarda em `cache_consorcios.json` (por CNPJ). A população do consórcio = soma das cidades (IBGE 2025) + cidade-sede. Sem lista no edital, a população fica sem soma (não usar os habitantes da sede como se fossem do consórcio). Tabela manual opcional: `consorcios_manual.json` `{cnpj: {"municipios": [ibge7...], "fonte": "..."}}`, sempre com fonte pública.
+- `potencial` de cada item = cirurgias previstas no edital (faco.qtd > 1) × valor da catarata; sem quantidade, estimativa de 3 cirurgias por 1.000 habitantes por ano (marcada como estimativa); sem valor, tabela SUS R$ 771,60. Preço abaixo de R$ 200 não é tratado como catarata. Órgão estadual sem quantidade: sem estimativa. Contratos (Mapeamento) não têm potencial.
+- Painel: ordem "Ganho" (no lugar de "Valor"), etiqueta "Potencial R$ ..." e "Consórcio X hab." nos cartões, bloco "Potencial de ganho" nos detalhes, busca também pelas cidades consorciadas.

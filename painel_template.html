@@ -37,7 +37,7 @@ header.sombra{box-shadow:0 1px 0 var(--line),0 8px 20px -18px rgba(0,0,0,.5)}
 .aba[aria-selected="true"]{background:var(--acc);color:var(--on-acc)}
 .ctl{display:flex;gap:5px;align-items:center;overflow-x:auto;scrollbar-width:none;padding:10px 0}
 .ctl::-webkit-scrollbar{display:none}
-.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 9px;font-size:13px;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 8px;font-size:13px;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
 .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .sep{flex:none;width:1px;height:22px;background:var(--line);margin:0}
 
@@ -61,6 +61,7 @@ header.sombra{box-shadow:0 1px 0 var(--line),0 8px 20px -18px rgba(0,0,0,.5)}
 .est{grid-row:1;grid-column:3;align-self:center;border:none;background:none;font-size:21px;line-height:1;color:var(--mut);cursor:pointer;padding:0 0 0 6px;margin:-4px -2px -4px 0}
 .est[aria-pressed="true"]{color:var(--gold)}
 .tg{font-size:12.5px;border-radius:7px;padding:3px 8px;background:var(--bg);white-space:nowrap;font-variant-numeric:tabular-nums}
+.tg.pot{background:var(--acc-s);color:var(--acc);font-weight:600}
 .tg.ok{background:var(--ok-s);color:var(--ok)} .tg.w{background:var(--warn-s);color:var(--warn)} .tg.b{background:var(--bad-s);color:var(--bad)} .tg.a{background:var(--acc-s);color:var(--acc)}
 .mais{width:100%;margin-top:10px;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px;font-weight:600;color:var(--acc);cursor:pointer}
 .vazio{text-align:center;color:var(--mut);padding:40px 10px}
@@ -118,7 +119,7 @@ details.bl ul{margin:8px 0 0;padding-left:18px;font-size:13px;display:grid;gap:4
   <div class="cards" id="lista"></div>
   <footer>
     <div><label for="base">Distâncias em linha reta a partir de</label> <select id="base"><option value="barretos">Barretos</option><option value="montealto">Monte Alto</option></select></div>
-    <div>Valor da catarata comparado com a tabela SUS (R$ 771,60). A leitura dos editais é automática: confira sempre no edital.</div>
+    <div>Valor da catarata comparado com a tabela SUS (R$ 771,60). <b>Potencial</b> = cirurgias previstas no edital × valor da catarata; sem quantidade no edital, estimativa de 3 cirurgias por mil habitantes por ano (≈); sem valor, tabela SUS. Em consórcio, a população é a soma das cidades consorciadas. A leitura dos editais é automática: confira sempre no edital.</div>
     <details><summary id="fontes-t">Fontes desta atualização</summary><ul id="fontes"></ul></details>
     <div><button type="button" class="lk" id="ver-desc"></button></div>
   </footer>
@@ -143,6 +144,8 @@ const dias = dt => { if(!dt) return null; const d=new Date(dt.length<=10?dt+"T23
 // Texto do prazo: datas absurdas do PNCP (ex.: ano 3031) não viram "366 mil dias".
 const prazoTxt = (d,dt) => d==null?"":d<0?"encerrado":d===0?"hoje":d===1?"amanhã":d<=120?d+" dias":(+dt.slice(0,4)>2100?"sem prazo definido":"até "+fdata(dt).slice(3));
 const habCurto = h => !h?"":h>=1e6?(h/1e6).toLocaleString("pt-BR",{maximumFractionDigits:1})+" mi hab.":h>=1e4?nfmt(h/1e3)+" mil hab.":nfmt(h)+" hab.";
+const potTxt = p => p ? (p.base==="estimativa"?"≈ ":"")+curto(p.total) : "";
+const pubCurto = u => !u||!u.tipo ? "" : u.tipo==="consorcio" ? (u.pop?"Consórcio "+habCurto(u.pop):"Consórcio") : u.tipo==="estadual" ? "Órgão estadual" : habCurto(u.pop);
 const titulo = s => { s=String(s||"").trim(); return s && s===s.toUpperCase() ? s.toLowerCase().replace(/(^|[\s(/-])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase()).replace(/\b(De|Da|Do|Das|Dos|E|Em)\b/g,w=>w.toLowerCase()) : s; };
 
 /* Cidade-base das distâncias (pedido de 18/12/2026: ver o que fica perto de Barretos) */
@@ -179,7 +182,9 @@ D.itens.forEach(it=>{
   it.idade = it.primeira_vez ? (ref - new Date(it.primeira_vez+"T00:00"))/864e5 : 999;
   it.d = dias(it.encerramento);
   it.vig = it.vigencia_fim ? dias(it.vigencia_fim) : null;
-  it.busca = norm([it.municipio,it.uf,it.orgao,it.objeto,it.modalidade,(it.vencedores||[]).join(" "),it.plataforma_nome].join(" "));
+  it.pub = it.publico || {};
+  it.pot = it.potencial ? it.potencial.total : 0;
+  it.busca = norm([it.municipio,it.uf,it.orgao,it.objeto,it.modalidade,(it.vencedores||[]).join(" "),it.plataforma_nome,(it.pub.nomes||[]).join(" ")].join(" "));
 });
 
 /* Abas */
@@ -190,7 +195,7 @@ const ABAS = [
   {id:"contratos", nome:"Contratos", f:i=>marc[i.id]!=="desc" && i.mapa && (i.vig==null || i.vig>=-90)},
   {id:"salvos", nome:"Salvos", f:i=>marc[i.id]==="acomp"},
   {id:"desc", nome:"Descartados", f:i=>marc[i.id]==="desc", oculta:true}];
-const ORDENS = [["perto","Perto"],["prazo","Prazo"],["valor","Valor"]];
+const ORDENS = [["perto","Perto"],["prazo","Prazo"],["ganho","Ganho"]];
 let aba = "abertos"; try { const v=sessionStorage.getItem("radar-aba"); if(ABAS.some(x=>x.id===v)) aba=v; } catch(e){}
 let ordem = ORDENS.some(o=>o[0]===pref("ordem2")) ? pref("ordem2") : "perto";
 let soCat = !!pref("socat2"), perto300 = !!pref("perto2"), q = "", limite = PAG;
@@ -205,10 +210,11 @@ function lista(id){
 function ordenar(r){
   const fim = i => { const dt=i.mapa?i.vigencia_fim:i.encerramento; return dt?new Date(dt).getTime():9e15; };
   const km = i => i.dist_km ?? 9e9;
-  const val = i => (i.faco&&i.faco.valor) || 0;
+  // Potencial = pacientes x valor por cirurgia (pedido de 18/12/2026); nos contratos, o valor do contrato.
+  const g = i => aba==="contratos" ? (i.valor_total||0) : i.pot;
   const f = {perto:(a,b)=>km(a)-km(b)||fim(a)-fim(b),
              prazo:(a,b)=>fim(a)-fim(b)||km(a)-km(b),
-             valor:(a,b)=>(aba==="contratos"?0:val(b)-val(a))||((b.valor_total||0)-(a.valor_total||0))}[ordem];
+             ganho:(a,b)=>g(b)-g(a)||km(a)-km(b)}[ordem];
   return r.sort(f);
 }
 
@@ -238,8 +244,10 @@ function tagsCartao(i){
     if(i.credenciamento_aberto) t.push('<span class="tg ok">Credenciamento</span>');
     return t.join("");
   }
+  if(i.potencial) t.push(`<span class="tg pot" title="Pacientes × valor por cirurgia">Potencial ${potTxt(i.potencial)}</span>`);
   if(i.faco){ const x=i.faco.valor/SUS; t.push(`<span class="tg ${x>=1.8?"ok":"a"}">Catarata ${brl(i.faco.valor)}</span>`); }
-  else t.push(`<span class="tg a">${esc(i.categoria||"")}</span>`);
+  else if(!i.potencial) t.push(`<span class="tg a">${esc(i.categoria||"")}</span>`);
+  if(i.pub.tipo==="consorcio") t.push(`<span class="tg">${pubCurto(i.pub)}</span>`);
   if(i.d!=null) t.push(`<span class="tg ${i.d<=10?"b":""}">${i.d<=120?"encerra ":""}${prazoTxt(i.d,i.encerramento)}</span>`);
   if(i.sit==="vencedor") t.push('<span class="tg w">Com credenciado</span>');
   else if(i.sit==="diario"&&!i.chamada_diario) t.push('<span class="tg">Diário oficial</span>');
@@ -258,7 +266,7 @@ function cartao(i,n){
 }
 function conteudo(){
   const r=ordenar(lista(aba));
-  const ordTxt={perto:"mais perto de "+BASES[base].nome+" primeiro",prazo:aba==="contratos"?"vencimento mais próximo primeiro":"prazo mais curto primeiro",valor:"maior valor primeiro"}[ordem];
+  const ordTxt={perto:"mais perto de "+BASES[base].nome+" primeiro",prazo:aba==="contratos"?"vencimento mais próximo primeiro":"prazo mais curto primeiro",ganho:aba==="contratos"?"maior valor primeiro":"maior ganho possível (pacientes × valor) primeiro"}[ordem];
   $("cont").textContent = `${r.length} ${aba==="contratos"?(r.length===1?"contrato":"contratos"):(r.length===1?"resultado":"resultados")} · ${ordTxt}`;
   const vazio = aba==="salvos" ? "Nenhum salvo ainda. Toque na estrela ☆ de um cartão para guardar aqui."
     : aba==="desc" ? "Nada descartado." : "Nada encontrado. Tente tirar um filtro ou limpar a busca.";
@@ -274,6 +282,24 @@ const CURTO={"Exige estrutura própria (clínica/centro cirúrgico)":"Clínica p
   "Equipamentos próprios (faco, microscópio)":"Equipamento próprio","Empresa fornece LIO/insumos":"Empresa leva LIO/insumos","Consórcio de empresas vedado":"Sem consórcio","Aceita consórcio de empresas":"Aceita consórcio",
   "Órgão cede o centro cirúrgico/hospital":"Órgão cede centro cirúrgico","Órgão fornece insumos/lentes":"Órgão dá insumos/LIO","Órgão faz o transporte dos pacientes":"Órgão faz transporte"};
 const FORTES=/Clínica própria|Atender no município|km do município|CRM-|Capital mínimo|Equipamento próprio/;
+function blocoPotencial(i){
+  const p=i.potencial, u=i.pub, partes=[];
+  if(p){
+    const pac = p.base==="edital" ? `${nfmt(p.pacientes)} cirurgias previstas no edital` : `≈ ${nfmt(p.pacientes)} cirurgias por ano (estimativa: 3 por mil habitantes)`;
+    const val = p.valor_base==="edital" ? `${brl(p.valor,2)} (valor do edital)` : `${brl(p.valor,2)} (tabela SUS; o edital não traz o valor)`;
+    partes.push(`<p><b style="font-size:17px">${potTxt(p)}</b>${p.base==="estimativa"?" por ano":""}</p><p class="nota">${pac} × ${val}</p>`);
+  }
+  if(u.tipo==="consorcio"){
+    partes.push(u.pop ? `<p>Consórcio de <b>${u.cidades} cidades</b>, ${nfmt(u.pop)} habitantes no total (IBGE 2025, soma das cidades; a cidade-sede sozinha tem ${i.habitantes?nfmt(i.habitantes):"–"}).</p>`
+      : `<p>Consórcio: o edital não lista as cidades consorciadas, então a população total não foi somada${i.habitantes?` (a cidade-sede sozinha tem ${nfmt(i.habitantes)} habitantes)`:""}.</p>`);
+    if((u.nomes||[]).length) partes.push(`<details><summary class="nota" style="cursor:pointer;color:var(--acc)">Ver as ${u.nomes.length} cidades</summary><p class="nota" style="margin-top:4px">${esc(u.nomes.join(", "))}</p><p class="nota">Fonte: ${esc(u.fonte||"edital")}</p></details>`);
+  } else if(u.tipo==="estadual" && p){
+    partes.push('<p class="nota">Órgão estadual: atende várias cidades; a população não foi estimada.</p>');
+  } else if(u.tipo==="municipio" && u.pop && p && p.base==="estimativa"){
+    partes.push(`<p class="nota">${esc(i.municipio)} tem ${nfmt(u.pop)} habitantes (IBGE 2025).</p>`);
+  }
+  return partes.length ? `<div class="bl"><h3>Potencial de ganho</h3>${partes.join("")}</div>` : "";
+}
 function detalhe(id){
   const i=D.itens.find(x=>x.id===id); if(!i) return; const m=marc[i.id];
   const x=i.faco?i.faco.valor/SUS:0, req=i.req&&i.req.status==="ok"?i.req:null;
@@ -295,7 +321,8 @@ function detalhe(id){
   $("dlg-c").innerHTML=`
     <div class="dlg-t"><div><h2>${esc(i.municipio?i.municipio+" / "+i.uf:titulo(i.orgao))}</h2><p>${esc(titulo(i.orgao))}</p></div><button type="button" class="x" data-fechar aria-label="Fechar">✕</button></div>
     <div class="fatos">${valor}${prazo}${fato("Distância",i.dist_km!=null?nfmt(i.dist_km)+" km":"","de "+BASES[base].nome)}</div>
-    <div class="tags">${i.novo?'<span class="tg w">Novo</span>':""}${sit}${i.categoria?`<span class="tg a">${esc(i.categoria)}</span>`:""}${i.habitantes?`<span class="tg">${habCurto(i.habitantes)}</span>`:""}</div>
+    <div class="tags">${i.novo?'<span class="tg w">Novo</span>':""}${sit}${i.categoria?`<span class="tg a">${esc(i.categoria)}</span>`:""}${pubCurto(i.pub)?`<span class="tg">${pubCurto(i.pub)}</span>`:""}</div>
+    ${blocoPotencial(i)}
     <div class="bl"><h3>${i.fonte==="Diário Oficial"?"Trecho do diário":"O que é"}</h3><p>${esc(i.objeto)}</p>${i.faco&&i.faco.desc?`<p class="nota">Item de catarata: ${esc(i.faco.desc)}</p>`:""}</div>
     ${(i.vencedores||[]).length?`<div class="bl"><h3>${i.mapa?"Quem atende":"Já credenciados"}</h3><p>${esc(i.vencedores.map(titulo).join(" · "))}</p></div>`:""}
     ${exige.length||oferece.length?`<div class="bl"><h3>Conferir no edital</h3><div class="tags">${oferece.map(t=>`<span class="tg ok">${esc(t)}</span>`).join("")}${exige.map(t=>`<span class="tg ${FORTES.test(t)?"w":""}">${esc(t)}</span>`).join("")}</div><p class="nota" style="margin-top:6px">Leitura automática do edital: indícios, não garantia.</p></div>`

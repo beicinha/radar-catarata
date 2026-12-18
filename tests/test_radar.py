@@ -10,6 +10,7 @@ from datetime import timedelta
 import analise_editais
 import avisar
 import coletor
+import consorcios
 import regras
 
 
@@ -233,6 +234,51 @@ class Distancia(unittest.TestCase):
         r = coletor.revisar_dados(dados)
         self.assertEqual(r['base'], 'Barretos/SP')
         self.assertIsNone(r['itens'][0]['dist_km'])
+
+class Consorcio(unittest.TestCase):
+    MUN = {"3505500": ["Barretos", 0, 0], "3509502": ["Colina", 0, 0], "3528007": ["Jaborandi", 0, 0],
+           "3523206": ["Guaíra", 0, 0], "3550605": ["São Paulo", 0, 0], "3542602": ["Registro", 0, 0]}
+    POP = {"3505500": 120000, "3509502": 18000, "3528007": 6000, "3523206": 40000}
+
+    def test_lista_de_cidades_do_edital(self):
+        texto = ("O consórcio é formado pelos municípios de Barretos, Colina, Jaborandi e Guaíra. "
+                 + "x" * 300 + " Registro de preços em São Paulo.")
+        self.assertEqual(consorcios.cidades_no_texto(texto, "SP", self.MUN),
+                         ["3505500", "3509502", "3523206", "3528007"])
+
+    def test_citacao_solta_nao_vira_lista(self):
+        texto = "Sede em Barretos. " + "y" * 200 + " Atendimento em Colina."
+        self.assertEqual(consorcios.cidades_no_texto(texto, "SP", self.MUN), [])
+
+    def test_populacao_do_consorcio_soma_as_cidades(self):
+        item = {"id": "pncp:12345678000199/2026/1", "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE", "habitantes": 120000}
+        cache = {"12345678000199": {"municipios": ["3509502", "3528007", "3523206"], "fonte": "edital"}}
+        u = consorcios.publico(item, self.MUN, self.POP, "3505500", cache, {})
+        self.assertEqual((u["tipo"], u["cidades"], u["pop"]), ("consorcio", 4, 184000))
+
+    def test_consorcio_sem_lista_nao_usa_habitantes_da_sede(self):
+        item = {"id": "pncp:12345678000199/2026/1", "orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE", "habitantes": 120000}
+        u = consorcios.publico(item, self.MUN, self.POP, "3505500", {}, {})
+        self.assertIsNone(u["pop"])
+
+    def test_potencial_com_quantidade_do_edital(self):
+        p = consorcios.potencial({"categoria": "Catarata", "faco": {"qtd": 10000, "valor": 964.5}})
+        self.assertEqual((p["pacientes"], p["total"], p["base"]), (10000, 9645000, "edital"))
+
+    def test_potencial_estimado_pela_populacao_com_valor_sus(self):
+        p = consorcios.potencial({"categoria": "Catarata", "publico": {"tipo": "municipio", "pop": 100000}})
+        self.assertEqual((p["pacientes"], p["valor_base"], p["base"]), (300, "SUS", "estimativa"))
+        self.assertEqual(p["total"], round(300 * 771.60))
+
+    def test_preco_baixo_demais_nao_e_catarata(self):
+        p = consorcios.potencial({"categoria": "Oftalmologia", "objeto": "consultas",
+                                  "faco": {"qtd": 9000, "valor": 90.12}})
+        self.assertIsNone(p)
+
+    def test_consulta_sem_cirurgia_nao_tem_potencial(self):
+        self.assertIsNone(consorcios.potencial({"categoria": "Oftalmologia", "objeto": "consultas oftalmológicas",
+                                                "publico": {"pop": 50000}}))
+
 
 if __name__ == '__main__':
     unittest.main()
