@@ -40,6 +40,22 @@ header.sombra{box-shadow:0 1px 0 var(--line),0 8px 20px -18px rgba(0,0,0,.5)}
 .chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 8px;font-size:13px;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
 .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .sep{flex:none;width:1px;height:22px;background:var(--line);margin:0}
+.chip .n{display:inline-block;min-width:17px;padding:0 5px;margin-left:4px;border-radius:999px;background:var(--acc);color:var(--on-acc);font-size:11.5px;font-weight:700;line-height:17px;text-align:center}
+.ativos{display:flex;gap:5px;flex-wrap:wrap;align-items:center;padding:0 0 9px;margin-top:-3px}
+.ativos[hidden]{display:none}
+.ativo{border:none;background:var(--acc-s);color:var(--acc);border-radius:999px;padding:4px 9px;font-size:12.5px;cursor:pointer}
+.ativo::after{content:" ✕";opacity:.7}
+.ativos .lk{font-size:12.5px;margin-left:2px}
+.fg{display:grid;gap:7px}
+.fg h3{margin:0;font-size:11.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--mut);font-weight:600}
+.ops{display:flex;flex-wrap:wrap;gap:6px}
+.op{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 11px;font-size:13.5px;cursor:pointer;font-variant-numeric:tabular-nums}
+.op small{opacity:.6;margin-left:5px}
+.op[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.op:disabled{opacity:.35;cursor:default}
+.pe{position:sticky;bottom:calc(-22px - env(safe-area-inset-bottom));margin-bottom:calc(-22px - env(safe-area-inset-bottom));padding:10px 0 calc(22px + env(safe-area-inset-bottom));display:flex;gap:8px;background:var(--card);border-top:1px solid var(--line)}
+.pe .btn{flex:1}
+.pe .btn.pri{flex:2}
 
 /* Lista */
 .aviso{margin:4px 0 8px;padding:9px 12px;border-radius:10px;background:var(--warn-s);color:var(--warn);font-size:13px}
@@ -111,6 +127,7 @@ details.bl ul{margin:8px 0 0;padding-left:18px;font-size:13px;display:grid;gap:4
   <input type="search" id="q" class="busca" placeholder="Buscar cidade, órgão ou empresa" aria-label="Buscar" autocomplete="off">
   <div class="abas" role="tablist" id="abas"></div>
   <div class="ctl" id="ctl" role="group" aria-label="Ordem e filtros"></div>
+  <div class="ativos" id="ativos" hidden></div>
 </div></header>
 
 <main class="wrap">
@@ -198,14 +215,51 @@ const ABAS = [
 const ORDENS = [["perto","Perto"],["prazo","Prazo"],["ganho","Ganho"]];
 let aba = "abertos"; try { const v=sessionStorage.getItem("radar-aba"); if(ABAS.some(x=>x.id===v)) aba=v; } catch(e){}
 let ordem = ORDENS.some(o=>o[0]===pref("ordem2")) ? pref("ordem2") : "perto";
-let soCat = !!pref("socat2"), perto300 = !!pref("perto2"), q = "", limite = PAG;
+let q = "", limite = PAG;
 
-function lista(id){
+/* Filtros (pedido de 18/12/2026: voltar a ter filtros para selecionar, sem poluir a tela) */
+const F0 = () => ({tipo:[], uf:[], km:0, quem:[], sit:[], prazo:0, vmin:0, gmin:0});
+let F = Object.assign(F0(), pref("filtros3") || {});
+if(pref("filtros3")==null){ if(pref("socat2")) F.tipo=["Catarata"]; if(pref("perto2")) F.km=300; }
+const salvaF = () => pref("filtros3", F);
+const quem = i => i.fonte==="Site OSS/AME" ? "oss" : (i.pub.tipo || "municipio");
+const editalAba = () => aba!=="contratos";
+const GRUPOS = [
+  {k:"tipo", nome:"Tipo", multi:true, ops:[["Catarata","Catarata"],["Oftalmologia","Oftalmologia"],["Mutirão cirúrgico","Mutirão"],["Chamamento médico","Chamamento médico"]], t:(i,v)=>i.categoria===v},
+  {k:"km", nome:()=>"Distância de "+BASES[base].nome, ops:[[0,"Qualquer"],[100,"até 100 km"],[200,"até 200 km"],[300,"até 300 km"],[500,"até 500 km"]], t:(i,v)=>i.dist_km!=null&&i.dist_km<=v},
+  {k:"quem", nome:"Quem contrata", multi:true, ops:[["municipio","Prefeitura"],["consorcio","Consórcio"],["estadual","Estado"],["oss","OSS / AME"]], t:(i,v)=>quem(i)===v},
+  {k:"sit", nome:"Situação", multi:true, ab:editalAba, ops:[["aberto","Sem credenciado ainda"],["vencedor","Já tem credenciado"]], t:(i,v)=>i.sit===v},
+  {k:"prazo", nome:"Encerra em", ab:editalAba, ops:[[0,"Qualquer"],[7,"até 7 dias"],[15,"até 15 dias"],[30,"até 30 dias"]], t:(i,v)=>i.d!=null&&i.d>=0&&i.d<=v},
+  {k:"vmin", nome:"Valor da catarata", ab:editalAba, ops:[[0,"Qualquer"],[772,"acima do SUS"],[1000,"R$ 1.000 ou mais"],[1500,"R$ 1.500 ou mais"]], t:(i,v)=>!!i.faco&&i.faco.valor>=v},
+  {k:"gmin", nome:"Ganho possível", ab:editalAba, ops:[[0,"Qualquer"],[5e5,"R$ 500 mil ou mais"],[1e6,"R$ 1 mi ou mais"],[5e6,"R$ 5 mi ou mais"]], t:(i,v)=>i.pot>=v},
+  {k:"uf", nome:"Estado", multi:true, ops:null, t:(i,v)=>i.uf===v}];
+const gruposAba = () => GRUPOS.filter(g=>!g.ab||g.ab());
+const passa = (i,g,v) => g.multi ? (!v.length || v.some(x=>g.t(i,x))) : (!v || g.t(i,v));
+function opsDe(g, sem){
+  if(g.ops) return g.ops;
+  const n={}; sem.forEach(i=>{ if(i.uf) n[i.uf]=(n[i.uf]||0)+1; }); F.uf.forEach(u=>{ if(!(u in n)) n[u]=0; });
+  return Object.entries(n).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([u])=>[u,u]);
+}
+function ativosLista(){
+  const a=[];
+  gruposAba().forEach(g=>{
+    const v=F[g.k];
+    if(g.multi) v.forEach(x=>{ const o=(g.ops||[]).find(o=>o[0]===x); a.push([g.k,x,o?o[1]:x]); });
+    else if(v){ const o=g.ops.find(o=>o[0]===v); a.push([g.k,v,o?o[1]:v]); }
+  });
+  return a;
+}
+function mudaF(k,v){
+  const g=GRUPOS.find(g=>g.k===k); if(!g) return;
+  if(g.multi){ const s=new Set(F[k]); s.has(v)?s.delete(v):s.add(v); F[k]=[...s]; }
+  else F[k] = F[k]===v ? 0 : v;
+  salvaF(); limite=PAG;
+}
+
+function lista(id, sem){
   const A=ABAS.find(a=>a.id===id), t=norm(q).split(/\s+/).filter(Boolean);
-  return D.itens.filter(i=>A.f(i)
-    && (!soCat || i.categoria==="Catarata")
-    && (!perto300 || (i.dist_km!=null && i.dist_km<=300))
-    && t.every(w=>i.busca.includes(w)));
+  const gs=GRUPOS.filter(g=>g.k!==sem && (!g.ab || id!=="contratos"));
+  return D.itens.filter(i=>A.f(i) && gs.every(g=>passa(i,g,F[g.k])) && t.every(w=>i.busca.includes(w)));
 }
 function ordenar(r){
   const fim = i => { const dt=i.mapa?i.vigencia_fim:i.encerramento; return dt?new Date(dt).getTime():9e15; };
@@ -223,8 +277,11 @@ function topo(){
   $("abas").innerHTML = ABAS.filter(a=>!a.oculta||a.id===aba).map(a=>`<button type="button" class="aba" role="tab" data-aba="${a.id}" aria-selected="${a.id===aba}">${a.nome}<b>${lista(a.id).length}</b></button>`).join("");
   $("ctl").innerHTML = ORDENS.map(([k,t])=>`<button type="button" class="chip" data-ordem="${k}" aria-pressed="${ordem===k}">${t}</button>`).join("")
     + `<span class="sep"></span>`
-    + `<button type="button" class="chip" data-f="cat" aria-pressed="${soCat}">Catarata</button>`
-    + `<button type="button" class="chip" data-f="300" aria-pressed="${perto300}">Até 300 km</button>`;
+    + `<button type="button" class="chip" data-filtros aria-haspopup="dialog">Filtros${(()=>{const n=ativosLista().length;return n?`<span class="n">${n}</span>`:"";})()}</button>`;
+  const a=ativosLista();
+  $("ativos").hidden=!a.length;
+  $("ativos").innerHTML=a.map(([k,v,t])=>`<button type="button" class="ativo" data-rm="${esc(k)}" data-v="${esc(v)}" title="Tirar este filtro">${esc(t)}</button>`).join("")
+    + (a.length>1?'<button type="button" class="lk" data-limpar>limpar tudo</button>':"");
 }
 
 /* Cartões */
@@ -301,7 +358,7 @@ function blocoPotencial(i){
   return partes.length ? `<div class="bl"><h3>Potencial de ganho</h3>${partes.join("")}</div>` : "";
 }
 function detalhe(id){
-  const i=D.itens.find(x=>x.id===id); if(!i) return; const m=marc[i.id];
+  const i=D.itens.find(x=>x.id===id); if(!i) return; const m=marc[i.id]; dlgModo="det";
   const x=i.faco?i.faco.valor/SUS:0, req=i.req&&i.req.status==="ok"?i.req:null;
   const fato=(k,v,s)=>`<div><span>${k}</span><b>${v||"–"}</b><span>${s||"&nbsp;"}</span></div>`;
   const prazo = i.mapa ? fato("Vigência", i.vigencia_fim?fdata(i.vigencia_fim):"", i.vig!=null?(i.vig<0?"já venceu":"faltam "+prazoTxt(i.vig,i.vigencia_fim)):"")
@@ -339,17 +396,41 @@ function detalhe(id){
   $("dlg-c").scrollTop=0;
 }
 
+/* Janela de filtros */
+let dlgModo = "det";
+function filtros(){
+  dlgModo="filtros";
+  const html=gruposAba().map(g=>{
+    const sem=lista(aba,g.k), nome=typeof g.nome==="function"?g.nome():g.nome;
+    const ops=opsDe(g,sem).map(([v,t])=>{
+      const on=g.multi?F[g.k].includes(v):F[g.k]===v, n=(!g.multi&&!v)?sem.length:sem.filter(i=>g.t(i,v)).length;
+      return !n&&!on ? "" : `<button type="button" class="op" data-g="${g.k}" data-v="${esc(v)}" aria-pressed="${on}">${esc(t)}<small>${n}</small></button>`;
+    }).join("");
+    return `<div class="fg"><h3>${esc(nome)}</h3><div class="ops">${ops||'<span class="nota">Nada nesta aba.</span>'}</div></div>`;
+  }).join("");
+  const n=lista(aba).length;
+  $("dlg-c").innerHTML=`
+    <div class="dlg-t"><div><h2>Filtros</h2><p>${esc(ABAS.find(a=>a.id===aba).nome)} · toque para ligar ou desligar</p></div><button type="button" class="x" data-fechar aria-label="Fechar">✕</button></div>
+    ${html}
+    <div class="pe"><button type="button" class="btn" data-limpar>Limpar</button><button type="button" class="btn pri" data-fechar>Ver ${n} ${n===1?"resultado":"resultados"}</button></div>`;
+  if(!$("dlg").open){ $("dlg").showModal(); $("dlg-c").scrollTop=0; }
+}
+
 /* Eventos */
 $("abas").addEventListener("click",e=>{ const b=e.target.closest("[data-aba]"); if(!b) return; aba=b.dataset.aba; limite=PAG; try{sessionStorage.setItem("radar-aba",aba);}catch(x){} tudo(); window.scrollTo({top:0,behavior:"smooth"}); });
 $("ctl").addEventListener("click",e=>{
   const o=e.target.closest("[data-ordem]"), f=e.target.closest("[data-f]");
+  if(e.target.closest("[data-filtros]")){ filtros(); return; }
   if(o){ ordem=o.dataset.ordem; pref("ordem2",ordem); }
-  else if(f&&f.dataset.f==="cat"){ soCat=!soCat; pref("socat2",soCat); }
-  else if(f&&f.dataset.f==="300"){ perto300=!perto300; pref("perto2",perto300); }
   else return;
   limite=PAG; tudo();
 });
 $("q").addEventListener("input",e=>{ q=e.target.value; limite=PAG; tudo(); });
+$("ativos").addEventListener("click",e=>{
+  const r=e.target.closest("[data-rm]");
+  if(r){ const g=GRUPOS.find(g=>g.k===r.dataset.rm); mudaF(g.k, g.multi?r.dataset.v:+r.dataset.v); tudo(); return; }
+  if(e.target.closest("[data-limpar]")){ F=F0(); salvaF(); limite=PAG; tudo(); }
+});
 $("lista").addEventListener("click",e=>{
   if(e.target.id==="mais"){ limite+=PAG; conteudo(); return; }
   const c=e.target.closest("[data-id]"); if(!c) return;
@@ -359,6 +440,9 @@ $("lista").addEventListener("click",e=>{
 $("lista").addEventListener("keydown",e=>{ if(e.key==="Enter"&&e.target.dataset.id) detalhe(e.target.dataset.id); });
 $("dlg").addEventListener("click",e=>{
   if(e.target===$("dlg")||e.target.closest("[data-fechar]")){ $("dlg").close(); return; }
+  const op=e.target.closest("[data-g]");
+  if(op){ const g=GRUPOS.find(g=>g.k===op.dataset.g); mudaF(g.k, g.multi?op.dataset.v:+op.dataset.v); const y=$("dlg-c").scrollTop; filtros(); $("dlg-c").scrollTop=y; tudo(); return; }
+  if(e.target.closest("[data-limpar]")){ F=F0(); salvaF(); limite=PAG; filtros(); tudo(); return; }
   const b=e.target.closest("[data-acao]"); if(!b) return;
   marcar(b.dataset.id,b.dataset.acao);
   if(b.dataset.acao==="desc"){ $("dlg").close(); tudo(); } else { detalhe(b.dataset.id); tudo(); }
