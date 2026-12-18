@@ -204,5 +204,24 @@ class Avisos(unittest.TestCase):
         self.assertTrue(avisar.pendente({'whatsapp': {'status': 'conta_pausada'}}, 'whatsapp'))
 
 
+
+class Distancia(unittest.TestCase):
+    def test_base_barretos_e_coordenada(self):
+        i = {'municipio': 'Barretos', 'uf': 'SP', 'dist_km': 79}
+        coletor.completar_coord(i)
+        self.assertEqual(i['dist_km'], 0)
+        self.assertEqual(len(i['coord']), 2)
+        m = {'municipio': 'Monte Alto', 'uf': 'SP', 'dist_km': 0}
+        coletor.completar_coord(m)
+        self.assertTrue(70 <= m['dist_km'] <= 90)
+
+    def test_distancia_antiga_sem_coordenada_e_descartada(self):
+        dados = {'base': 'Monte Alto/SP', 'itens': [
+            {'id': 'x', 'fonte': 'Site OSS/AME', 'municipio': '', 'uf': '', 'dist_km': 300,
+             'objeto': 'chamamento oftalmologia catarata'}]}
+        r = coletor.revisar_dados(dados)
+        self.assertEqual(r['base'], 'Barretos/SP')
+        self.assertIsNone(r['itens'][0]['dist_km'])
+
 if __name__ == '__main__':
     unittest.main()

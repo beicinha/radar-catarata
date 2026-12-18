@@ -29,7 +29,7 @@ Painel que junta, num só lugar, as oportunidades de catarata e oftalmologia.
 - `dados.json`: os dados da última coleta.
 - `fontes_oss.json`: os sites monitorados. Para incluir um site, acrescente `{"nome": "...", "uf": "SP", "url": "..."}`.
 - `cache_pncp.json` e `vistos_oss.json`: memória entre as coletas, para saber o que é novo.
-- `municipios.json`: coordenadas dos municípios, usadas no cálculo da distância até Monte Alto.
+- `municipios.json`: coordenadas dos municípios, usadas no cálculo da distância até Barretos (base escolhida no painel: Barretos ou Monte Alto).
 
 ## Limites
 - Municípios com até 20 mil habitantes podem publicar só no Diário Oficial até abril de 2027. Esses editais não aparecem.

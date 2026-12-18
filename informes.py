@@ -17,7 +17,7 @@ def detalhe(tipo, dados, itens, indice):
         sem = sum(r.get('status') in ('sem_texto', 'sem_arquivo', 'erro') for r in reqs)
         return f'Leitura automática na base: {ok} editais com texto analisado; {sem} sem leitura completa. Conferir os documentos originais.'
     if tipo == 'distancia':
-        return 'As distâncias do Radar são em linha reta, a partir de Monte Alto/SP. Não são quilometragem de estrada nem prova de atendimento ao raio exigido no edital.'
+        return 'As distâncias do Radar são em linha reta, a partir de Barretos/SP. Não são quilometragem de estrada nem prova de atendimento ao raio exigido no edital.'
     if tipo == 'vencendo':
         hoje = (dados.get('atualizado') or '')[:10]
         mapa = sorted((i for i in dados.get('itens', []) if i.get('fonte') == 'Mapeamento' and i.get('vigencia_fim')

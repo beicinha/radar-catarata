@@ -25,8 +25,10 @@ BRT = timezone(timedelta(hours=-3))
 AGORA = datetime.now(BRT)
 HOJE = AGORA.strftime("%Y-%m-%d")
 
-# Base para cálculo de distância: Monte Alto/SP
-BASE = (-21.2655, -48.4971)
+# Base para cálculo de distância: Barretos/SP (pedido de 18/12/2026; antes era Monte Alto/SP).
+# O painel também deixa escolher Monte Alto, usando a coordenada ("coord") de cada item.
+BASE_NOME = "Barretos/SP"
+BASE = (-20.5531, -48.5698)
 
 # Palavras pesquisadas (inclui grafias erradas comuns em editais, como "multirão")
 TERMOS = ["catarata", "cirurgia de catarata", "cirurgias de catarata", "facoemulsificação",
@@ -125,6 +127,19 @@ def dist_km(ibge):
     la2, lo2 = math.radians(m[1]), math.radians(m[2])
     a = math.sin((la2 - la1) / 2) ** 2 + math.cos(la1) * math.cos(la2) * math.sin((lo2 - lo1) / 2) ** 2
     return round(2 * 6371 * math.asin(math.sqrt(a)))
+
+
+IDX_MUN = plataformas.indice_municipios(MUN)
+
+
+def completar_coord(i):
+    """Guarda a coordenada do município (o painel mede a distância a partir da base escolhida)
+    e recalcula a distância de itens preservados de rodadas anteriores."""
+    ib = plataformas.ibge7(i.get("municipio"), i.get("uf"), IDX_MUN) if i.get("municipio") else None
+    m = MUN.get(str(ib or ""))
+    if m:
+        i["coord"] = [m[1], m[2]]
+        i["dist_km"] = dist_km(ib)
 
 
 # ---------------------------------------------------------------- PNCP
@@ -561,6 +576,8 @@ DIARIO_ABERTO_DESDE = (datetime.fromisoformat(HOJE) - timedelta(days=60)).strfti
 
 def revisar_dados(dados):
     revisados, ids = [], set()
+    # Distâncias guardadas com outra base (ex.: Monte Alto até 18/12/2026) não valem mais sem coordenada.
+    base_antiga = dados.get("base") not in (None, BASE_NOME)
     for item in dados.get("itens", []):
         i = regras.revisar_item(item)
         if not i or i.get("id") in ids:
@@ -581,9 +598,13 @@ def revisar_dados(dados):
             and regras.cirurgia_ofertada(i.get("objeto") or "")
             and regras.diario_contratacao(i.get("objeto") or ""))
         i["habitantes"] = habitantes(i.get("municipio"), i.get("uf"))
+        completar_coord(i)
+        if base_antiga and not i.get("coord"):
+            i["dist_km"] = None
         ids.add(i["id"])
         revisados.append(i)
     dados["itens"] = revisados
+    dados["base"] = BASE_NOME
     for status in dados.get("fontes_status", []):
         nome = status.get("nome", "")
         if nome in PLATAFORMAS_NOMES:
@@ -696,7 +717,7 @@ def main():
         print("::warning::Falha na consulta de estrutura municipal; não concluir ausência de estrutura.")
     print("4/4 Varrendo sites de OSS/AMEs...", flush=True)
     oss, status_oss = coletar_oss(vistos)
-    dados = revisar_dados({"atualizado": AGORA.strftime("%Y-%m-%d %H:%M"), "base": "Monte Alto/SP",
+    dados = revisar_dados({"atualizado": AGORA.strftime("%Y-%m-%d %H:%M"), "base": BASE_NOME,
                            "itens": pncp + diarios + privadas + oss + mapa, "fontes_status": status + status_oss,
                            "rodada": os.environ.get("GITHUB_RUN_ID"),
                            "concluido": datetime.now(BRT).strftime("%Y-%m-%d %H:%M")})

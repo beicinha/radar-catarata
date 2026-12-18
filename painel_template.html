@@ -55,6 +55,7 @@ button{font:inherit;color:inherit}
 .vis .c{margin-left:auto;font-family:var(--f-mono);font-size:12px;color:var(--side-muted)}
 .side .rodape{margin-top:auto;font-size:12px;color:var(--side-muted);padding:10px 8px 0;border-top:1px solid var(--side-line);display:grid;gap:6px}
 .side .rodape b{color:var(--side-ink);font-family:var(--f-mono);font-weight:500}
+.side .rodape select{font:inherit;font-size:12px;color:var(--side-ink);background:var(--side-2);border:1px solid var(--side-line);border-radius:8px;padding:3px 6px;margin-left:4px}
 .side .rodape button{background:none;border:none;color:var(--side-ink);text-decoration:underline;cursor:pointer;padding:0;text-align:left;font-size:12px}
 
 /* ---------- Área principal ---------- */
@@ -288,7 +289,7 @@ input[type=range]{width:100%;accent-color:var(--accent)}
     <div class="nav" id="nav"></div>
     <div class="rodape">
       <div>Tabela SUS da faco: <b>R$ 771,60</b></div>
-      <div>Base: <b>Monte Alto/SP</b></div>
+      <div><label for="base">Distâncias a partir de</label><select id="base"><option value="barretos">Barretos/SP</option><option value="montealto">Monte Alto/SP</option></select></div>
       <button type="button" id="ver-fontes">Fontes e como ler o radar</button>
     </div>
   </nav>
@@ -336,7 +337,7 @@ input[type=range]{width:100%;accent-color:var(--accent)}
     <div class="bloco"><h3><label for="vmin">Valor mínimo por catarata</label></h3>
       <input type="range" id="vmin" min="0" max="2500" step="50" value="0">
       <div class="faixa-val"><span>R$ 0</span><b id="vmin-v">qualquer valor</b></div></div>
-    <div class="bloco"><h3><label for="dmax">Distância de Monte Alto</label></h3>
+    <div class="bloco"><h3><label for="dmax">Distância de <span class="base-nome">Barretos</span></label></h3>
       <input type="range" id="dmax" min="100" max="3000" step="50" value="3000">
       <div class="faixa-val"><span>100 km</span><b id="dmax-v">sem limite</b></div></div>
     <div class="dlg-pe"><button type="button" class="btn" id="zerar">Limpar tudo</button><button type="button" class="btn pri" data-fechar id="ver-res">Ver resultados</button></div>
@@ -352,7 +353,7 @@ input[type=range]{width:100%;accent-color:var(--accent)}
       <div class="badges"><span class="pill p-ok">PNCP sem vencedor</span><span class="pill p-warn">PNCP com credenciado</span><span class="pill p-dia">Diário oficial</span><span class="pill p-oss">Site OSS/AME</span><span class="pill p-priv">Plataforma privada</span></div>
       <p>"Plataforma privada" são pregões e credenciamentos achados no Portal de Compras Públicas, na BLL e na BNC que não apareceram no PNCP. Os que também estão no PNCP aparecem só uma vez, pelo PNCP.</p>
       <p>O ponto colorido de cada linha mostra a fonte e a situação. "Com credenciado" quer dizer que o PNCP já publicou um vencedor ou credenciado; em credenciamentos, novos prestadores ainda podem entrar.</p>
-      <p>O valor por catarata vem do item do edital no PNCP e é comparado com a tabela SUS (SIGTAP 04.05.05.037-2, R$ 771,60). Distâncias em linha reta a partir de Monte Alto/SP. Confira sempre no edital.</p>
+      <p>O valor por catarata vem do item do edital no PNCP e é comparado com a tabela SUS (SIGTAP 04.05.05.037-2, R$ 771,60). Distâncias em linha reta a partir de <span class="base-nome">Barretos</span>/SP (troque a cidade-base na barra lateral). Confira sempre no edital.</p>
       <p>As palavras-chave aceitam variações de grafia, como "multirão". As estrelas e os descartes ficam salvos neste navegador.</p>
       <div><b>Fontes desta atualização</b><ul id="fontes"></ul></div>
     </div>
@@ -363,6 +364,25 @@ input[type=range]{width:100%;accent-color:var(--accent)}
 const DADOS = /*__DADOS__*/null;
 const SUS = 771.60, PAG = 50;
 const D = DADOS || {atualizado:"", itens:[], fontes_status:[]};
+/* Cidade-base das distâncias (pedido de 18/12/2026: ver o que fica perto de Barretos) */
+const BASES = {barretos:{nome:"Barretos", c:[-20.5531,-48.5698]}, montealto:{nome:"Monte Alto", c:[-21.2655,-48.4971]}};
+let base = "barretos";
+try { const b=localStorage.getItem("radar-base"); if(BASES[b]) base=b; } catch(e){}
+function kmEntre(p,q){
+  const r=Math.PI/180, a=Math.sin((q[0]-p[0])*r/2)**2+Math.cos(p[0]*r)*Math.cos(q[0]*r)*Math.sin((q[1]-p[1])*r/2)**2;
+  return Math.round(2*6371*Math.asin(Math.sqrt(a)));
+}
+function aplicarBase(){
+  const B=BASES[base], mesma=(D.base||"").startsWith(B.nome);
+  D.itens.forEach(i=>{
+    if(i.dist0===undefined) i.dist0=i.dist_km;
+    // Sem coordenada, só vale a distância gravada pelo coletor, e só se ela for da mesma base.
+    i.dist_km = i.coord ? kmEntre(B.c,i.coord) : (mesma ? i.dist0 : null);
+  });
+  document.querySelectorAll(".base-nome").forEach(e=>e.textContent=B.nome);
+  const sel=document.getElementById("base"); if(sel) sel.value=base;
+}
+aplicarBase();
 const KEY = "radar-catarata-v1";
 let marc = {}; try { marc = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e) { marc = {}; }
 const salvar = () => { try { localStorage.setItem(KEY, JSON.stringify(marc)); } catch(e) {} };
@@ -567,7 +587,7 @@ function linha(i,idx){
   const prz = (i.fonte==="PNCP"||i.priv) ? (i.d==null?'<span class="prz">sem data</span>':`<span class="prz ${i.d<=10?"urg":i.d>60?"ok":""}">${prazoTxt(i.d)}</span>`) : i.mapa ? `<span class="prz ${i.vig!=null&&i.vig<=90?"urg":""}">${i.vigencia_fim?"até "+fdata(i.vigencia_fim):"contrato"}</span>` : `<span class="prz">${i.fonte==="Diário Oficial"?"diário":"OSS"}</span>`;
   return `<div class="row entra ${m==="desc"?"descartado":""}" data-id="${esc(i.id)}" tabindex="0" role="button" style="animation-delay:${Math.min(idx,14)*18}ms">
     <span class="st ${i.sit}"></span>
-    <div class="tit"><div class="t1"><b>${esc(i.municipio||i.orgao)}</b>${i.uf?`<span class="uf">${esc(i.uf)}</span>`:""}${i.habitantes?`<span class="hab">${habCurto(i.habitantes)}</span>`:""}${i.novo?'<span class="novo">novo</span>':""}</div><div class="t2">${esc(sub)}</div></div>
+    <div class="tit"><div class="t1"><b>${esc(i.municipio||i.orgao)}</b>${i.uf?`<span class="uf">${esc(i.uf)}</span>`:""}${i.dist_km!=null?`<span class="hab">${i.dist_km.toLocaleString("pt-BR")} km</span>`:""}${i.habitantes?`<span class="hab">${habCurto(i.habitantes)}</span>`:""}${i.novo?'<span class="novo">novo</span>':""}</div><div class="t2">${esc(sub)}</div></div>
     <div class="inf"><div class="val ${x>=1.8?"alto":""}">${i.faco?brl(i.faco.valor,0)+`<small>${x.toLocaleString("pt-BR",{maximumFractionDigits:1})}× SUS</small>`:'<small>–</small>'}</div>${prz}</div>
     <button type="button" class="estrela" data-estrela aria-pressed="${m==="acomp"}" aria-label="${m==="acomp"?"Deixar de acompanhar":"Acompanhar"}">${m==="acomp"?"★":"☆"}</button>
   </div>`;
@@ -589,7 +609,7 @@ function geral(){
     <div class="paineis">
       <section class="painel"><h3>Maiores valores por catarata <button type="button" data-ir="catarata" data-o="faco">ver todos</button></h3>${top.map(i=>mini(i,`${(i.faco.valor/SUS).toLocaleString("pt-BR",{maximumFractionDigits:1})}× SUS · ${Math.round(i.faco.qtd).toLocaleString("pt-BR")} ${Math.round(i.faco.qtd)===1?"cirurgia":"cirurgias"}`)).join("")||vazio}</section>
       <section class="painel"><h3>Prazos mais próximos <button type="button" data-ir="prazo">ver todos</button></h3>${prox.map(i=>mini(i,`encerra ${fdata(i.encerramento)} · ${prazoTxt(i.d)}`)).join("")||vazio}</section>
-      <section class="painel"><h3>Catarata mais perto de Monte Alto <button type="button" data-ir="catarata" data-o="dist">ver todos</button></h3>${perto.map(i=>mini(i,`${i.dist_km.toLocaleString("pt-BR")} km · ${i.sit==="aberto"?"sem vencedor":"já tem credenciado"}`)).join("")||vazio}</section>
+      <section class="painel"><h3>Catarata mais perto de ${BASES[base].nome} <button type="button" data-ir="catarata" data-o="dist">ver todos</button></h3>${perto.map(i=>mini(i,`${i.dist_km.toLocaleString("pt-BR")} km · ${i.sit==="aberto"?"sem vencedor":"já tem credenciado"}`)).join("")||vazio}</section>
       <section class="painel"><h3>Novidades <button type="button" data-ir="novos">ver todas</button></h3>${novos.map(i=>mini(i,`${i.fonte} · ${esc(i.categoria)}`)).join("")||vazio}</section>
     </div>`;
 }
@@ -660,7 +680,7 @@ function detalhe(id){
       ${ln("Propostas",i.abertura?fdata(i.abertura)+(i.encerramento?" até "+fdata(i.encerramento):""):"")}
       ${ln("Publicado",i.publicado?fdata(i.publicado):"")}
       ${ln("Plataforma",i.priv?esc(i.plataforma_nome||""):"")}
-      ${ln("Distância",i.fonte!=="PNCP"&&!i.priv&&i.dist_km!=null?i.dist_km.toLocaleString("pt-BR")+" km de Monte Alto":"")}
+      ${ln("Distância",i.fonte!=="PNCP"&&!i.priv&&i.dist_km!=null?i.dist_km.toLocaleString("pt-BR")+" km de "+BASES[base].nome:"")}
       ${ln("Vigência",i.mapa&&i.vigencia_fim?fdata(i.vigencia_fim):"")}
       ${ln("Valor",i.mapa&&i.valor_total?brl(i.valor_total):"")}
       ${ln(i.mapa?"Fornecedor":"Credenciados",(i.vencedores||[]).length?esc(i.vencedores.join(" · ")):"")}
@@ -715,6 +735,7 @@ document.querySelectorAll("[data-limpa]").forEach(b=>b.addEventListener("click",
 $("zerar").addEventListener("click",()=>{ const o=F.ordem; F=novoF(); F.ordem=o; $("q").value=""; $("vmin").value=0; $("dmax").value=3000; filtrosUI(); tudo(); });
 $("vmin").addEventListener("input",e=>{ F.vmin=+e.target.value; filtrosUI(); tudo(); });
 $("dmax").addEventListener("input",e=>{ F.dmax=+e.target.value; filtrosUI(); tudo(); });
+$("base").addEventListener("change",e=>{ base=BASES[e.target.value]?e.target.value:"barretos"; try{ localStorage.setItem("radar-base",base); }catch(er){} aplicarBase(); tudo(); });
 $("q").addEventListener("input",e=>{ F.q=e.target.value; limite=PAG; if(visao==="geral"&&F.q){ visao="pncp"; } tudo(); });
 $("ordem").addEventListener("change",e=>{ F.ordem=e.target.value; conteudo(); });
 function modoUI(){ document.querySelectorAll("[data-modo]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.modo===modo)); $("ferr").querySelector(".modo").hidden = visao==="geral"; }
