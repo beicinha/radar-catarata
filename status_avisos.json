@@ -1,10 +1,9 @@
 {
-  "atualizado": "2026-12-17T21:15:07.101073-03:00",
+  "atualizado": "2026-12-18T07:02:05.092597-03:00",
   "canais": {
     "email": {
-      "status": "enviado",
-      "pendentes": 1,
-      "lote": 1
+      "status": "sem_pendencias",
+      "pendentes": 0
     },
     "whatsapp": {
       "status": "conta_pausada",
