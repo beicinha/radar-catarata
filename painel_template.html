@@ -1,373 +1,154 @@
 <meta charset="utf-8">
 <title>Radar Catarata</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650;12..96,750&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f5f6f8">
 <style>
-/* Layout: barra lateral escura com as visões e os filtros; área principal com lista enxuta (uma linha por oportunidade) e gaveta de detalhes à direita */
+/* Painel simplificado (18/12/2026): 4 abas, 5 botões rápidos, cartões curtos e detalhes ao tocar. */
 :root{
-  --bg:#f4f5f8; --surface:#ffffff; --surface-2:#f0f1f6; --ink:#181b2e; --muted:#62667c; --line:#e1e3ec;
-  --side:#191c33; --side-2:#232745; --side-ink:#e9eaf5; --side-muted:#9a9ec0; --side-line:#2d3254;
-  --accent:#3640b8; --accent-soft:#e7e8fa; --on-accent:#ffffff;
-  --gold:#c98a12; --gold-soft:#fbf0d9;
-  --ok:#23835a; --ok-soft:#e2f3ea; --warn:#b06a0c; --warn-soft:#faeedb; --bad:#c03b31; --bad-soft:#fbe5e2; --dia:#7b4fb0; --dia-soft:#f0e8fa; --oss:#2c7da0; --oss-soft:#e1f0f6; --priv:#8a5a12; --priv-soft:#f6ecdc; --map:#4b6b2f; --map-soft:#e8f0df;
-  --shadow:0 10px 40px -18px rgba(20,24,52,.35);
-  --f-display:"Bricolage Grotesque","Avenir Next",system-ui,sans-serif;
-  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --f-mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
+  --bg:#f5f6f8; --card:#fff; --ink:#16192b; --mut:#6a6f85; --line:#e4e6ee;
+  --acc:#3442c4; --acc-s:#e8eafb; --on-acc:#fff;
+  --ok:#1f8a5b; --ok-s:#e3f4eb; --warn:#a86400; --warn-s:#fbefdc; --bad:#c4372c; --bad-s:#fce6e3; --gold:#c58a00;
+  --sh:0 10px 30px -18px rgba(20,24,52,.45);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#10121f; --surface:#171a2b; --surface-2:#1e2236; --ink:#e8e9f3; --muted:#9a9eb8; --line:#2a2e47;
-  --side:#0b0d18; --side-2:#171a2e; --side-ink:#e8e9f3; --side-muted:#8a8eae; --side-line:#22263f;
-  --accent:#8f97ff; --accent-soft:#262b54; --on-accent:#0f1120;
-  --gold:#f0b440; --gold-soft:#3a2e14;
-  --ok:#5dd09a; --ok-soft:#173527; --warn:#eeac55; --warn-soft:#3a2b14; --bad:#ff8a7e; --bad-soft:#3d1c19; --dia:#c39bf0; --dia-soft:#2e2142; --oss:#6cc3e4; --oss-soft:#163444; --priv:#e0b46a; --priv-soft:#3a2d17; --map:#a8cf7e; --map-soft:#26331a;
-  --shadow:0 10px 40px -18px rgba(0,0,0,.7); color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#10121f; --surface:#171a2b; --surface-2:#1e2236; --ink:#e8e9f3; --muted:#9a9eb8; --line:#2a2e47;
-  --side:#0b0d18; --side-2:#171a2e; --side-ink:#e8e9f3; --side-muted:#8a8eae; --side-line:#22263f;
-  --accent:#8f97ff; --accent-soft:#262b54; --on-accent:#0f1120;
-  --gold:#f0b440; --gold-soft:#3a2e14;
-  --ok:#5dd09a; --ok-soft:#173527; --warn:#eeac55; --warn-soft:#3a2b14; --bad:#ff8a7e; --bad-soft:#3d1c19; --dia:#c39bf0; --dia-soft:#2e2142; --oss:#6cc3e4; --oss-soft:#163444; --priv:#e0b46a; --priv-soft:#3a2d17; --map:#a8cf7e; --map-soft:#26331a;
-  --shadow:0 10px 40px -18px rgba(0,0,0,.7); color-scheme:dark}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0f1220; --card:#171b2c; --ink:#e9eaf3; --mut:#9da1b9; --line:#2a2f47;
+  --acc:#8e97ff; --acc-s:#252a52; --on-acc:#0f1220;
+  --ok:#5bd39b; --ok-s:#16352a; --warn:#f0ae55; --warn-s:#3a2b14; --bad:#ff8b7f; --bad-s:#3d1d1a; --gold:#f2b84a;
+  --sh:0 10px 30px -18px rgba(0,0,0,.85); color-scheme:dark}}
 *{box-sizing:border-box}
-html,body{height:100%}
-body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.45}
-button{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+body{margin:0;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.4;-webkit-font-smoothing:antialiased}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}
 
-.app{display:grid;grid-template-columns:264px minmax(0,1fr);min-height:100%}
+/* Topo fixo: título, busca, abas e botões rápidos */
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding-top:max(8px,env(safe-area-inset-top));transition:box-shadow .2s}
+header.sombra{box-shadow:0 1px 0 var(--line),0 8px 20px -18px rgba(0,0,0,.5)}
+.topo{display:flex;align-items:baseline;gap:10px;padding:6px 2px 10px}
+.topo h1{font-size:20px;margin:0;font-weight:750;letter-spacing:-.015em}
+.topo h1 i{font-style:normal;color:var(--acc)}
+.topo small{color:var(--mut);font-size:12px;margin-left:auto;white-space:nowrap}
+.busca{width:100%;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;font-size:16px}
+.abas{display:flex;gap:3px;margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:3px}
+.aba{flex:1;border:none;background:none;border-radius:9px;padding:8px 2px;font-size:14px;font-weight:600;color:var(--mut);cursor:pointer;white-space:nowrap;transition:background .15s,color .15s}
+.aba b{font-weight:500;font-size:12px;opacity:.75;margin-left:4px;font-variant-numeric:tabular-nums}
+.aba[aria-selected="true"]{background:var(--acc);color:var(--on-acc)}
+.ctl{display:flex;gap:5px;align-items:center;overflow-x:auto;scrollbar-width:none;padding:10px 0}
+.ctl::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 9px;font-size:13px;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.sep{flex:none;width:1px;height:22px;background:var(--line);margin:0}
 
-/* ---------- Barra lateral ---------- */
-.side{background:var(--side);color:var(--side-ink);position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column;gap:18px;padding:20px 14px 20px max(14px, env(safe-area-inset-left, 0px))}
-.marca{display:flex;align-items:center;gap:10px;padding:0 6px}
-.marca svg{width:34px;height:34px;flex:none}
-.marca b{font-family:var(--f-display);font-weight:750;font-size:20px;letter-spacing:-.01em;line-height:1}
-.marca small{display:block;font-size:11.5px;color:var(--side-muted);margin-top:3px}
-.nav{display:grid;gap:2px}
-.nav h4,.side h4{margin:10px 8px 4px;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--side-muted);font-weight:600}
-.vis{display:flex;align-items:center;gap:10px;width:100%;background:none;border:none;color:var(--side-ink);padding:8px 10px;border-radius:8px;cursor:pointer;text-align:left;font-size:14px}
-.vis:hover{background:var(--side-2)}
-.vis[aria-current="true"]{background:var(--side-2);box-shadow:inset 3px 0 0 var(--gold)}
-.vis .ic{width:8px;height:8px;border-radius:50%;flex:none;background:var(--side-muted)}
-.vis .c{margin-left:auto;font-family:var(--f-mono);font-size:12px;color:var(--side-muted)}
-.side .rodape{margin-top:auto;font-size:12px;color:var(--side-muted);padding:10px 8px 0;border-top:1px solid var(--side-line);display:grid;gap:6px}
-.side .rodape b{color:var(--side-ink);font-family:var(--f-mono);font-weight:500}
-.side .rodape select{font:inherit;font-size:12px;color:var(--side-ink);background:var(--side-2);border:1px solid var(--side-line);border-radius:8px;padding:3px 6px;margin-left:4px}
-.side .rodape button{background:none;border:none;color:var(--side-ink);text-decoration:underline;cursor:pointer;padding:0;text-align:left;font-size:12px}
+/* Lista */
+.aviso{margin:4px 0 8px;padding:9px 12px;border-radius:10px;background:var(--warn-s);color:var(--warn);font-size:13px}
+.cont{font-size:13px;color:var(--mut);margin:2px 2px 8px}
+.cards{display:grid;gap:8px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px 11px 15px;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:3px 8px;cursor:pointer;transition:border-color .15s,box-shadow .15s,transform .1s}
+.card:hover{border-color:var(--acc);box-shadow:var(--sh)}
+.card:active{transform:scale(.995)}
+.card::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:3px;border-radius:0 3px 3px 0;background:var(--line)}
+.card.s-aberto::before{background:var(--ok)} .card.s-vencedor::before{background:var(--warn)} .card.s-mapa::before{background:var(--acc)}
+.card.desc{opacity:.5}
+.c1{font-weight:650;font-size:16px;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.c1 .uf{font-weight:500;font-size:12px;color:var(--mut);margin-left:5px}
+.c1 .nv{font-size:10.5px;font-weight:700;color:var(--gold);margin-left:6px;letter-spacing:.05em;text-transform:uppercase}
+.km{font-variant-numeric:tabular-nums;font-weight:700;font-size:15px;text-align:right;white-space:nowrap}
+.km small{font-weight:500;color:var(--mut);font-size:12px}
+.c2{grid-column:1/-1;font-size:13px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.c3{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:5px;margin-top:5px;min-width:0}
+.est{grid-row:1;grid-column:3;align-self:center;border:none;background:none;font-size:21px;line-height:1;color:var(--mut);cursor:pointer;padding:0 0 0 6px;margin:-4px -2px -4px 0}
+.est[aria-pressed="true"]{color:var(--gold)}
+.tg{font-size:12.5px;border-radius:7px;padding:3px 8px;background:var(--bg);white-space:nowrap;font-variant-numeric:tabular-nums}
+.tg.ok{background:var(--ok-s);color:var(--ok)} .tg.w{background:var(--warn-s);color:var(--warn)} .tg.b{background:var(--bad-s);color:var(--bad)} .tg.a{background:var(--acc-s);color:var(--acc)}
+.mais{width:100%;margin-top:10px;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px;font-weight:600;color:var(--acc);cursor:pointer}
+.vazio{text-align:center;color:var(--mut);padding:40px 10px}
 
-/* ---------- Área principal ---------- */
-.main{min-width:0;padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:22px 48px}
-.main-in{max-width:980px;margin:0 auto}
-.topo{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between}
-.topo>div{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;min-width:0}
-.topo>div>p{flex-basis:100%}
-.btn-menu.btn{padding:6px 10px}
-.topo h1{font-family:var(--f-display);font-weight:700;font-size:clamp(22px,3vw,30px);letter-spacing:-.015em;margin:0;line-height:1.1}
-.topo p{margin:4px 0 0;color:var(--muted);font-size:13px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer;max-width:760px}
-.topo p.aberto{-webkit-line-clamp:unset}
-.topo p b{color:var(--ink);font-weight:600}
-.ferr{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:16px}
-.ferr input[type=search]{flex:1 1 240px;min-width:0;font:inherit;font-size:14px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 12px}
-.ferr select{font:inherit;font-size:14px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 10px}
-.btn{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:9px 14px;cursor:pointer;font-size:14px;font-weight:500;display:inline-flex;gap:8px;align-items:center}
-.btn .n{background:var(--accent);color:var(--on-accent);border-radius:999px;font-size:11px;padding:1px 7px;font-family:var(--f-mono)}
-.btn-menu{display:none}
-.modo{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
-.modo button{border:none;background:none;padding:9px 12px;font-size:13.5px;cursor:pointer;color:var(--muted)}
-.modo button[aria-pressed="true"]{background:var(--surface-2);color:var(--ink);font-weight:600}
-.modo[hidden]{display:none}
-.ativos{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.ativos:empty{display:none}
-.ativo{font-size:12px;background:var(--accent-soft);color:var(--accent);border:none;border-radius:999px;padding:4px 10px;cursor:pointer}
-.ativo::after{content:" ×";font-weight:600}
+footer{margin:28px 0 calc(32px + env(safe-area-inset-bottom));font-size:13px;color:var(--mut);display:grid;gap:10px}
+footer select{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:4px 8px}
+footer summary{cursor:pointer}
+footer ul{margin:8px 0 0;padding-left:18px}
+.lk{background:none;border:none;color:var(--acc);padding:0;cursor:pointer;text-decoration:underline;font-size:13px}
 
-/* Cartões de edital */
-.atalhos{display:flex;gap:6px;margin-top:12px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent);mask-image:linear-gradient(90deg,#000 92%,transparent)}
-.atalhos::-webkit-scrollbar{display:none}
-.atalho{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 11px;font-size:12.5px;cursor:pointer;white-space:nowrap;flex:none}
-.atalhos .fim{flex:none;width:24px}
-.atalho[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.eds{display:grid;gap:10px;margin-top:12px}
-.ed{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px 12px 18px;display:grid;gap:8px;cursor:pointer;transition:border-color .15s,box-shadow .15s;position:relative}
-.ed:hover{border-color:var(--accent);box-shadow:var(--shadow)}
-.ed.descartado{opacity:.5}
-.ed::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:4px;border-radius:0 4px 4px 0;background:var(--muted)}
-.ed[data-sit="aberto"]::before{background:var(--ok)} .ed[data-sit="vencedor"]::before{background:var(--warn)}
-.ed[data-sit="diario"]::before{background:var(--dia)} .ed[data-sit="oss"]::before{background:var(--oss)} .ed[data-sit="privada"]::before{background:var(--priv)} .ed[data-sit="mapa"]::before{background:var(--map)}
-.ed-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;align-items:flex-start}
-.ed-loc{min-width:0}
-.ed-loc b{font-family:var(--f-display);font-weight:650;font-size:18px;letter-spacing:-.01em;line-height:1.15}
-.ed-loc .uf{font-family:var(--f-mono);font-size:12.5px;color:var(--muted);margin-left:6px}
-.ed-org{font-size:12.5px;color:var(--muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ed-pills{display:flex;flex-wrap:wrap;gap:6px}
-.fl{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13.5px;align-items:baseline}
-.fl .f{white-space:nowrap;color:var(--muted)}
-.fl .f i{font-style:normal;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;margin-right:6px;opacity:.8}
-.fl .f b{font-family:var(--f-mono);font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums}
-.fl .f.dest b{color:var(--ok)}
-.fl .f.urg b{color:var(--bad)}
-.ed-obj{margin:0;font-size:13px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
-.ed-venc{font-size:13px;color:var(--warn);overflow-wrap:anywhere}
-.ed-acoes{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:2px}
-.ed-acoes a,.ed-acoes button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:5px 11px;font-size:13px;font-weight:500;text-decoration:none;cursor:pointer}
-.ed-acoes .leve{border-color:transparent;background:none;color:var(--muted)}
-.ed-acoes .leve:hover{color:var(--ink)}
-.ed-acoes a.pri{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-.ed-acoes button[aria-pressed="true"]{background:var(--gold-soft);border-color:var(--gold);color:var(--gold)}
-.ed-acoes .dir{margin-left:auto}
-@media (max-width:700px){.ed-acoes .dir{margin-left:0}}
-
-/* Requisitos rápidos */
-.req{display:flex;flex-wrap:wrap;gap:5px;align-items:center;border-top:1px dashed var(--line);padding-top:8px;font-size:12.5px}
-.req-k{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 2px 0 6px}
-.req-l{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12.5px}
-.req-l > b{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;min-width:96px}
-.tag{border-radius:7px;padding:2px 8px;font-size:12px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line)}
-.tag.es{background:var(--accent-soft);border-color:transparent;color:var(--accent)}
-.tag.of{background:var(--ok-soft);border-color:transparent;color:var(--ok)}
-.tag.forte{background:var(--warn-soft);border-color:transparent;color:var(--warn);font-weight:600}
-.veredito{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;border-radius:7px;padding:2px 9px}
-.veredito.bom{background:var(--ok-soft);color:var(--ok)}
-.veredito.atn{background:var(--warn-soft);color:var(--warn)}
-.veredito.neu{background:var(--surface-2);color:var(--muted)}
-.reqlist{display:grid;gap:8px;margin:0;padding:0;list-style:none}
-.reqlist li{background:var(--surface-2);border-radius:10px;padding:10px 12px;font-size:13.5px}
-.reqlist li b{display:block;margin-bottom:3px}
-.reqlist li q{color:var(--muted);font-size:12.5px;quotes:none}
-
-/* Lista enxuta */
-.lista{margin-top:16px;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.cab,.row{display:grid;grid-template-columns:14px minmax(0,1fr) 128px 96px 34px;gap:14px;align-items:center;padding:0 16px}
-.cab{font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);padding-block:10px;border-bottom:1px solid var(--line);background:var(--surface-2)}
-.cab span:nth-child(3),.cab span:nth-child(4){text-align:right}
-.row{padding-block:12px;border-bottom:1px solid var(--line);cursor:pointer;transition:background .12s}
-.row:last-child{border-bottom:none}
-.row:hover{background:var(--surface-2)}
-.row.descartado{opacity:.45}
-.st{width:10px;height:10px;border-radius:50%;background:var(--muted)}
-.st.aberto{background:var(--ok)} .st.vencedor{background:var(--warn)} .st.diario{background:var(--dia)} .st.oss{background:var(--oss)} .st.privada{background:var(--priv)} .st.mapa{background:var(--map)}
-.t1{display:flex;gap:8px;align-items:baseline;min-width:0}
-.t1 b{font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.t1 .uf{font-family:var(--f-mono);font-size:11.5px;color:var(--muted)}
-.t1 .novo{font-size:10px;font-weight:700;letter-spacing:.06em;color:var(--gold);text-transform:uppercase}
-.t2{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
-.val{text-align:right;font-family:var(--f-mono);font-size:14px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.val small{display:block;font-size:11px;color:var(--muted)}
-.val.alto{color:var(--ok)}
-.prz{justify-self:end;font-size:12px;font-weight:600;border-radius:999px;padding:3px 9px;white-space:nowrap;background:var(--surface-2);color:var(--muted)}
-.prz.urg{background:var(--bad-soft);color:var(--bad)}
-.prz.ok{background:var(--ok-soft);color:var(--ok)}
-.estrela{background:none;border:none;cursor:pointer;font-size:18px;line-height:1;color:var(--muted);padding:4px}
-.estrela[aria-pressed="true"]{color:var(--gold)}
-.vazio{padding:48px 16px;text-align:center;color:var(--muted)}
-.mais{display:block;width:100%;border:none;border-top:1px solid var(--line);background:var(--surface-2);padding:12px;cursor:pointer;font-weight:500;color:var(--accent)}
-
-/* Visão geral */
-.resumo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:18px}
-.kpi{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;cursor:pointer;text-align:left;display:grid;gap:4px;transition:border-color .15s,transform .15s}
-.kpi:hover{border-color:var(--accent);transform:translateY(-1px)}
-.kpi .n{font-family:var(--f-display);font-weight:650;font-size:32px;line-height:1;font-variant-numeric:tabular-nums}
-.kpi .t{font-size:12.5px;color:var(--muted)}
-.paineis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
-.painel{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.painel h3{margin:0;padding:12px 16px;font-size:13px;font-weight:600;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
-.painel h3 button{background:none;border:none;color:var(--accent);cursor:pointer;font-size:12.5px;padding:0}
-.mini{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:10px 16px;border-bottom:1px solid var(--line);cursor:pointer;align-items:center}
-.mini:last-child{border-bottom:none}
-.mini:hover{background:var(--surface-2)}
-.mini b{font-weight:600;font-size:14px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.mini span{font-size:12px;color:var(--muted)}
-.mini .val{font-size:13.5px}
-
-/* ---------- Painéis deslizantes (filtros e detalhes) ---------- */
-dialog{border:none;padding:0;margin:0 0 0 auto;height:100%;max-height:100%;width:min(520px,100%);background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
-dialog.esq{margin:0 auto 0 0;width:min(380px,100%)}
-dialog::backdrop{background:rgba(12,14,30,.5)}
-.dlg{display:grid;gap:16px;padding:calc(18px + env(safe-area-inset-top, 0px)) max(20px, env(safe-area-inset-right, 0px)) 28px max(20px, env(safe-area-inset-left, 0px))}
-.dlg-top{display:flex;justify-content:space-between;align-items:center;gap:10px;position:sticky;top:0;background:var(--surface);padding-block:4px;z-index:1}
-.dlg-top h2{font-family:var(--f-display);font-weight:650;font-size:22px;margin:0;letter-spacing:-.01em;text-wrap:balance}
-.fechar{background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer;flex:none}
-.bloco{display:grid;gap:8px}
-.bloco h3{margin:0;font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:600;display:flex;justify-content:space-between}
-.bloco h3 button{background:none;border:none;color:var(--accent);font-size:11.5px;cursor:pointer;padding:0;text-transform:none;letter-spacing:0}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{border:1px solid var(--line);background:var(--surface-2);border-radius:999px;padding:5px 11px;font-size:13px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
-.chip .c{font-family:var(--f-mono);font-size:11px;color:var(--muted)}
-.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-.chip[aria-pressed="true"] .c{color:var(--on-accent);opacity:.75}
-.ufs{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:6px}
-.ufb{border:1px solid var(--line);background:var(--surface-2);border-radius:8px;padding:6px 4px;cursor:pointer;display:grid;justify-items:center;gap:1px}
-.ufb b{font-family:var(--f-mono);font-weight:500;font-size:13px}
-.ufb span{font-size:11px;color:var(--muted)}
-.ufb[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-.ufb[aria-pressed="true"] span{color:var(--on-accent);opacity:.75}
-.faixa-val{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted)}
-.faixa-val b{font-family:var(--f-mono);color:var(--ink);font-weight:500}
-input[type=range]{width:100%;accent-color:var(--accent)}
-.dlg-pe{display:flex;gap:8px;position:sticky;bottom:0;background:var(--surface);padding-top:8px}
-.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-
-.badges{display:flex;flex-wrap:wrap;gap:6px}
-.pill{font-size:11.5px;font-weight:600;border-radius:999px;padding:2px 9px;white-space:nowrap}
-.p-ok{background:var(--ok-soft);color:var(--ok)} .p-warn{background:var(--warn-soft);color:var(--warn)} .p-dia{background:var(--dia-soft);color:var(--dia)} .p-oss{background:var(--oss-soft);color:var(--oss)} .p-priv{background:var(--priv-soft);color:var(--priv)} .p-map{background:var(--map-soft);color:var(--map)}
-.p-acc{background:var(--accent-soft);color:var(--accent)} .p-gold{background:var(--gold-soft);color:var(--gold)} .p-bad{background:var(--bad-soft);color:var(--bad)}
-.destaque{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.destaque div{background:var(--surface-2);border-radius:10px;padding:10px 12px;min-width:0}
-.destaque .k{font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.destaque .v{font-family:var(--f-mono);font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.destaque .s{font-size:11.5px;color:var(--muted)}
-.medidor{height:6px;border-radius:3px;background:var(--line);position:relative;margin-top:6px;overflow:hidden}
-.medidor i{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--gold)}
-.dl{display:grid;grid-template-columns:120px minmax(0,1fr);gap:8px 14px;font-size:14px;margin:0}
-.dl dt{color:var(--muted);font-size:12.5px}
-.dl dd{margin:0;overflow-wrap:anywhere}
-.rot{font-size:12.5px;color:var(--muted);margin-bottom:6px}
-.texto{font-size:14px;line-height:1.55;background:var(--surface-2);border-radius:10px;padding:12px 14px;overflow-wrap:anywhere}
-.links{display:flex;flex-wrap:wrap;gap:8px}
-.lk{display:inline-flex;align-items:center;gap:6px;border-radius:10px;padding:9px 14px;text-decoration:none;font-weight:500;font-size:14px}
-.lk.pri{background:var(--accent);color:var(--on-accent)}
-.lk.sec{border:1px solid var(--line);color:var(--ink)}
-.dlg-acoes{display:flex;gap:8px;flex-wrap:wrap}
-.dlg-acoes button{border:1px solid var(--line);background:var(--surface-2);border-radius:10px;padding:8px 12px;cursor:pointer}
-.dlg-acoes button[aria-pressed="true"]{background:var(--gold-soft);border-color:var(--gold);color:var(--gold)}
-.fontes{font-size:13px;color:var(--muted);display:grid;gap:10px}
-.fontes ul{margin:0;padding-left:18px}
-
-@media (max-width:900px){
-  .app{grid-template-columns:minmax(0,1fr)}
-  .side{position:fixed;inset:0 auto 0 0;width:min(290px,86vw);z-index:20;transform:translateX(-105%);transition:transform .22s ease;padding-top:calc(20px + env(safe-area-inset-top, 0px))}
-  .side.aberta{transform:none;box-shadow:var(--shadow)}
-  .veu{position:fixed;inset:0;background:rgba(12,14,30,.5);z-index:15}
-  .btn-menu{display:inline-flex}
-  .resumo{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .paineis{grid-template-columns:minmax(0,1fr)}
-}
-.eds>.ed,.ed>*{min-width:0}
-@media (max-width:600px){
-  .ferr input[type=search]{flex:1 1 100%}
-  .ferr select{flex:1 1 0;min-width:0}
-  .modo button{padding:9px 10px}
-  .ed{padding:12px 12px 10px 15px}
-  .cab{display:none}
-  .row{grid-template-columns:10px minmax(0,1fr) auto;grid-template-areas:"st tit est" "st inf inf";row-gap:6px}
-  .row .st{grid-area:st;align-self:start;margin-top:6px}
-  .row .tit{grid-area:tit;min-width:0}
-  .row .estrela{grid-area:est}
-  .row .inf{grid-area:inf;display:flex;gap:10px;align-items:center}
-  .row .inf .val{text-align:left}
-  .destaque{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-  .dl{grid-template-columns:minmax(0,1fr)}
-}
-@media (min-width:601px){ .row .inf{display:contents} }
+/* Detalhes: folha que sobe de baixo (celular) ou janela central (computador) */
+dialog{border:none;padding:0;background:var(--card);color:var(--ink);width:min(580px,100%);max-width:100%;max-height:90vh;margin:auto auto 0;border-radius:18px 18px 0 0;box-shadow:var(--sh)}
+@media (min-width:700px){dialog{margin:auto;border-radius:18px;max-height:86vh}}
+dialog::backdrop{background:rgba(10,12,25,.45)}
+.dlg{padding:18px 18px calc(22px + env(safe-area-inset-bottom));display:grid;gap:14px;overflow:auto;max-height:inherit}
+.dlg-t{display:flex;gap:10px;align-items:flex-start}
+.dlg-t div{flex:1;min-width:0}
+.dlg-t h2{margin:0;font-size:20px;line-height:1.2}
+.dlg-t p{margin:3px 0 0;font-size:13px;color:var(--mut)}
+.x{border:none;background:var(--bg);border-radius:999px;width:34px;height:34px;font-size:17px;cursor:pointer;flex:none}
+.fatos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.fatos div{background:var(--bg);border-radius:10px;padding:9px 10px;min-width:0}
+.fatos span{display:block;font-size:11.5px;color:var(--mut)}
+.fatos b{display:block;font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:1px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.bl h3{margin:0 0 6px;font-size:11.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--mut);font-weight:600}
+.bl p{margin:0;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+.bl p+p{margin-top:6px}
+.nota{font-size:12px;color:var(--mut)}
+details.bl summary{cursor:pointer;font-size:13.5px;color:var(--acc)}
+details.bl ul{margin:8px 0 0;padding-left:18px;font-size:13px;display:grid;gap:4px}
+.acoes{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 14px;font-weight:600;font-size:14px;cursor:pointer;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:var(--on-acc);flex:1 1 100%}
+.btn[aria-pressed="true"]{background:var(--warn-s);border-color:transparent;color:var(--gold)}
 @media (prefers-reduced-motion:no-preference){
-  .row.entra,.mini.entra{animation:entra .3s ease both}
-  @keyframes entra{from{opacity:.001;transform:translateY(4px)}to{opacity:1;transform:none}}
-  dialog[open]{animation:gaveta .22s ease}
-  dialog.esq[open]{animation:gavetaE .22s ease}
-  @keyframes gaveta{from{transform:translateX(30px);opacity:.6}to{transform:none;opacity:1}}
-  @keyframes gavetaE{from{transform:translateX(-30px);opacity:.6}to{transform:none;opacity:1}}
+  .card.entra{animation:entra .22s ease both}
+  @keyframes entra{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  dialog[open]{animation:sobe .22s ease}
+  @keyframes sobe{from{transform:translateY(28px);opacity:.4}to{transform:none;opacity:1}}
 }
-@media (prefers-reduced-motion:reduce){.side{transition:none}}
-.hab{font-size:11.5px;color:var(--muted);margin-left:8px;white-space:nowrap}
-.saude{margin:0 0 14px;padding:8px 12px;font-size:12.5px;color:var(--muted);background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--warn);border-radius:8px}
+@media (max-width:420px){.aba{font-size:13px}.aba b{display:none}.fatos b{font-size:14px}}
 </style>
 
-<div class="app">
-  <nav class="side" id="side" aria-label="Menu">
-    <div class="marca">
-      <svg viewBox="0 0 34 34" aria-hidden="true">
-        <circle cx="17" cy="17" r="16" fill="var(--side-2)"/>
-        <circle cx="17" cy="17" r="10" fill="none" stroke="var(--gold)" stroke-width="2.2"/>
-        <circle cx="17" cy="17" r="4.5" fill="var(--side-ink)"/>
-        <circle cx="19.5" cy="14.5" r="1.6" fill="var(--side)"/>
-      </svg>
-      <div><b>Radar Catarata</b><small id="atual">sem atualização</small></div>
-    </div>
-    <div class="nav" id="nav"></div>
-    <div class="rodape">
-      <div>Tabela SUS da faco: <b>R$ 771,60</b></div>
-      <div><label for="base">Distâncias a partir de</label><select id="base"><option value="barretos">Barretos/SP</option><option value="montealto">Monte Alto/SP</option></select></div>
-      <button type="button" id="ver-fontes">Fontes e como ler o radar</button>
-    </div>
-  </nav>
+<header id="hd"><div class="wrap">
+  <div class="topo"><h1>Radar <i>Catarata</i></h1><small id="atual"></small></div>
+  <input type="search" id="q" class="busca" placeholder="Buscar cidade, órgão ou empresa" aria-label="Buscar" autocomplete="off">
+  <div class="abas" role="tablist" id="abas"></div>
+  <div class="ctl" id="ctl" role="group" aria-label="Ordem e filtros"></div>
+</div></header>
 
-  <main class="main">
-    <div class="main-in">
-      <p id="saude-radar" class="saude" role="status" hidden></p>
-      <div class="topo">
-        <div>
-          <button type="button" class="btn btn-menu" id="btn-menu" aria-controls="side" aria-expanded="false">☰ Menu</button>
-          <h1 id="titulo">Visão geral</h1>
-          <p id="desc"></p>
-        </div>
-      </div>
-      <div class="ferr" id="ferr">
-        <input type="search" id="q" placeholder="Buscar município, órgão, empresa…" aria-label="Buscar">
-        <select id="ordem" aria-label="Ordenar">
-          <option value="relev">Mais relevantes</option>
-          <option value="novos">Mais recentes</option>
-          <option value="prazo">Prazo mais próximo</option>
-          <option value="faco">Maior valor por catarata</option>
-          <option value="dist">Mais perto</option>
-          <option value="hab">Mais habitantes</option>
-          <option value="habmenos">Menos habitantes</option>
-          <option value="total">Maior valor total</option>
-          <option value="vig">Vigência mais próxima</option>
-        </select>
-        <div class="modo" role="group" aria-label="Como mostrar"><button type="button" data-modo="cartao">Cartões</button><button type="button" data-modo="lista">Lista</button></div>
-        <button type="button" class="btn" id="btn-filtros">Filtros</button>
-      </div>
-      <div class="ativos" id="ativos"></div>
-      <div id="conteudo"></div>
-    </div>
-  </main>
-</div>
-<div class="veu" id="veu" hidden></div>
-
-<dialog id="dlg-filtros" class="esq" aria-label="Filtros">
-  <div class="dlg">
-    <div class="dlg-top"><h2>Filtros</h2><button type="button" class="fechar" data-fechar>Fechar</button></div>
-    <div class="bloco"><h3>Palavras-chave <button type="button" data-limpa="pal">limpar</button></h3><div class="chips" id="g-pal"></div></div>
-    <div class="bloco"><h3>Tipo</h3><div class="chips" id="g-cat"></div></div>
-    <div class="bloco"><h3>Situação no PNCP</h3><div class="chips" id="g-sit"></div></div>
-    <div class="bloco"><h3>Estado <button type="button" data-limpa="uf">todos</button></h3><div class="ufs" id="g-uf"></div></div>
-    <div class="bloco"><h3><label for="vmin">Valor mínimo por catarata</label></h3>
-      <input type="range" id="vmin" min="0" max="2500" step="50" value="0">
-      <div class="faixa-val"><span>R$ 0</span><b id="vmin-v">qualquer valor</b></div></div>
-    <div class="bloco"><h3><label for="dmax">Distância de <span class="base-nome">Barretos</span></label></h3>
-      <input type="range" id="dmax" min="100" max="3000" step="50" value="3000">
-      <div class="faixa-val"><span>100 km</span><b id="dmax-v">sem limite</b></div></div>
-    <div class="dlg-pe"><button type="button" class="btn" id="zerar">Limpar tudo</button><button type="button" class="btn pri" data-fechar id="ver-res">Ver resultados</button></div>
-  </div>
-</dialog>
+<main class="wrap">
+  <p class="aviso" id="aviso" role="status" hidden></p>
+  <div class="cont" id="cont"></div>
+  <div class="cards" id="lista"></div>
+  <footer>
+    <div><label for="base">Distâncias em linha reta a partir de</label> <select id="base"><option value="barretos">Barretos</option><option value="montealto">Monte Alto</option></select></div>
+    <div>Valor da catarata comparado com a tabela SUS (R$ 771,60). A leitura dos editais é automática: confira sempre no edital.</div>
+    <details><summary id="fontes-t">Fontes desta atualização</summary><ul id="fontes"></ul></details>
+    <div><button type="button" class="lk" id="ver-desc"></button></div>
+  </footer>
+</main>
 
 <dialog id="dlg" aria-label="Detalhes"><div class="dlg" id="dlg-c"></div></dialog>
 
-<dialog id="dlg-fontes" aria-label="Fontes">
-  <div class="dlg">
-    <div class="dlg-top"><h2>Como ler o radar</h2><button type="button" class="fechar" data-fechar>Fechar</button></div>
-    <div class="fontes">
-      <div class="badges"><span class="pill p-ok">PNCP sem vencedor</span><span class="pill p-warn">PNCP com credenciado</span><span class="pill p-dia">Diário oficial</span><span class="pill p-oss">Site OSS/AME</span><span class="pill p-priv">Plataforma privada</span></div>
-      <p>"Plataforma privada" são pregões e credenciamentos achados no Portal de Compras Públicas, na BLL e na BNC que não apareceram no PNCP. Os que também estão no PNCP aparecem só uma vez, pelo PNCP.</p>
-      <p>O ponto colorido de cada linha mostra a fonte e a situação. "Com credenciado" quer dizer que o PNCP já publicou um vencedor ou credenciado; em credenciamentos, novos prestadores ainda podem entrar.</p>
-      <p>O valor por catarata vem do item do edital no PNCP e é comparado com a tabela SUS (SIGTAP 04.05.05.037-2, R$ 771,60). Distâncias em linha reta a partir de <span class="base-nome">Barretos</span>/SP (troque a cidade-base na barra lateral). Confira sempre no edital.</p>
-      <p>As palavras-chave aceitam variações de grafia, como "multirão". As estrelas e os descartes ficam salvos neste navegador.</p>
-      <div><b>Fontes desta atualização</b><ul id="fontes"></ul></div>
-    </div>
-  </div>
-</dialog>
-
 <script>
 const DADOS = /*__DADOS__*/null;
-const SUS = 771.60, PAG = 50;
+const SUS = 771.60, PAG = 30;
 const D = DADOS || {atualizado:"", itens:[], fontes_status:[]};
+const $ = id => document.getElementById(id);
+const esc = s => String(s??"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const norm = s => String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const brl = (v,c=0) => v==null ? "–" : v.toLocaleString("pt-BR",{style:"currency",currency:"BRL",minimumFractionDigits:c,maximumFractionDigits:c});
+const curto = v => v==null ? "–" : v>=1e6 ? "R$ "+(v/1e6).toLocaleString("pt-BR",{maximumFractionDigits:1})+" mi" : v>=1e3 ? "R$ "+Math.round(v/1e3).toLocaleString("pt-BR")+" mil" : brl(v);
+const nfmt = v => Math.round(v).toLocaleString("pt-BR");
+const fdata = dt => { if(!dt) return ""; const [a,m,d]=dt.slice(0,10).split("-"); return `${d}/${m}/${a}`; };
+const ref = new Date();
+const coleta = D.atualizado ? new Date(D.atualizado.replace(" ","T")+"-03:00") : null;
+const dias = dt => { if(!dt) return null; const d=new Date(dt.length<=10?dt+"T23:59:59-03:00":(/[Zz]|[+-]\d\d:\d\d$/.test(dt)?dt:dt+"-03:00")); return isNaN(d)?null:d<ref?-1:Math.ceil((d-ref)/864e5); };
+// Texto do prazo: datas absurdas do PNCP (ex.: ano 3031) não viram "366 mil dias".
+const prazoTxt = (d,dt) => d==null?"":d<0?"encerrado":d===0?"hoje":d===1?"amanhã":d<=120?d+" dias":(+dt.slice(0,4)>2100?"sem prazo definido":"até "+fdata(dt).slice(3));
+const habCurto = h => !h?"":h>=1e6?(h/1e6).toLocaleString("pt-BR",{maximumFractionDigits:1})+" mi hab.":h>=1e4?nfmt(h/1e3)+" mil hab.":nfmt(h)+" hab.";
+const titulo = s => { s=String(s||"").trim(); return s && s===s.toUpperCase() ? s.toLowerCase().replace(/(^|[\s(/-])(\p{L})/gu,(m,a,b)=>a+b.toUpperCase()).replace(/\b(De|Da|Do|Das|Dos|E|Em)\b/g,w=>w.toLowerCase()) : s; };
+
 /* Cidade-base das distâncias (pedido de 18/12/2026: ver o que fica perto de Barretos) */
 const BASES = {barretos:{nome:"Barretos", c:[-20.5531,-48.5698]}, montealto:{nome:"Monte Alto", c:[-21.2655,-48.4971]}};
-let base = "barretos";
-try { const b=localStorage.getItem("radar-base"); if(BASES[b]) base=b; } catch(e){}
+const pref = (k,v) => { try { if(v===undefined) return JSON.parse(localStorage.getItem("radar-"+k)); localStorage.setItem("radar-"+k, JSON.stringify(v)); } catch(e){ return null; } };
+let base = BASES[pref("base2")] ? pref("base2") : "barretos";
 function kmEntre(p,q){
   const r=Math.PI/180, a=Math.sin((q[0]-p[0])*r/2)**2+Math.cos(p[0]*r)*Math.cos(q[0]*r)*Math.sin((q[1]-p[1])*r/2)**2;
   return Math.round(2*6371*Math.asin(Math.sqrt(a)));
@@ -379,390 +160,197 @@ function aplicarBase(){
     // Sem coordenada, só vale a distância gravada pelo coletor, e só se ela for da mesma base.
     i.dist_km = i.coord ? kmEntre(B.c,i.coord) : (mesma ? i.dist0 : null);
   });
-  document.querySelectorAll(".base-nome").forEach(e=>e.textContent=B.nome);
-  const sel=document.getElementById("base"); if(sel) sel.value=base;
+  $("base").value=base;
 }
-aplicarBase();
+
+/* Estrelas e descartes (mesma chave do painel antigo, para não perder o que já foi marcado) */
 const KEY = "radar-catarata-v1";
 let marc = {}; try { marc = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e) { marc = {}; }
 const salvar = () => { try { localStorage.setItem(KEY, JSON.stringify(marc)); } catch(e) {} };
-const $ = id => document.getElementById(id);
-const brl = (v,c=2) => v==null ? "–" : v.toLocaleString("pt-BR",{style:"currency",currency:"BRL",minimumFractionDigits:c,maximumFractionDigits:c});
-const curto = v => v==null ? "–" : v>=1e6 ? "R$ "+(v/1e6).toLocaleString("pt-BR",{maximumFractionDigits:1})+" mi" : v>=1e3 ? "R$ "+Math.round(v/1e3).toLocaleString("pt-BR")+" mil" : brl(v);
-const esc = s => String(s??"").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const norm = s => String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
-const ref = new Date();
-const coleta = D.atualizado ? new Date(D.atualizado.replace(" ","T")+"-03:00") : null;
-const dias = dt => { if(!dt) return null; const d=new Date(dt.length<=10?dt+"T23:59:59-03:00":(/[Zz]|[+-]\d\d:\d\d$/.test(dt)?dt:dt+"-03:00")); return d<ref?-1:Math.ceil((d-ref)/864e5); };
-const fdata = dt => { if(!dt) return ""; const [a,m,d]=dt.slice(0,10).split("-"); return `${d}/${m}/${a}`; };
-const prazoTxt = d => d==null?"":d<0?"encerrado":d===0?"hoje":d===1?"amanhã":d+" dias";
+function marcar(id,a){ if(marc[id]===a) delete marc[id]; else marc[id]=a; salvar(); }
 
-const PALAVRAS = [
-  ["catarata","Catarata",/catarat/],["faco","Facoemulsificação",/facoem|\bfaco\b|facectom/],
-  ["oftalmo","Oftalmologia",/oftalm/],["olho","Olho / ocular",/\bolhos?\b|ocular/],
-  ["mutirao","Mutirão / multirão",/mutir|multir/],["lio","Lente intraocular",/intraocular|\blio\b/],["pterigio","Pterígio",/pterig/]];
-const CATS = ["Catarata","Oftalmologia","Mutirão cirúrgico","Chamamento médico","Material/compra"];
-const CAT0 = ["Catarata","Oftalmologia","Mutirão cirúrgico","Chamamento médico"];
-const SITS = [["aberto","Sem vencedor"],["vencedor","Com credenciado"]];
-
-const habTxt=i=>i.habitantes?"👥 "+i.habitantes.toLocaleString("pt-BR")+" habitantes":"";
-const habCurto=h=>!h?"":h>=1e6?(h/1e6).toLocaleString("pt-BR",{maximumFractionDigits:1})+" mi hab.":h>=1e4?Math.round(h/1e3).toLocaleString("pt-BR")+" mil hab.":h.toLocaleString("pt-BR")+" hab.";
 D.itens.forEach(it=>{
   it.priv = it.fonte==="Plataforma privada";
   it.mapa = it.fonte==="Mapeamento";
+  it.edital = it.fonte==="PNCP" || it.priv || !!it.chamada_diario;
   it.sit = it.mapa ? "mapa" : it.fonte==="Diário Oficial" ? "diario" : it.priv ? "privada" : it.fonte!=="PNCP" ? "oss" :
     ((it.vencedores&&it.vencedores.length)||(it.docs_resultado&&it.docs_resultado.length)) ? "vencedor" : "aberto";
   it.novo = !!it.primeira_vez && (ref - new Date(it.primeira_vez+"T00:00"))/864e5 <= 3;
+  it.idade = it.primeira_vez ? (ref - new Date(it.primeira_vez+"T00:00"))/864e5 : 999;
   it.d = dias(it.encerramento);
   it.vig = it.vigencia_fim ? dias(it.vigencia_fim) : null;
-  it.semClinica = !!(it.req&&it.req.status==="ok"&&(it.req.oferece||[]).some(x=>/centro cirúrgico/.test(x.r))&&!(it.req.exige||[]).some(x=>/estrutura própria/.test(x.r)));
-  it.busca = norm([it.municipio,it.uf,it.orgao,it.objeto,it.modalidade,(it.vencedores||[]).join(" "),(it.termos||[]).join(" ")].join(" "));
+  it.busca = norm([it.municipio,it.uf,it.orgao,it.objeto,it.modalidade,(it.vencedores||[]).join(" "),it.plataforma_nome].join(" "));
 });
 
-/* Visões da barra lateral */
-const VISOES = [
-  {id:"editais", nome:"Editais abertos", grupo:"Painel", cor:"var(--accent)", desc:"Editais de catarata e oftalmologia com propostas abertas (PNCP, plataformas privadas e chamadas públicas dos diários oficiais dos últimos 60 dias). Os sem vencedor e de catarata aparecem primeiro.", f:i=>i.fonte==="PNCP"||i.priv||i.chamada_diario, ordem:"relev"},
-  {id:"geral", nome:"Resumo", grupo:"Painel", cor:"var(--gold)", desc:"Números e destaques do que está aberto agora."},
-  {id:"catarata", nome:"Catarata aberta", grupo:"Oportunidades", cor:"var(--ok)", desc:"Editais de catarata com propostas abertas no PNCP, nas plataformas privadas e em chamadas públicas dos diários oficiais (últimos 60 dias).", f:i=>(i.fonte==="PNCP"||i.priv||i.chamada_diario)&&i.categoria==="Catarata"},
-  {id:"novos", nome:"Novos (3 dias)", grupo:"Oportunidades", cor:"var(--gold)", desc:"Tudo o que apareceu pela primeira vez nos últimos 3 dias (sem o mapa de contratos).", f:i=>i.novo&&!i.mapa},
-  {id:"prazo", nome:"Prazo curto", grupo:"Oportunidades", cor:"var(--bad)", desc:"Editais que encerram em até 15 dias.", f:i=>i.d!=null&&i.d>=0&&i.d<=15, ordem:"prazo"},
-  {id:"acomp", nome:"Acompanhando", grupo:"Oportunidades", cor:"var(--gold)", desc:"Os que você marcou com estrela.", f:i=>marc[i.id]==="acomp", mostraDesc:true},
-  {id:"mapa", nome:"Mapa de contratos", grupo:"Mercado", cor:"var(--map)", desc:"Contratos, atas e credenciados de catarata já assinados (PNCP e diários das associações). Não são editais abertos: mostram quem atende, por quanto e até quando. Contratos perto do fim podem gerar nova contratação; em credenciamentos, novos prestadores ainda podem entrar.", f:i=>i.mapa, ordem:"vig"},
-  {id:"vencendo", nome:"Contratos vencendo", grupo:"Mercado", cor:"var(--map)", desc:"Contratos e atas de catarata que terminam nos próximos 6 meses.", f:i=>i.mapa&&i.vig!=null&&i.vig>=-60&&i.vig<=183, ordem:"vig"},
-  {id:"pncp", nome:"PNCP", grupo:"Fontes", cor:"var(--accent)", desc:"Todos os editais de oftalmologia abertos no Portal Nacional de Contratações Públicas.", f:i=>i.fonte==="PNCP"},
-  {id:"privadas", nome:"Plataformas privadas", grupo:"Fontes", cor:"var(--priv)", desc:"Pregões e credenciamentos do Portal de Compras Públicas, BLL e BNC que não estão no PNCP. Confira o edital na plataforma.", f:i=>i.priv},
-  {id:"diario", nome:"Diários oficiais", grupo:"Fontes", cor:"var(--dia)", desc:"Trechos de diários oficiais municipais que citam o tema. Abra o PDF para ler o ato.", f:i=>i.fonte==="Diário Oficial"},
-  {id:"oss", nome:"Sites de OSS/AME", grupo:"Fontes", cor:"var(--oss)", desc:"Links de editais e chamamentos encontrados nos sites das OSS e dos AMEs.", f:i=>i.fonte==="Site OSS/AME"},
-  {id:"desc", nome:"Descartados", grupo:"Fontes", cor:"var(--muted)", desc:"Itens que você descartou. Abra um item para restaurar.", f:i=>marc[i.id]==="desc", mostraDesc:true}];
+/* Abas */
+const vivo = i => marc[i.id]!=="desc" && !(i.d!=null && i.d<0) && i.categoria!=="Material/compra";
+const ABAS = [
+  {id:"abertos", nome:"Abertos", f:i=>vivo(i) && i.edital},
+  {id:"novos", nome:"Novos", f:i=>vivo(i) && !i.mapa && i.idade<=7},
+  {id:"contratos", nome:"Contratos", f:i=>marc[i.id]!=="desc" && i.mapa && (i.vig==null || i.vig>=-90)},
+  {id:"salvos", nome:"Salvos", f:i=>marc[i.id]==="acomp"},
+  {id:"desc", nome:"Descartados", f:i=>marc[i.id]==="desc", oculta:true}];
+const ORDENS = [["perto","Perto"],["prazo","Prazo"],["valor","Valor"]];
+let aba = "abertos"; try { const v=sessionStorage.getItem("radar-aba"); if(ABAS.some(x=>x.id===v)) aba=v; } catch(e){}
+let ordem = ORDENS.some(o=>o[0]===pref("ordem2")) ? pref("ordem2") : "perto";
+let soCat = !!pref("socat2"), perto300 = !!pref("perto2"), q = "", limite = PAG;
 
-const novoF = () => ({q:"",cat:new Set(CAT0),sit:new Set(["aberto","vencedor"]),pal:new Set(),uf:new Set(),vmin:0,dmax:3000,ordem:"relev"});
-let F = novoF(), visao = "editais", limite = PAG, modo = "cartao";
-try { const m=localStorage.getItem("radar-modo"); if(m==="lista"||m==="cartao") modo=m; } catch(e){}
-try { const v=sessionStorage.getItem("radar-visao"); if(VISOES.some(x=>x.id===v)) visao=v; } catch(e){}
-
-function filtrar(vf, semUf){
-  const q=norm(F.q).split(/\s+/).filter(Boolean); const V=VISOES.find(v=>v.id===vf)||{};
-  return D.itens.filter(i=>{
-    const m=marc[i.id];
-    if(!V.mostraDesc && m==="desc") return false;
-    if(V.f && !V.f(i)) return false;
-    if(i.d!=null && i.d<0 && vf!=="acomp" && vf!=="desc") return false;
-    if(!F.cat.has(i.categoria) && vf!=="acomp" && vf!=="desc") return false;
-    if(i.fonte==="PNCP" && !F.sit.has(i.sit)) return false;
-    if(!semUf && F.uf.size && !F.uf.has(i.uf)) return false;
-    if(F.pal.size && !PALAVRAS.some(([k,,re])=>F.pal.has(k)&&re.test(i.busca))) return false;
-    if(F.vmin && !(i.faco && i.faco.valor>=F.vmin)) return false;
-    if(F.dmax<3000 && !(i.dist_km!=null && i.dist_km<=F.dmax)) return false;
-    if(F.semcl && !i.semClinica) return false;
-    if(F.hpub && !(i.estr&&i.estr.publico>0)) return false;
-    return q.every(t=>i.busca.includes(t));
-  });
+function lista(id){
+  const A=ABAS.find(a=>a.id===id), t=norm(q).split(/\s+/).filter(Boolean);
+  return D.itens.filter(i=>A.f(i)
+    && (!soCat || i.categoria==="Catarata")
+    && (!perto300 || (i.dist_km!=null && i.dist_km<=300))
+    && t.every(w=>i.busca.includes(w)));
 }
-function ordenar(r,o){
-  const enc=i=>i.encerramento?new Date(i.encerramento).getTime():9e15;
-  return r.sort({
-    vig:(a,b)=>((a.vig==null?1e9:a.vig)-(b.vig==null?1e9:b.vig)),
-    relev:(a,b)=>((a.sit==="aberto"?0:1)-(b.sit==="aberto"?0:1))||((a.categoria==="Catarata"?0:1)-(b.categoria==="Catarata"?0:1))||((b.faco?1:0)-(a.faco?1:0))||((b.faco&&b.faco.valor||0)-(a.faco&&a.faco.valor||0))||(enc(a)-enc(b)),
-    novos:(a,b)=>(b.primeira_vez||"").localeCompare(a.primeira_vez||"")||(b.publicado||"").localeCompare(a.publicado||""),
-    prazo:(a,b)=>enc(a)-enc(b),
-    faco:(a,b)=>((b.faco&&b.faco.valor)||0)-((a.faco&&a.faco.valor)||0),
-    dist:(a,b)=>(a.dist_km??9e9)-(b.dist_km??9e9),
-    total:(a,b)=>(b.valor_total||0)-(a.valor_total||0),
-    hab:(a,b)=>(b.habitantes||0)-(a.habitantes||0),
-    habmenos:(a,b)=>(a.habitantes??9e9)-(b.habitantes??9e9)}[o]);
+function ordenar(r){
+  const fim = i => { const dt=i.mapa?i.vigencia_fim:i.encerramento; return dt?new Date(dt).getTime():9e15; };
+  const km = i => i.dist_km ?? 9e9;
+  const val = i => (i.faco&&i.faco.valor) || 0;
+  const f = {perto:(a,b)=>km(a)-km(b)||fim(a)-fim(b),
+             prazo:(a,b)=>fim(a)-fim(b)||km(a)-km(b),
+             valor:(a,b)=>(aba==="contratos"?0:val(b)-val(a))||((b.valor_total||0)-(a.valor_total||0))}[ordem];
+  return r.sort(f);
 }
 
-/* ---------- Barra lateral ---------- */
-function nav(){
-  let html="", g="";
-  VISOES.forEach(v=>{
-    if(v.grupo!==g){ g=v.grupo; html+=`<h4>${g}</h4>`; }
-    const n=v.id==="geral"?"":filtrar(v.id).length;
-    html+=`<button type="button" class="vis" data-v="${v.id}" aria-current="${visao===v.id}"><i class="ic" style="background:${v.cor}"></i>${v.nome}<span class="c">${n}</span></button>`;
-  });
-  $("nav").innerHTML=html;
+/* Topo */
+function topo(){
+  $("abas").innerHTML = ABAS.filter(a=>!a.oculta||a.id===aba).map(a=>`<button type="button" class="aba" role="tab" data-aba="${a.id}" aria-selected="${a.id===aba}">${a.nome}<b>${lista(a.id).length}</b></button>`).join("");
+  $("ctl").innerHTML = ORDENS.map(([k,t])=>`<button type="button" class="chip" data-ordem="${k}" aria-pressed="${ordem===k}">${t}</button>`).join("")
+    + `<span class="sep"></span>`
+    + `<button type="button" class="chip" data-f="cat" aria-pressed="${soCat}">Catarata</button>`
+    + `<button type="button" class="chip" data-f="300" aria-pressed="${perto300}">Até 300 km</button>`;
 }
-$("nav").addEventListener("click",e=>{
-  const b=e.target.closest(".vis"); if(!b) return;
-  visao=b.dataset.v; limite=PAG; const V=VISOES.find(v=>v.id===visao);
-  F.ordem=V.ordem||"novos"; $("ordem").value=F.ordem;
-  try{ sessionStorage.setItem("radar-visao",visao); }catch(e){}
-  fecharMenu(); tudo(); window.scrollTo({top:0});
-});
 
-/* ---------- Conteúdo ---------- */
-const CURTO={"Órgão cede o centro cirúrgico/hospital":"Centro cirúrgico do órgão","Órgão fornece insumos/lentes":"Órgão dá insumos/LIO","Órgão faz o transporte dos pacientes":"Transporte pelo órgão",
-  "Exige estrutura própria (clínica/centro cirúrgico)":"Clínica própria","Atendimento no município/região":"Atender no município","CNES ativo":"CNES","Licença sanitária/alvará":"Licença sanitária",
-  "Atestado de capacidade técnica":"Atestado técnico","RQE / título de especialista":"RQE","Balanço e índices financeiros":"Balanço","Capital/patrimônio mínimo":"Capital mínimo",
-  "Equipamentos próprios (faco, microscópio)":"Equipamento próprio","Empresa fornece LIO/insumos":"Empresa leva LIO/insumos","Consórcio de empresas vedado":"Sem consórcio","Aceita consórcio de empresas":"Aceita consórcio"};
-const FORTES=/Clínica própria|Atender no município|km do município|CRM-|Capital mínimo|Equipamento próprio/;
-const rotCurto=s=>CURTO[s]||s;
-function veredito(i){
-  const q=i.req; if(!q) return "";
-  if(q.status==="sem_texto") return '<span class="veredito neu">Edital escaneado: abrir o PDF</span>';
-  if(q.status==="sem_arquivo") return '<span class="veredito neu">Sem edital anexado no PNCP</span>';
-  if(q.status!=="ok") return "";
-  if(i.semClinica) return '<span class="veredito bom">Indício de estrutura do órgão: confirmar condições no edital</span>';
-  if((q.exige||[]).some(x=>/estrutura própria/.test(x.r))) return '<span class="veredito atn">Menção a estrutura própria: conferir obrigação no edital</span>';
-  return '<span class="veredito neu">Local de execução não identificado: ver detalhes</span>';
+/* Cartões */
+const GENERICO = /^(munic|prefeitura|fundo municipal|secretaria municipal|camara municipal|diario oficial)/;
+function linha2(i){
+  if(i.mapa) return [(i.vencedores||[])[0]?titulo(i.vencedores[0]):"", i.tipo_mapa||"Contrato"].filter(Boolean).join(" · ");
+  if(i.fonte==="Diário Oficial") return "Diário oficial · "+fdata(i.publicado)+" · "+(i.objeto||"");
+  if(i.fonte==="Site OSS/AME") return titulo(i.orgao||"Site da OSS")+" · "+(i.objeto||"");
+  const org = i.orgao && !GENERICO.test(norm(i.orgao)) ? titulo(i.orgao) : "";
+  return [org, i.objeto].filter(Boolean).join(" · ");
 }
-function veredCurto(i){
-  const q=i.req; if(!q) return "";
-  if(q.status==="sem_texto") return '<span class="veredito neu">Edital escaneado</span>';
-  if(q.status==="sem_arquivo") return '<span class="veredito neu">Sem edital anexado</span>';
-  if(q.status!=="ok") return "";
-  if(i.semClinica) return '<span class="veredito bom">Indício: estrutura do órgão</span>';
-  if((q.exige||[]).some(x=>/estrutura própria/.test(x.r))) return '<span class="veredito atn">Menciona estrutura própria</span>';
-  return "";
-}
-function reqLinha(i){
-  const q=i.req, v=veredCurto(i);
-  const hp=i.estr&&i.estr.publico>0?'<span class="tag es">Hospital público na cidade</span>':"";
-  if(!q||q.status!=="ok") return (v||hp)?`<div class="req">${v}${hp}</div>`:"";
-  const of=(q.oferece||[]).map(x=>`<span class="tag of">${esc(rotCurto(x.r))}</span>`).join("");
-  const exs=(q.exige||[]).map(x=>rotCurto(x.r)).sort((a,b)=>FORTES.test(b)-FORTES.test(a));
-  const ex=exs.slice(0,4).map(c=>`<span class="tag ${FORTES.test(c)?"forte":""}">${esc(c)}</span>`).join("");
-  const resto=exs.length>4?`<span class="tag" title="${esc(exs.slice(4).join(", "))}">+${exs.length-4}</span>`:"";
-  if(!(v||of||ex||hp)) return "";
-  return `<div class="req">${v}${of}${hp}${ex?`<span class="req-k">conferir</span>${ex}${resto}`:""}</div>`;
-}
-const fato=(rot,val,cls)=>val?`<span class="f ${cls||""}"><i>${rot}</i>${val}</span>`:"";
-const km=i=>i.dist_km!=null?`<b>${i.dist_km.toLocaleString("pt-BR")}</b> km`:"";
-function cartao(i,idx){
-  const m=marc[i.id], x=i.faco?i.faco.valor/SUS:0;
-  const sit={aberto:'<span class="pill p-ok">Sem vencedor</span>',vencedor:'<span class="pill p-warn">Com credenciado</span>',diario:'<span class="pill p-dia">Diário oficial</span>',oss:'<span class="pill p-oss">Site OSS/AME</span>',privada:`<span class="pill p-priv">${esc(i.plataforma_nome||"Plataforma privada")}</span>`,mapa:`<span class="pill p-map">${esc(i.tipo_mapa||"Contrato")}</span>`}[i.sit];
-  const urg=i.d!=null&&i.d>=0&&i.d<=10;
-  let fatos="";
-  const hab=i.habitantes?`<b>${habCurto(i.habitantes).replace(/ hab\.$/,"")}</b> hab.`:"";
-  if(i.fonte==="PNCP"||i.priv){
-    fatos=`<div class="fl">
-      ${fato("catarata",i.faco?`<b>${brl(i.faco.valor,0)}</b> · ${x.toLocaleString("pt-BR",{maximumFractionDigits:1})}× SUS`:"sem valor no PNCP",x>=1.8?"dest":"")}
-      ${i.faco&&i.faco.qtd>1?fato("cirurgias",`<b>${Math.round(i.faco.qtd).toLocaleString("pt-BR")}</b>${i.valor_total?" · "+curto(i.valor_total):""}`):fato("total",i.valor_total?`<b>${curto(i.valor_total)}</b>`:"")}
-      ${fato("encerra",i.encerramento?`<b>${fdata(i.encerramento)}</b> · ${prazoTxt(i.d)}`:"sem data",urg?"urg":"")}
-      ${fato("distância",km(i))}${fato("cidade",hab)}
-    </div>`;
-  } else if(i.mapa){
-    fatos=`<div class="fl">
-      ${fato("fornecedor",`<b>${esc((i.vencedores||[])[0]||"ver documento")}</b>`)}
-      ${fato("valor",i.valor_total?`<b>${curto(i.valor_total)}</b>`:"")}
-      ${fato("vigência",i.vigencia_fim?`<b>${fdata(i.vigencia_fim)}</b> · ${i.vig<0?"encerrado":prazoTxt(i.vig)}`:"não informada",i.vig!=null&&i.vig<=90?"urg":"")}
-      ${fato("distância",km(i))}${fato("cidade",hab)}
-    </div>${i.credenciamento_aberto?'<div class="ed-venc">Credenciamento: outros prestadores podem conseguir entrar — conferir o edital.</div>':""}`;
-  } else {
-    fatos=`<div class="fl">${fato("publicado",i.publicado?`<b>${fdata(i.publicado)}</b>`:"")}${fato("distância",km(i))}${fato("cidade",hab)}</div>`;
+function tagsCartao(i){
+  const t=[];
+  if(i.mapa){
+    if(i.valor_total) t.push(`<span class="tg">${curto(i.valor_total)}</span>`);
+    if(i.vigencia_fim) t.push(`<span class="tg ${i.vig!=null&&i.vig<=90?"b":""}">${i.vig<0?"venceu":"vence"} ${fdata(i.vigencia_fim)}</span>`);
+    if(i.credenciamento_aberto) t.push('<span class="tg ok">Credenciamento</span>');
+    return t.join("");
   }
-  const venc=(i.vencedores||[]).length?`<div class="ed-venc">Já credenciados: ${esc(i.vencedores.slice(0,3).join(" · "))}${i.vencedores.length>3?" e outros":""}</div>`:"";
-  const abrir=i.mapa?"Abrir documento":i.priv?"Abrir na plataforma":i.fonte==="PNCP"?"Abrir edital":i.fonte==="Diário Oficial"?"Abrir diário":"Abrir no site";
-  const plat=!i.priv&&i.plataforma&&/^https?:/.test(i.plataforma)?`<a href="${esc(i.plataforma)}" target="_blank" rel="noopener">Plataforma ↗</a>`:"";
-  return `<article class="ed entra ${m==="desc"?"descartado":""}" data-id="${esc(i.id)}" data-sit="${i.sit}" tabindex="0" style="animation-delay:${Math.min(idx,10)*25}ms">
-    <div class="ed-top">
-      <div class="ed-loc"><b>${esc(i.municipio||i.orgao)}</b>${i.uf?`<span class="uf">${esc(i.uf)}</span>`:""}<div class="ed-org">${i.municipio?esc(i.orgao)+" · ":""}${esc((i.modalidade||"").replace("Pregão - Eletrônico","Pregão eletrônico"))}</div></div>
-      <div class="ed-pills">${i.novo?'<span class="pill p-gold">Novo</span>':""}${sit}<span class="pill p-acc">${esc(i.categoria)}</span>${urg?'<span class="pill p-bad">Prazo curto</span>':""}</div>
-    </div>
-    ${fatos}
-    <p class="ed-obj">${esc(i.objeto)}</p>
-    ${venc}
-    ${reqLinha(i)}
-    <div class="ed-acoes">
-      <a class="pri" href="${esc(i.link)}" target="_blank" rel="noopener">${abrir} ↗</a>${plat}
-      <button type="button" data-det>Detalhes</button>
-      <button type="button" class="dir leve" data-estrela aria-pressed="${m==="acomp"}">${m==="acomp"?"★ Acompanhando":"☆ Acompanhar"}</button>
-      <button type="button" class="leve" data-descarta aria-pressed="${m==="desc"}">${m==="desc"?"Restaurar":"Descartar"}</button>
-    </div>
+  if(i.faco){ const x=i.faco.valor/SUS; t.push(`<span class="tg ${x>=1.8?"ok":"a"}">Catarata ${brl(i.faco.valor)}</span>`); }
+  else t.push(`<span class="tg a">${esc(i.categoria||"")}</span>`);
+  if(i.d!=null) t.push(`<span class="tg ${i.d<=10?"b":""}">${i.d<=120?"encerra ":""}${prazoTxt(i.d,i.encerramento)}</span>`);
+  if(i.sit==="vencedor") t.push('<span class="tg w">Com credenciado</span>');
+  else if(i.sit==="diario"&&!i.chamada_diario) t.push('<span class="tg">Diário oficial</span>');
+  else if(i.sit==="oss") t.push('<span class="tg">Site da OSS</span>');
+  return t.join("");
+}
+function cartao(i,n){
+  const m=marc[i.id];
+  return `<article class="card entra s-${i.sit} ${m==="desc"?"desc":""}" data-id="${esc(i.id)}" tabindex="0" style="animation-delay:${Math.min(n,8)*22}ms">
+    <div class="c1">${esc(i.municipio||titulo(i.orgao))}${i.uf?`<span class="uf">${esc(i.uf)}</span>`:""}${i.novo?'<span class="nv">novo</span>':""}</div>
+    <div class="km">${i.dist_km!=null?nfmt(i.dist_km)+" <small>km</small>":'<small>–</small>'}</div>
+    <div class="c2">${esc(linha2(i))}</div>
+    <div class="c3">${tagsCartao(i)}</div>
+    <button type="button" class="est" data-estrela aria-pressed="${m==="acomp"}" aria-label="${m==="acomp"?"Tirar dos salvos":"Salvar"}">${m==="acomp"?"★":"☆"}</button>
   </article>`;
 }
-const ATALHOS=[
-  ["semcl","Indício de estrutura do órgão",()=>F.semcl,()=>{F.semcl=!F.semcl;}],
-  ["hpub","Hospital público na cidade",()=>F.hpub,()=>{F.hpub=!F.hpub;}],
-  ["cat","Só catarata",()=>F.cat.size===1&&F.cat.has("Catarata"),()=>{F.cat=F.cat.size===1&&F.cat.has("Catarata")?new Set(CAT0):new Set(["Catarata"]);}],
-  ["sit","Sem vencedor",()=>F.sit.size===1&&F.sit.has("aberto"),()=>{F.sit=F.sit.size===1?new Set(["aberto","vencedor"]):new Set(["aberto"]);}],
-  ["d500","Até 500 km",()=>F.dmax===500,()=>{F.dmax=F.dmax===500?3000:500; const el=$("dmax"); if(el) el.value=F.dmax;}],
-  ["v1200","Acima de R$ 1.200",()=>F.vmin===1200,()=>{F.vmin=F.vmin===1200?0:1200; const el=$("vmin"); if(el) el.value=F.vmin;}],
-  ["SP","SP",()=>F.uf.has("SP"),()=>{F.uf.has("SP")?F.uf.delete("SP"):F.uf.add("SP");}],
-  ["MG","MG",()=>F.uf.has("MG"),()=>{F.uf.has("MG")?F.uf.delete("MG"):F.uf.add("MG");}],
-  ["GO","GO",()=>F.uf.has("GO"),()=>{F.uf.has("GO")?F.uf.delete("GO"):F.uf.add("GO");}]];
-function linha(i,idx){
-  const m=marc[i.id], x=i.faco?i.faco.valor/SUS:0;
-  const sub=[i.mapa?(i.tipo_mapa||"Contrato")+((i.vencedores||[])[0]?" · "+i.vencedores[0]:""):"", i.orgao&&i.municipio?i.orgao:"", i.fonte==="Diário Oficial"?"Diário oficial · "+fdata(i.publicado):"", i.fonte==="Site OSS/AME"?"Site da OSS · "+(i.objeto||"").slice(0,90):"", i.priv?(i.plataforma_nome||"Plataforma privada"):""].filter(Boolean)[0]||esc(i.categoria);
-  const prz = (i.fonte==="PNCP"||i.priv) ? (i.d==null?'<span class="prz">sem data</span>':`<span class="prz ${i.d<=10?"urg":i.d>60?"ok":""}">${prazoTxt(i.d)}</span>`) : i.mapa ? `<span class="prz ${i.vig!=null&&i.vig<=90?"urg":""}">${i.vigencia_fim?"até "+fdata(i.vigencia_fim):"contrato"}</span>` : `<span class="prz">${i.fonte==="Diário Oficial"?"diário":"OSS"}</span>`;
-  return `<div class="row entra ${m==="desc"?"descartado":""}" data-id="${esc(i.id)}" tabindex="0" role="button" style="animation-delay:${Math.min(idx,14)*18}ms">
-    <span class="st ${i.sit}"></span>
-    <div class="tit"><div class="t1"><b>${esc(i.municipio||i.orgao)}</b>${i.uf?`<span class="uf">${esc(i.uf)}</span>`:""}${i.dist_km!=null?`<span class="hab">${i.dist_km.toLocaleString("pt-BR")} km</span>`:""}${i.habitantes?`<span class="hab">${habCurto(i.habitantes)}</span>`:""}${i.novo?'<span class="novo">novo</span>':""}</div><div class="t2">${esc(sub)}</div></div>
-    <div class="inf"><div class="val ${x>=1.8?"alto":""}">${i.faco?brl(i.faco.valor,0)+`<small>${x.toLocaleString("pt-BR",{maximumFractionDigits:1})}× SUS</small>`:'<small>–</small>'}</div>${prz}</div>
-    <button type="button" class="estrela" data-estrela aria-pressed="${m==="acomp"}" aria-label="${m==="acomp"?"Deixar de acompanhar":"Acompanhar"}">${m==="acomp"?"★":"☆"}</button>
-  </div>`;
-}
-function geral(){
-  const n=v=>filtrar(v).length;
-  const top=ordenar(filtrar("catarata").filter(i=>i.faco),"faco").slice(0,5);
-  const prox=ordenar(filtrar("pncp").filter(i=>i.d!=null&&i.d>=0),"prazo").slice(0,5);
-  const novos=ordenar(filtrar("novos"),"novos").slice(0,5);
-  const perto=ordenar(filtrar("catarata").filter(i=>i.dist_km!=null),"dist").slice(0,5);
-  const mini=(i,dir)=>`<div class="mini entra" data-id="${esc(i.id)}" tabindex="0" role="button"><div style="min-width:0"><b>${esc(i.municipio||i.orgao)} ${i.uf?`<span>${esc(i.uf)}</span>`:""}</b><span>${dir}</span></div><div class="val">${i.faco?brl(i.faco.valor,0):""}</div></div>`;
-  const vazio='<div class="mini"><span>Nada por aqui com os filtros atuais.</span></div>';
-  return `<div class="resumo">
-      <button type="button" class="kpi" data-ir="catarata"><span class="n">${n("catarata")}</span><span class="t">Catarata aberta</span></button>
-      <button type="button" class="kpi" data-ir="novos"><span class="n">${n("novos")}</span><span class="t">Novos em 3 dias</span></button>
-      <button type="button" class="kpi" data-ir="prazo"><span class="n">${n("prazo")}</span><span class="t">Encerram em até 15 dias</span></button>
-      <button type="button" class="kpi" data-ir="diario"><span class="n">${n("diario")+n("oss")}</span><span class="t">Em diários e sites de OSS</span></button>
-    </div>
-    <div class="paineis">
-      <section class="painel"><h3>Maiores valores por catarata <button type="button" data-ir="catarata" data-o="faco">ver todos</button></h3>${top.map(i=>mini(i,`${(i.faco.valor/SUS).toLocaleString("pt-BR",{maximumFractionDigits:1})}× SUS · ${Math.round(i.faco.qtd).toLocaleString("pt-BR")} ${Math.round(i.faco.qtd)===1?"cirurgia":"cirurgias"}`)).join("")||vazio}</section>
-      <section class="painel"><h3>Prazos mais próximos <button type="button" data-ir="prazo">ver todos</button></h3>${prox.map(i=>mini(i,`encerra ${fdata(i.encerramento)} · ${prazoTxt(i.d)}`)).join("")||vazio}</section>
-      <section class="painel"><h3>Catarata mais perto de ${BASES[base].nome} <button type="button" data-ir="catarata" data-o="dist">ver todos</button></h3>${perto.map(i=>mini(i,`${i.dist_km.toLocaleString("pt-BR")} km · ${i.sit==="aberto"?"sem vencedor":"já tem credenciado"}`)).join("")||vazio}</section>
-      <section class="painel"><h3>Novidades <button type="button" data-ir="novos">ver todas</button></h3>${novos.map(i=>mini(i,`${i.fonte} · ${esc(i.categoria)}`)).join("")||vazio}</section>
-    </div>`;
-}
 function conteudo(){
-  const V=VISOES.find(v=>v.id===visao);
-  $("titulo").textContent=V.nome;
-  $("ferr").querySelector("#ordem").hidden = visao==="geral";
-  if(visao==="geral"){ $("desc").textContent=V.desc; $("conteudo").innerHTML=geral(); return; }
-  const r=ordenar(filtrar(visao),F.ordem);
-  $("desc").innerHTML=`<b>${r.length} ${V.grupo==="Mercado"?(r.length===1?"registro":"registros"):(r.length===1?"oportunidade":"oportunidades")}</b> · ${esc(V.desc)}`;
-  $("desc").title="Clique para ler tudo";
-  const vazio=`<div class="vazio">${D.itens.length?"Nada com esses filtros. Desligue um atalho ou limpe a busca.":"Ainda não há dados. Rode o coletor para preencher o radar."}</div>`;
-  const mais=r.length>limite?`<button type="button" class="mais" id="mais">Mostrar mais ${Math.min(PAG,r.length-limite)} de ${r.length-limite}</button>`:"";
-  const atalhos=`<div class="atalhos" role="group" aria-label="Atalhos de filtro">${ATALHOS.map(([k,t,on])=>`<button type="button" class="atalho" data-atalho="${k}" aria-pressed="${on()}">${t}</button>`).join("")}<span class="fim"></span></div>`;
-  if(modo==="lista"){
-    $("conteudo").innerHTML = atalhos+`<div class="lista">${r.length?`<div class="cab"><span></span><span>Município</span><span>${V.grupo==="Mercado"?"":"Por catarata"}</span><span>${V.grupo==="Mercado"?"Vigência":"Prazo"}</span><span></span></div>`+r.slice(0,limite).map(linha).join(""):vazio}${mais}</div>`;
-  } else {
-    $("conteudo").innerHTML = atalhos+`<div class="eds">${r.length?r.slice(0,limite).map(cartao).join(""):`<div class="lista">${vazio}</div>`}</div>${mais?`<div class="lista" style="margin-top:12px">${mais}</div>`:""}`;
-  }
+  const r=ordenar(lista(aba));
+  const ordTxt={perto:"mais perto de "+BASES[base].nome+" primeiro",prazo:aba==="contratos"?"vencimento mais próximo primeiro":"prazo mais curto primeiro",valor:"maior valor primeiro"}[ordem];
+  $("cont").textContent = `${r.length} ${aba==="contratos"?(r.length===1?"contrato":"contratos"):(r.length===1?"resultado":"resultados")} · ${ordTxt}`;
+  const vazio = aba==="salvos" ? "Nenhum salvo ainda. Toque na estrela ☆ de um cartão para guardar aqui."
+    : aba==="desc" ? "Nada descartado." : "Nada encontrado. Tente tirar um filtro ou limpar a busca.";
+  $("lista").innerHTML = r.length ? r.slice(0,limite).map(cartao).join("") + (r.length>limite?`<button type="button" class="mais" id="mais">Mostrar mais ${Math.min(PAG,r.length-limite)} de ${r.length-limite}</button>`:"") : `<div class="vazio">${vazio}</div>`;
+  const nd=D.itens.filter(i=>marc[i.id]==="desc").length;
+  $("ver-desc").textContent = aba==="desc" ? "Voltar para os abertos" : nd ? `Ver descartados (${nd})` : "";
 }
+function tudo(){ topo(); conteudo(); }
 
-/* ---------- Filtros ---------- */
-function chips(id, itens, set, contar){
-  $(id).innerHTML=itens.map(([v,t])=>`<button type="button" class="chip" data-v="${esc(v)}" aria-pressed="${set.has(v)}">${esc(t)}<span class="c">${contar(v)}</span></button>`).join("");
-}
-function filtrosUI(){
-  const pool=filtrar(visao==="geral"?"pncp":visao,true);
-  chips("g-pal",PALAVRAS.map(p=>[p[0],p[1]]),F.pal,k=>{const re=PALAVRAS.find(p=>p[0]===k)[2];return D.itens.filter(i=>re.test(i.busca)).length;});
-  chips("g-cat",CATS.map(c=>[c,c]),F.cat,c=>D.itens.filter(i=>i.categoria===c).length);
-  chips("g-sit",SITS,F.sit,s=>D.itens.filter(i=>i.sit===s).length);
-  const porUf={}; pool.forEach(i=>{ if(i.uf) porUf[i.uf]=(porUf[i.uf]||0)+1; }); F.uf.forEach(u=>{ if(!(u in porUf)) porUf[u]=0; });
-  const ufs=Object.entries(porUf).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
-  $("g-uf").innerHTML=ufs.map(([u,n])=>`<button type="button" class="ufb" data-uf="${u}" aria-pressed="${F.uf.has(u)}"><b>${u}</b><span>${n}</span></button>`).join("")||'<span class="faixa-val">Nenhum estado nesta visão</span>';
-  $("vmin-v").textContent=F.vmin?brl(F.vmin,0)+" ou mais":"qualquer valor";
-  $("dmax-v").textContent=F.dmax<3000?"até "+F.dmax.toLocaleString("pt-BR")+" km":"sem limite";
-}
-function nFiltros(){ return F.pal.size+F.uf.size+(F.vmin?1:0)+(F.dmax<3000?1:0)+(F.cat.size!==CAT0.length||CAT0.some(c=>!F.cat.has(c))?1:0)+(F.sit.size!==2?1:0); }
-function ativos(){
-  const a=[];
-  if(F.q) a.push(["q",`“${F.q}”`]);
-  F.pal.forEach(k=>a.push(["pal:"+k,PALAVRAS.find(p=>p[0]===k)[1]]));
-  F.uf.forEach(u=>a.push(["uf:"+u,u]));
-  if(F.vmin) a.push(["vmin","Catarata ≥ "+brl(F.vmin,0)]);
-  if(F.dmax<3000) a.push(["dmax","Até "+F.dmax.toLocaleString("pt-BR")+" km"]);
-  $("ativos").innerHTML=a.map(([k,t])=>`<button type="button" class="ativo" data-k="${esc(k)}" title="Remover filtro">${esc(t)}</button>`).join("");
-  const n=nFiltros(); $("btn-filtros").innerHTML="Filtros"+(n?` <span class="n">${n}</span>`:"");
-}
-function tudo(){ nav(); conteudo(); ativos(); if(typeof modoUI==="function") modoUI(); if($("dlg-filtros").open) filtrosUI(); }
-
-/* ---------- Detalhes ---------- */
+/* Detalhes */
+const CURTO={"Exige estrutura própria (clínica/centro cirúrgico)":"Clínica própria","Atendimento no município/região":"Atender no município","CNES ativo":"CNES","Licença sanitária/alvará":"Licença sanitária",
+  "Atestado de capacidade técnica":"Atestado técnico","RQE / título de especialista":"RQE","Balanço e índices financeiros":"Balanço","Capital/patrimônio mínimo":"Capital mínimo",
+  "Equipamentos próprios (faco, microscópio)":"Equipamento próprio","Empresa fornece LIO/insumos":"Empresa leva LIO/insumos","Consórcio de empresas vedado":"Sem consórcio","Aceita consórcio de empresas":"Aceita consórcio",
+  "Órgão cede o centro cirúrgico/hospital":"Órgão cede centro cirúrgico","Órgão fornece insumos/lentes":"Órgão dá insumos/LIO","Órgão faz o transporte dos pacientes":"Órgão faz transporte"};
+const FORTES=/Clínica própria|Atender no município|km do município|CRM-|Capital mínimo|Equipamento próprio/;
 function detalhe(id){
   const i=D.itens.find(x=>x.id===id); if(!i) return; const m=marc[i.id];
-  const x=i.faco?i.faco.valor/SUS:0;
-  const sit={aberto:'<span class="pill p-ok">Sem vencedor</span>',vencedor:'<span class="pill p-warn">Com credenciado</span>',diario:'<span class="pill p-dia">Diário oficial</span>',oss:'<span class="pill p-oss">Site OSS/AME</span>',privada:`<span class="pill p-priv">${esc(i.plataforma_nome||"Plataforma privada")}</span>`,mapa:`<span class="pill p-map">${esc(i.tipo_mapa||"Contrato")}</span>`}[i.sit];
-  const ln=(k,v)=>v?`<dt>${k}</dt><dd>${v}</dd>`:"";
+  const x=i.faco?i.faco.valor/SUS:0, req=i.req&&i.req.status==="ok"?i.req:null;
+  const fato=(k,v,s)=>`<div><span>${k}</span><b>${v||"–"}</b><span>${s||"&nbsp;"}</span></div>`;
+  const prazo = i.mapa ? fato("Vigência", i.vigencia_fim?fdata(i.vigencia_fim):"", i.vig!=null?(i.vig<0?"já venceu":"faltam "+prazoTxt(i.vig,i.vigencia_fim)):"")
+    : fato("Prazo", prazoTxt(i.d,i.encerramento||""), i.encerramento?fdata(i.encerramento):"não informado");
+  const valor = i.mapa ? fato("Valor", i.valor_total?curto(i.valor_total):"", i.tipo_mapa||"")
+    : fato("Catarata", i.faco?brl(i.faco.valor):"", i.faco?`${x.toLocaleString("pt-BR",{maximumFractionDigits:1})}× SUS${i.faco.qtd>1?" · "+nfmt(i.faco.qtd)+" cirurg.":""}`:(i.valor_total?curto(i.valor_total)+" no total":""));
+  const sit = {aberto:'<span class="tg ok">Sem vencedor</span>',vencedor:'<span class="tg w">Com credenciado</span>',diario:'<span class="tg">Diário oficial</span>',oss:'<span class="tg">Site da OSS/AME</span>',privada:`<span class="tg">${esc(i.plataforma_nome||"Plataforma privada")}</span>`,mapa:`<span class="tg a">${esc(i.tipo_mapa||"Contrato")}</span>`}[i.sit];
+  const exige=req?(req.exige||[]).map(e=>CURTO[e.r]||e.r).sort((a,b)=>FORTES.test(b)-FORTES.test(a)):[];
+  const oferece=req?(req.oferece||[]).map(e=>CURTO[e.r]||e.r):[];
+  const mais=[
+    ["Modalidade",esc(i.modalidade)], ["Propostas",i.abertura?fdata(i.abertura)+(i.encerramento?" até "+fdata(i.encerramento):""):""],
+    ["Publicado",i.publicado?fdata(i.publicado):""], ["Resultado",(i.docs_resultado||[]).length?esc(i.docs_resultado.join(" · ")):""],
+    ["E-mails no edital",req&&(req.emails||[]).length?esc(req.emails.join(" · ")):""], ["Encontrado por",(i.termos||[]).length?esc(i.termos.join(", ")):""],
+    ["Fonte",esc(i.fonte)]].filter(r=>r[1]);
+  const hosp = i.estr&&i.estr.total ? `<details class="bl"><summary>Hospitais com centro cirúrgico na cidade (${i.estr.est.length})</summary><ul>${i.estr.est.map(e=>`<li><b>${esc(e.nome)}</b> · ${esc(e.nat||"")}${e.olho?" · oftalmologia":""}${e.sus?" · SUS":""}${e.tel?" · tel. "+esc(e.tel):""}</li>`).join("")}</ul></details>` : "";
+  const abrir = i.priv?"Abrir na "+esc(i.plataforma_nome||"plataforma"):i.fonte==="PNCP"?"Abrir edital no PNCP":i.mapa?"Abrir o documento":i.fonte==="Diário Oficial"?"Abrir o diário":"Abrir no site";
   $("dlg-c").innerHTML=`
-    <div class="dlg-top"><h2>${esc(i.municipio?i.municipio+" / "+i.uf:i.orgao)}</h2><button type="button" class="fechar" data-fechar>Fechar</button></div>
-    <div class="badges">${i.novo?'<span class="pill p-gold">Novo</span>':""}${sit}<span class="pill p-acc">${esc(i.categoria)}</span>${i.d!=null&&i.d>=0&&i.d<=10?'<span class="pill p-bad">Prazo curto</span>':""}</div>
-    ${(i.fonte==="PNCP"||i.priv)?`<div class="destaque">
-      <div><div class="k">Catarata</div><div class="v">${i.faco?brl(i.faco.valor):"–"}</div>${i.faco?`<div class="medidor"><i style="width:${Math.min(100,x/3.5*100)}%"></i></div><div class="s">${x.toLocaleString("pt-BR",{maximumFractionDigits:1})}× SUS · ${Math.round(i.faco.qtd).toLocaleString("pt-BR")} un.</div>`:'<div class="s">sem item de faco</div>'}</div>
-      <div><div class="k">Prazo</div><div class="v">${prazoTxt(i.d)||"–"}</div><div class="s">${i.encerramento?fdata(i.encerramento):"não informado"}</div></div>
-      <div><div class="k">Distância</div><div class="v">${i.dist_km!=null?i.dist_km.toLocaleString("pt-BR")+" km":"–"}</div><div class="s">${curto(i.valor_total)} no total</div></div>
-    </div>`:""}
-    <dl class="dl">
-      ${ln("Habitantes",i.habitantes?i.habitantes.toLocaleString("pt-BR")+" (IBGE, estimativa 2025)":"")}
-      ${ln("Órgão",esc(i.orgao))}
-      ${ln("Modalidade",esc(i.modalidade))}
-      ${ln("Propostas",i.abertura?fdata(i.abertura)+(i.encerramento?" até "+fdata(i.encerramento):""):"")}
-      ${ln("Publicado",i.publicado?fdata(i.publicado):"")}
-      ${ln("Plataforma",i.priv?esc(i.plataforma_nome||""):"")}
-      ${ln("Distância",i.fonte!=="PNCP"&&!i.priv&&i.dist_km!=null?i.dist_km.toLocaleString("pt-BR")+" km de "+BASES[base].nome:"")}
-      ${ln("Vigência",i.mapa&&i.vigencia_fim?fdata(i.vigencia_fim):"")}
-      ${ln("Valor",i.mapa&&i.valor_total?brl(i.valor_total):"")}
-      ${ln(i.mapa?"Fornecedor":"Credenciados",(i.vencedores||[]).length?esc(i.vencedores.join(" · ")):"")}
-      ${ln("Resultado",(i.docs_resultado||[]).length?esc(i.docs_resultado.join(" · ")):"")}
-      ${ln("Encontrado por",(i.termos||[]).length?esc(i.termos.join(", ")):"")}
-    </dl>
-    ${i.req&&i.req.status==="ok"?`<div><div class="rot">Resumo do edital ${veredito(i)}</div>
-      ${(i.req.oferece||[]).length?`<div class="rot" style="margin-top:8px">O que o órgão oferece</div><ul class="reqlist">${i.req.oferece.map(x=>`<li><b>${esc(x.r)}</b><q>${esc(x.t)}</q></li>`).join("")}</ul>`:""}
-      ${(i.req.exige||[]).length?`<div class="rot" style="margin-top:10px">Possíveis exigências: conferir no edital</div><ul class="reqlist">${i.req.exige.map(x=>`<li><b>${esc(x.r)}</b><q>${esc(x.t)}</q></li>`).join("")}</ul>`:""}
-      ${(i.req.emails||[]).length?`<div class="rot" style="margin-top:10px">E-mails citados no edital</div><div class="texto">${esc(i.req.emails.join(" · "))}</div>`:""}
-      <div class="rot" style="margin-top:8px">Leitura automática de: ${esc((i.req.lidos||[]).join(", "))}. Confira sempre no edital.</div></div>`:(i.req?`<div>${veredito(i)}</div>`:"")}
-    ${i.estr?`<div><div class="rot">Estabelecimentos com centro cirúrgico em ${esc(i.municipio)} (CNES, ${fdata(i.estr.data)})</div>${i.estr.total?`<ul class="reqlist">${i.estr.est.map(e=>`<li><b>${esc(e.nome)}</b><q>${esc(e.tipo)} · ${esc(e.nat||"natureza não informada")}${e.olho?" · oftalmologia":""}${e.sus?" · atende SUS":""}${e.tel?" · tel. "+esc(e.tel):""} · CNES ${esc(e.cnes)}</q></li>`).join("")}</ul>`:`<div class="texto">A consulta não retornou estabelecimentos com centro cirúrgico. Confira diretamente no CNES.</div>`}</div>`:""}
-    ${i.faco&&i.faco.desc?`<div><div class="rot">Item de catarata no edital</div><div class="texto">${esc(i.faco.desc)}</div></div>`:""}
-    <div><div class="rot">${i.fonte==="Diário Oficial"?"Trechos do diário":i.fonte==="Site OSS/AME"?"Texto do link":"Objeto"}</div><div class="texto">${esc(i.objeto)}</div></div>
-    <div class="links">
-      <a class="lk pri" href="${esc(i.link)}" target="_blank" rel="noopener">${i.priv?"Abrir na "+esc(i.plataforma_nome||"plataforma"):i.fonte==="PNCP"?"Abrir edital no PNCP":i.mapa?"Abrir o documento":i.fonte==="Diário Oficial"?"Abrir o diário":"Abrir no site"} ↗</a>
-      ${!i.priv&&i.plataforma&&/^https?:/.test(i.plataforma)?`<a class="lk sec" href="${esc(i.plataforma)}" target="_blank" rel="noopener">Plataforma do órgão ↗</a>`:""}
-    </div>
-    <div class="dlg-acoes">
-      <button type="button" data-acao="acomp" data-id="${esc(i.id)}" aria-pressed="${m==="acomp"}">${m==="acomp"?"★ Acompanhando":"☆ Acompanhar"}</button>
-      <button type="button" data-acao="desc" data-id="${esc(i.id)}" aria-pressed="${m==="desc"}">${m==="desc"?"Restaurar":"Descartar"}</button>
+    <div class="dlg-t"><div><h2>${esc(i.municipio?i.municipio+" / "+i.uf:titulo(i.orgao))}</h2><p>${esc(titulo(i.orgao))}</p></div><button type="button" class="x" data-fechar aria-label="Fechar">✕</button></div>
+    <div class="fatos">${valor}${prazo}${fato("Distância",i.dist_km!=null?nfmt(i.dist_km)+" km":"","de "+BASES[base].nome)}</div>
+    <div class="tags">${i.novo?'<span class="tg w">Novo</span>':""}${sit}${i.categoria?`<span class="tg a">${esc(i.categoria)}</span>`:""}${i.habitantes?`<span class="tg">${habCurto(i.habitantes)}</span>`:""}</div>
+    <div class="bl"><h3>${i.fonte==="Diário Oficial"?"Trecho do diário":"O que é"}</h3><p>${esc(i.objeto)}</p>${i.faco&&i.faco.desc?`<p class="nota">Item de catarata: ${esc(i.faco.desc)}</p>`:""}</div>
+    ${(i.vencedores||[]).length?`<div class="bl"><h3>${i.mapa?"Quem atende":"Já credenciados"}</h3><p>${esc(i.vencedores.map(titulo).join(" · "))}</p></div>`:""}
+    ${exige.length||oferece.length?`<div class="bl"><h3>Conferir no edital</h3><div class="tags">${oferece.map(t=>`<span class="tg ok">${esc(t)}</span>`).join("")}${exige.map(t=>`<span class="tg ${FORTES.test(t)?"w":""}">${esc(t)}</span>`).join("")}</div><p class="nota" style="margin-top:6px">Leitura automática do edital: indícios, não garantia.</p></div>`
+      : i.req&&i.req.status==="sem_texto"?'<p class="nota">Edital escaneado: abra o PDF para ler as exigências.</p>':""}
+    ${hosp}
+    ${mais.length?`<details class="bl"><summary>Mais informações</summary><ul>${mais.map(([k,v])=>`<li>${k}: ${v}</li>`).join("")}</ul></details>`:""}
+    <div class="acoes">
+      <a class="btn pri" href="${esc(i.link)}" target="_blank" rel="noopener">${abrir} ↗</a>
+      ${!i.priv&&i.plataforma&&/^https?:/.test(i.plataforma)?`<a class="btn" href="${esc(i.plataforma)}" target="_blank" rel="noopener">Plataforma ↗</a>`:""}
+      <button type="button" class="btn" data-acao="acomp" data-id="${esc(i.id)}" aria-pressed="${m==="acomp"}">${m==="acomp"?"★ Salvo":"☆ Salvar"}</button>
+      <button type="button" class="btn" data-acao="desc" data-id="${esc(i.id)}">${m==="desc"?"Restaurar":"Descartar"}</button>
     </div>`;
   if(!$("dlg").open) $("dlg").showModal();
+  $("dlg-c").scrollTop=0;
 }
-function marcar(id,a){ marc[id]=marc[id]===a?undefined:a; if(!marc[id]) delete marc[id]; salvar(); }
 
-/* ---------- Eventos ---------- */
-$("conteudo").addEventListener("click",e=>{
-  const ir=e.target.closest("[data-ir]");
-  if(ir){ visao=ir.dataset.ir; F.ordem=ir.dataset.o||(VISOES.find(v=>v.id===visao).ordem)||"novos"; $("ordem").value=F.ordem; limite=PAG; tudo(); window.scrollTo({top:0}); return; }
+/* Eventos */
+$("abas").addEventListener("click",e=>{ const b=e.target.closest("[data-aba]"); if(!b) return; aba=b.dataset.aba; limite=PAG; try{sessionStorage.setItem("radar-aba",aba);}catch(x){} tudo(); window.scrollTo({top:0,behavior:"smooth"}); });
+$("ctl").addEventListener("click",e=>{
+  const o=e.target.closest("[data-ordem]"), f=e.target.closest("[data-f]");
+  if(o){ ordem=o.dataset.ordem; pref("ordem2",ordem); }
+  else if(f&&f.dataset.f==="cat"){ soCat=!soCat; pref("socat2",soCat); }
+  else if(f&&f.dataset.f==="300"){ perto300=!perto300; pref("perto2",perto300); }
+  else return;
+  limite=PAG; tudo();
+});
+$("q").addEventListener("input",e=>{ q=e.target.value; limite=PAG; tudo(); });
+$("lista").addEventListener("click",e=>{
   if(e.target.id==="mais"){ limite+=PAG; conteudo(); return; }
-  const at=e.target.closest("[data-atalho]");
-  if(at){ const a=ATALHOS.find(x=>x[0]===at.dataset.atalho); a[3](); limite=PAG; tudo(); return; }
-  if(e.target.closest("a")) return;
-  const r=e.target.closest("[data-id]"); if(!r) return;
-  if(e.target.closest("[data-estrela]")){ marcar(r.dataset.id,"acomp"); tudo(); return; }
-  if(e.target.closest("[data-descarta]")){ marcar(r.dataset.id,"desc"); tudo(); return; }
-  detalhe(r.dataset.id);
+  const c=e.target.closest("[data-id]"); if(!c) return;
+  if(e.target.closest("[data-estrela]")){ marcar(c.dataset.id,"acomp"); tudo(); return; }
+  detalhe(c.dataset.id);
 });
-$("conteudo").addEventListener("keydown",e=>{ if(e.key==="Enter"&&e.target.dataset.id) detalhe(e.target.dataset.id); });
-document.querySelectorAll("dialog").forEach(d=>d.addEventListener("click",e=>{
-  if(e.target===d||e.target.closest("[data-fechar]")){ d.close(); return; }
-  const b=e.target.closest("[data-acao]"); if(b){ marcar(b.dataset.id,b.dataset.acao); detalhe(b.dataset.id); tudo(); }
-}));
-$("dlg-filtros").addEventListener("close",()=>tudo());
-$("btn-filtros").addEventListener("click",()=>{ filtrosUI(); $("dlg-filtros").showModal(); });
-$("ver-fontes").addEventListener("click",()=>{ fecharMenu(); $("dlg-fontes").showModal(); });
-function liga(id,set){ $(id).addEventListener("click",e=>{ const b=e.target.closest(".chip"); if(!b) return; const s=set(), v=b.dataset.v; s.has(v)?s.delete(v):s.add(v); limite=PAG; filtrosUI(); tudo(); }); }
-liga("g-pal",()=>F.pal); liga("g-cat",()=>F.cat); liga("g-sit",()=>F.sit);
-$("g-uf").addEventListener("click",e=>{ const b=e.target.closest(".ufb"); if(!b) return; const u=b.dataset.uf; F.uf.has(u)?F.uf.delete(u):F.uf.add(u); filtrosUI(); tudo(); });
-document.querySelectorAll("[data-limpa]").forEach(b=>b.addEventListener("click",()=>{ F[b.dataset.limpa]=new Set(); filtrosUI(); tudo(); }));
-$("zerar").addEventListener("click",()=>{ const o=F.ordem; F=novoF(); F.ordem=o; $("q").value=""; $("vmin").value=0; $("dmax").value=3000; filtrosUI(); tudo(); });
-$("vmin").addEventListener("input",e=>{ F.vmin=+e.target.value; filtrosUI(); tudo(); });
-$("dmax").addEventListener("input",e=>{ F.dmax=+e.target.value; filtrosUI(); tudo(); });
-$("base").addEventListener("change",e=>{ base=BASES[e.target.value]?e.target.value:"barretos"; try{ localStorage.setItem("radar-base",base); }catch(er){} aplicarBase(); tudo(); });
-$("q").addEventListener("input",e=>{ F.q=e.target.value; limite=PAG; if(visao==="geral"&&F.q){ visao="pncp"; } tudo(); });
-$("ordem").addEventListener("change",e=>{ F.ordem=e.target.value; conteudo(); });
-function modoUI(){ document.querySelectorAll("[data-modo]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.modo===modo)); $("ferr").querySelector(".modo").hidden = visao==="geral"; }
-document.querySelector(".modo").addEventListener("click",e=>{ const b=e.target.closest("[data-modo]"); if(!b) return; modo=b.dataset.modo; try{ localStorage.setItem("radar-modo",modo); }catch(x){} modoUI(); conteudo(); });
-$("desc").addEventListener("click",()=>$("desc").classList.toggle("aberto"));
-$("ativos").addEventListener("click",e=>{
-  const b=e.target.closest(".ativo"); if(!b) return; const k=b.dataset.k;
-  if(k==="q"){F.q="";$("q").value="";} else if(k==="vmin"){F.vmin=0;$("vmin").value=0;} else if(k==="dmax"){F.dmax=3000;$("dmax").value=3000;}
-  else if(k.startsWith("pal:")) F.pal.delete(k.slice(4)); else if(k.startsWith("uf:")) F.uf.delete(k.slice(3));
-  tudo();
+$("lista").addEventListener("keydown",e=>{ if(e.key==="Enter"&&e.target.dataset.id) detalhe(e.target.dataset.id); });
+$("dlg").addEventListener("click",e=>{
+  if(e.target===$("dlg")||e.target.closest("[data-fechar]")){ $("dlg").close(); return; }
+  const b=e.target.closest("[data-acao]"); if(!b) return;
+  marcar(b.dataset.id,b.dataset.acao);
+  if(b.dataset.acao==="desc"){ $("dlg").close(); tudo(); } else { detalhe(b.dataset.id); tudo(); }
 });
-function fecharMenu(){ $("side").classList.remove("aberta"); $("veu").hidden=true; $("btn-menu").setAttribute("aria-expanded","false"); }
-$("btn-menu").addEventListener("click",()=>{ $("side").classList.add("aberta"); $("veu").hidden=false; $("btn-menu").setAttribute("aria-expanded","true"); });
-$("veu").addEventListener("click",fecharMenu);
+$("base").addEventListener("change",e=>{ base=BASES[e.target.value]?e.target.value:"barretos"; pref("base2",base); aplicarBase(); tudo(); });
+$("ver-desc").addEventListener("click",()=>{ aba=aba==="desc"?"abertos":"desc"; limite=PAG; tudo(); window.scrollTo({top:0}); });
+addEventListener("scroll",()=>$("hd").classList.toggle("sombra",scrollY>8),{passive:true});
 
 (function inicio(){
-  $("atual").textContent = D.atualizado ? `atualizado ${fdata(D.atualizado)} ${D.atualizado.slice(11)}` : "sem atualização";
-  $("fontes").innerHTML=(D.fontes_status||[]).map(f=>`<li>${esc(f.nome)}: ${f.ok?f.itens+" itens":"falhou nesta coleta"}</li>`).join("")||"<li>PNCP</li>";
+  aplicarBase();
+  $("atual").textContent = D.atualizado ? `atualizado ${fdata(D.atualizado).slice(0,5)} às ${D.atualizado.slice(11,16)}` : "sem atualização";
+  const fs=D.fontes_status||[], falhas=fs.filter(f=>!f.ok).length;
+  $("fontes-t").textContent = "Fontes desta atualização" + (falhas?` (${falhas} sem resposta; dados anteriores mantidos)`:"");
+  $("fontes").innerHTML = fs.map(f=>`<li>${esc(f.nome)}: ${f.ok?(f.itens??0)+" itens":"sem resposta nesta procura"}</li>`).join("") || "<li>PNCP</li>";
   const avisos=[];
-  if(!coleta || ref-coleta>36*3600e3) avisos.push("A coleta está desatualizada. Confira prazos nas fontes.");
-  if((D.fontes_status||[]).some(f=>!f.ok)) avisos.push("Algumas fontes falharam; foram preservados dados anteriores.");
+  if(!coleta || ref-coleta>36*3600e3) avisos.push("A última procura tem mais de 36 horas. Confira os prazos nas fontes.");
   const w=D.avisos_status?.canais?.whatsapp?.status;
-  if(w) avisos.push(w==="confirmado_pelo_usuario"?"WhatsApp confirmado pelo usuário.":
-    w==="aceito_sem_confirmacao"?"WhatsApp: solicitação aceita pelo serviço, entrega ao celular não confirmada.":
-    w==="conta_pausada"?"WhatsApp pausado pelo serviço CallMeBot: mande a palavra resume para o bot no seu WhatsApp. As mensagens ficam guardadas.":
-    "WhatsApp: entrega pendente; funcionamento ainda não confirmado.");
-  if(avisos.length){ $("saude-radar").hidden=false; $("saude-radar").textContent=avisos.join(" "); }
-  $("ordem").value=F.ordem; tudo();
+  if(w==="conta_pausada") avisos.push("WhatsApp pausado pelo CallMeBot: mande a palavra resume para o bot no seu WhatsApp.");
+  if(avisos.length){ $("aviso").hidden=false; $("aviso").textContent=avisos.join(" "); }
+  tudo();
 })();
 </script>
