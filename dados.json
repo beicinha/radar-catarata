@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19 15:55",
+ "atualizado": "2026-12-19 19:00",
  "base": "Barretos/SP",
  "itens": [
   {
@@ -52234,7 +52234,8 @@
   },
   {
    "nome": "CEJAM",
-   "ok": true,
+   "ok": false,
+   "erro": "Fonte indisponível; dados anteriores preservados",
    "itens": 0
   },
   {
@@ -52269,7 +52270,8 @@
   },
   {
    "nome": "FAEPA (AME Taquaritinga)",
-   "ok": true,
+   "ok": false,
+   "erro": "Fonte indisponível; dados anteriores preservados",
    "itens": 0
   },
   {
@@ -52288,6 +52290,6 @@
    "itens": 0
   }
  ],
- "rodada": "50526467881",
- "concluido": "2026-12-19 17:01"
+ "rodada": "50545087670",
+ "concluido": "2026-12-19 20:09"
 }
