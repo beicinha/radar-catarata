@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19 05:42",
+ "atualizado": "2026-12-19 11:44",
  "base": "Barretos/SP",
  "itens": [
   {
@@ -52133,8 +52133,8 @@
  "fontes_status": [
   {
    "nome": "PNCP (Portal Nacional de Contratações Públicas)",
-   "ok": true,
-   "obs": "procura parcial: 2 de 93 consultas sem resposta",
+   "ok": false,
+   "erro": "Coleta incompleta; dados anteriores preservados",
    "itens": 244
   },
   {
@@ -52288,6 +52288,6 @@
    "itens": 0
   }
  ],
- "rodada": "50466623044",
- "concluido": "2026-12-19 07:04"
+ "rodada": "50500545775",
+ "concluido": "2026-12-19 12:46"
 }
