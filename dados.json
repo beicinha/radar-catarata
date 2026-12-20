@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19 19:00",
+ "atualizado": "2026-12-19 21:50",
  "base": "Barretos/SP",
  "itens": [
   {
@@ -52270,8 +52270,7 @@
   },
   {
    "nome": "FAEPA (AME Taquaritinga)",
-   "ok": false,
-   "erro": "Fonte indisponível; dados anteriores preservados",
+   "ok": true,
    "itens": 0
   },
   {
@@ -52290,6 +52289,6 @@
    "itens": 0
   }
  ],
- "rodada": "50545087670",
- "concluido": "2026-12-19 20:09"
+ "rodada": "50561461334",
+ "concluido": "2026-12-19 22:51"
 }
