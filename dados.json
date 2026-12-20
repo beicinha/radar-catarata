@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20 02:45",
+ "atualizado": "2026-12-20 08:14",
  "base": "Barretos/SP",
  "itens": [
   {
@@ -51878,7 +51878,8 @@
   },
   {
    "nome": "Diários Oficiais municipais (Querido Diário)",
-   "ok": true,
+   "ok": false,
+   "erro": "Fonte indisponível; dados anteriores preservados",
    "itens": 15
   },
   {
@@ -52003,8 +52004,7 @@
   },
   {
    "nome": "FUNCAMP (AME Limeira)",
-   "ok": false,
-   "erro": "Fonte indisponível; dados anteriores preservados",
+   "ok": true,
    "itens": 1
   },
   {
@@ -52028,6 +52028,6 @@
    "itens": 0
   }
  ],
- "rodada": "50587479195",
- "concluido": "2026-12-20 03:49"
+ "rodada": "50617868521",
+ "concluido": "2026-12-20 09:18"
 }
