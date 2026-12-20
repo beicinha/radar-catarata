@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19 21:50",
+ "atualizado": "2026-12-20 02:45",
  "base": "Barretos/SP",
  "itens": [
   {
@@ -28585,209 +28585,6 @@
    }
   },
   {
-   "id": "dou:https://data.queridodiario.ok.org.br/1721000/2026-10-20/be038006a40d1a7ed46d8839908cf8bb37498fcb.pdf",
-   "fonte": "Diário Oficial",
-   "categoria": "Catarata",
-   "uf": "TO",
-   "municipio": "Palmas",
-   "orgao": "Diário Oficial de Palmas",
-   "modalidade": "Publicação no diário",
-   "objeto": "especializados em Oftalmologia Diagnóstico em Oftalmologia Simples, Exame de ultrassonografia/ Paquimetria, Diagnóstico em Oftalmologia Intermediária e Avançada, Cirurgias Oftalmológicas, Correção Cirúrgica de Estrabismo (acima de 2 músculos) e Facoemulsificação C/ Implante de Lente Intra-Ocular Dobrável nos termos do Edital de Credenciamento nº 01/2020, e nas quantidades especificadas no Termo de Referência, folhas 03 a 09 do presente processo pela Credenciada, aos usuários do SUS, visando atender … 00000.0.069673/2026 ESPÉCIE: Credenciamento OBJETO: prestação de serviços especializados em Oftalmologia Diagnóstico em Oftalmologia Simples, Exame de ultrassonografia/ Paquimetria, Diagnóstico em Oftalmologia Intermediária e Avançada, Cirurgias Oftalmológicas, Correção Cirúrgica de Estrabismo (acima de 2 músculos) e Facoemulsificação C/ Implante de Lente Intra-Ocular Dobrável nos termos do ",
-   "valor_total": null,
-   "faco": null,
-   "abertura": "",
-   "encerramento": "",
-   "publicado": "2026-10-20",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://data.queridodiario.ok.org.br/1721000/2026-10-20/be038006a40d1a7ed46d8839908cf8bb37498fcb.pdf",
-   "dist_km": 1147,
-   "primeira_vez": "2026-10-23",
-   "termos": [
-    "cirurgias oftalmológicas",
-    "facoemulsificação",
-    "oftalmológicas"
-   ],
-   "estr": {
-    "publico": 3,
-    "filantropico": 3,
-    "olho": 3,
-    "privado": 9,
-    "total": 27,
-    "est": [
-     {
-      "cnes": 2755157,
-      "nome": "Hospital E Maternidade D Regina S Campos De Palmas",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "público",
-      "olho": false,
-      "sus": true,
-      "tel": "(63) 3218 -7772"
-     },
-     {
-      "cnes": 2786117,
-      "nome": "Hospital Geral De Palmas Dr Francisco Ayres",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "público",
-      "olho": false,
-      "sus": true,
-      "tel": "(63 3218- 7814"
-     },
-     {
-      "cnes": 6469205,
-      "nome": "Hospital Infantil De Palmas",
-      "tipo": "Hospital especializado",
-      "hosp": true,
-      "nat": "público",
-      "olho": false,
-      "sus": true,
-      "tel": "(63)32187744"
-     },
-     {
-      "cnes": 670081,
-      "nome": "Ha Hospital Tocantins Palmas To",
-      "tipo": "Hospital especializado",
-      "hosp": true,
-      "nat": "filantrópico",
-      "olho": false,
-      "sus": true,
-      "tel": "63 33219420"
-     },
-     {
-      "cnes": 3612821,
-      "nome": "Sasep De Palmas",
-      "tipo": "Clínica especializada",
-      "hosp": true,
-      "nat": "filantrópico",
-      "olho": false,
-      "sus": false,
-      "tel": ""
-     },
-     {
-      "cnes": 5663938,
-      "nome": "Hospital Padre Luso Palmas",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "filantrópico",
-      "olho": false,
-      "sus": true,
-      "tel": "63 3571-1166"
-     },
-     {
-      "cnes": 4178491,
-      "nome": "Opus Hospital De Olhos",
-      "tipo": "Hospital-dia",
-      "hosp": true,
-      "nat": "privado",
-      "olho": true,
-      "sus": false,
-      "tel": "63 81068085"
-     },
-     {
-      "cnes": 7015267,
-      "nome": "Hospital De Olhos Yano",
-      "tipo": "Clínica especializada",
-      "hosp": true,
-      "nat": "privado",
-      "olho": true,
-      "sus": true,
-      "tel": "63 332146800"
-     },
-     {
-      "cnes": 9932747,
-      "nome": "Hc Olhos",
-      "tipo": "Clínica especializada",
-      "hosp": true,
-      "nat": "privado",
-      "olho": true,
-      "sus": true,
-      "tel": "6332171850"
-     },
-     {
-      "cnes": 835625,
-      "nome": "Hospital Dona Juliana",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": false,
-      "tel": "63 35716000"
-     },
-     {
-      "cnes": 2755246,
-      "nome": "Hospital Oswaldo Cruz",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": true,
-      "tel": "(63)3219-9000"
-     },
-     {
-      "cnes": 2792478,
-      "nome": "Hospital E Maternidade Cristo Rei Palmas",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": true,
-      "tel": "(63)3215 9600"
-     },
-     {
-      "cnes": 2891662,
-      "nome": "Cuidare Cuidados Intensivos",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": false,
-      "tel": "62 85793436"
-     },
-     {
-      "cnes": 2909375,
-      "nome": "Atma Medicina Da Dor E Terapias Integradas",
-      "tipo": "Clínica especializada",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": false,
-      "tel": "63 99967020"
-     },
-     {
-      "cnes": 2990334,
-      "nome": "Hcv Hospital De Correcao Visual",
-      "tipo": "Clínica especializada",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": true,
-      "tel": "63 30262100"
-     }
-    ],
-    "data": "2026-11-28"
-   },
-   "chamada_diario": true,
-   "habitantes": 328499,
-   "coord": [
-    -10.24,
-    -48.3558
-   ],
-   "publico": {
-    "tipo": "municipio",
-    "pop": 328499
-   },
-   "potencial": {
-    "pacientes": 985,
-    "base": "estimativa",
-    "valor": 771.6,
-    "valor_base": "SUS",
-    "total": 760026
-   }
-  },
-  {
    "id": "dou:https://data.queridodiario.ok.org.br/3504503/2026-12-14/d7ff5ca09e5f11e3ffa2d6d71b5a2b73ac7a14dc.pdf",
    "fonte": "Diário Oficial",
    "categoria": "Oftalmologia",
@@ -30806,64 +30603,6 @@
    "publico": {
     "tipo": "municipio",
     "pop": 32508
-   }
-  },
-  {
-   "id": "dou:https://www.diariomunicipal.com.br/amupe/materia/2AD89FBE",
-   "fonte": "Diário Oficial",
-   "categoria": "Oftalmologia",
-   "uf": "PE",
-   "municipio": "Vertente do Lério",
-   "orgao": "Município de Vertente do Lério",
-   "modalidade": "Diário AMUPE",
-   "objeto": "AVISO DE LICITAÇÃO – 2ª CHAMADA – CHAMAMENTO PÚBLICO Nº 001/2026 – PROCESSO LICITATÓRIO Nº 009/2026 — FUNDO MUNICIPAL DE SAÚDE AVISO DE LICITAÇÃO – 2ª CHAMADA – CHAMAMENTO PÚBLICO Nº 001/2026 – PROCESSO LICITATÓRIO Nº 009/2026 table.mat { margin-left: 0px; width: 100%; border-collapse: collapse; } td { font-size: 6pt; font-family: Times New Roman; vertical-align: top; } td.mat { font-size: 6pt; font-family: Times New Roman; vertical-align: top } div.mat, b, i, u, em, p, span, li { font-size: 9pt; font-family: Times New Roman; } td p, td b, td i, td u, td em, td li { font-size: 6pt; font-family: Times New Roman; } Objeto: Credenciamento de pessoas jurídicas especializadas para a prestação de serviços de consultas oftalmológicas, destinados aos usuários do Sistema Único de Saúde – SUS atendidos pela Secretaria Municipal de Saúde de Vertente do Lério/PE. Período de inscrição (envio da Docum",
-   "valor_total": null,
-   "faco": null,
-   "abertura": "",
-   "encerramento": "",
-   "publicado": "2026-10-20",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://www.diariomunicipal.com.br/amupe/materia/2AD89FBE",
-   "dist_km": 1973,
-   "primeira_vez": "2026-11-08",
-   "termos": [
-    "oftalmologia",
-    "oftalmológicos",
-    "oftalmológicas"
-   ],
-   "diario_rede": "associacoes",
-   "diario_nome": "AMUPE",
-   "estr": {
-    "publico": 1,
-    "filantropico": 0,
-    "olho": 0,
-    "privado": 0,
-    "total": 1,
-    "est": [
-     {
-      "cnes": 3291057,
-      "nome": "Maternidade Josefa Olindina De Franca",
-      "tipo": "Tipo 61",
-      "hosp": true,
-      "nat": "público",
-      "olho": false,
-      "sus": true,
-      "tel": "(81)36347291"
-     }
-    ],
-    "data": "2026-11-08"
-   },
-   "chamada_diario": false,
-   "habitantes": 7776,
-   "coord": [
-    -7.77084,
-    -35.8491
-   ],
-   "publico": {
-    "tipo": "municipio",
-    "pop": 7776
    }
   },
   {
@@ -52139,15 +51878,14 @@
   },
   {
    "nome": "Diários Oficiais municipais (Querido Diário)",
-   "ok": false,
-   "erro": "Fonte indisponível; dados anteriores preservados",
-   "itens": 16
+   "ok": true,
+   "itens": 15
   },
   {
    "nome": "Diários Oficiais – associações de municípios",
    "ok": true,
    "associacoes": 12,
-   "itens": 69
+   "itens": 68
   },
   {
    "nome": "PNCP – contratos e atas assinados (mapeamento)",
@@ -52265,7 +52003,8 @@
   },
   {
    "nome": "FUNCAMP (AME Limeira)",
-   "ok": true,
+   "ok": false,
+   "erro": "Fonte indisponível; dados anteriores preservados",
    "itens": 1
   },
   {
@@ -52289,6 +52028,6 @@
    "itens": 0
   }
  ],
- "rodada": "50561461334",
- "concluido": "2026-12-19 22:51"
+ "rodada": "50587479195",
+ "concluido": "2026-12-20 03:49"
 }
