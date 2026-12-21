@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20 20:42",
+ "atualizado": "2026-12-20 23:44",
  "base": "Barretos/SP",
  "itens": [
   {
@@ -683,6 +683,7 @@
     "olho",
     "olhos",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "cirurgias eletivas",
@@ -813,6 +814,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -941,6 +943,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -1063,6 +1066,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -1283,6 +1287,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -1398,6 +1403,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "mutirão de catarata",
@@ -1857,6 +1863,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "multirão de catarata",
     "multirão",
@@ -2194,6 +2201,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -2299,6 +2307,7 @@
     "olho",
     "olhos",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -2665,6 +2674,7 @@
     "olho",
     "olhos",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -3003,6 +3013,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -3103,6 +3114,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -3322,6 +3334,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -3535,6 +3548,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "procedimentos oftalmológicos",
     "oftalmológica",
@@ -3664,6 +3678,7 @@
     "oftalmológicos",
     "oftalmologista",
     "olhos",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -4674,6 +4689,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -4948,6 +4964,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "procedimentos oftalmológicos",
     "oftalmológica",
@@ -5159,8 +5176,10 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -5269,6 +5288,7 @@
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
+    "oftalmológica",
     "oftalmológicas",
     "yag laser",
     "capsulotomia"
@@ -5437,6 +5457,7 @@
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -5536,6 +5557,7 @@
     "olhos",
     "cirurgias oftalmológicas",
     "pterígio",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -5625,8 +5647,10 @@
     "oftalmológicos",
     "oftalmologista",
     "olhos",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "oftalmológica",
     "oftalmológicas",
     "vitrectomia",
     "yag laser",
@@ -5728,9 +5752,11 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
+    "oftalmológica",
     "oftalmológicas",
     "yag laser",
     "capsulotomia"
@@ -5838,6 +5864,7 @@
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
+    "oftalmológica",
     "oftalmológicas",
     "yag laser",
     "glaucoma"
@@ -5926,6 +5953,7 @@
     "lente intraocular",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -6089,6 +6117,7 @@
     "lente intraocular",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -6345,7 +6374,8 @@
     "cirurgias de catarata",
     "facoemulsificação",
     "facoemulsificacao",
-    "cirurgia de facoemulsificação"
+    "cirurgia de facoemulsificação",
+    "cirurgia ocular"
    ],
    "req": {
     "status": "ok",
@@ -6588,6 +6618,7 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos"
@@ -6706,6 +6737,7 @@
     "lente intraocular",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio"
    ],
@@ -7308,6 +7340,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas",
@@ -7360,6 +7393,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oferta de cuidados integrados",
@@ -7708,6 +7742,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "cirurgias eletivas",
@@ -7809,6 +7844,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "cirurgias eletivas",
@@ -7922,6 +7958,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "cirurgias eletivas",
@@ -8082,6 +8119,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -8184,6 +8222,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "cirurgias eletivas",
@@ -8294,6 +8333,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -8518,6 +8558,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "redução de filas",
@@ -8696,6 +8737,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "procedimentos oftalmológicos",
     "oftalmológica",
@@ -8814,6 +8856,7 @@
     "oftalmológicos",
     "oftalmologista",
     "olhos",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -9065,6 +9108,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "cirurgia eletiva",
@@ -9273,6 +9317,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "procedimentos oftalmológicos",
     "oftalmológica",
@@ -9399,6 +9444,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -9605,6 +9651,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "cirurgias eletivas",
@@ -10073,6 +10120,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -10169,6 +10217,7 @@
     "oftalmologista",
     "cirurgias oftalmológicas",
     "procedimentos oftalmológicos",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -10275,9 +10324,11 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
+    "oftalmológica",
     "oftalmológicas",
     "vitrectomia",
     "yag laser",
@@ -10399,9 +10450,11 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
+    "oftalmológica",
     "oftalmológicas",
     "vitrectomia",
     "yag laser",
@@ -10503,6 +10556,7 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -10589,6 +10643,7 @@
     "lente intraocular",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "yag laser",
@@ -10731,6 +10786,7 @@
     "oftalmo",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "vitrectomia",
@@ -11132,6 +11188,7 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "cirurgia eletiva",
@@ -11223,6 +11280,7 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "cirurgias eletivas",
@@ -11649,6 +11707,7 @@
     "oftalmológicos",
     "oftalmologista",
     "oftalmo",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas",
@@ -11840,6 +11899,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oferta de cuidados integrados",
@@ -12308,6 +12368,7 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas",
@@ -12420,6 +12481,7 @@
     "oftalmológicos",
     "oftalmologista",
     "oftalmo",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas"
@@ -12616,6 +12678,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "procedimentos oftalmológicos",
     "oftalmológica",
@@ -14423,6 +14486,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "procedimentos oftalmológicos",
     "oftalmológica",
@@ -14528,6 +14592,7 @@
     "olho",
     "olhos",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas",
@@ -14608,6 +14673,7 @@
     "oftalmológicos",
     "oftalmologista",
     "olhos",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -15136,6 +15202,7 @@
     "olho",
     "olhos",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas",
@@ -15217,6 +15284,7 @@
     "olho",
     "olhos",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas",
@@ -18065,6 +18133,7 @@
     "oftalmológicos",
     "oftalmologista",
     "oftalmo",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "agora tem especialistas",
     "oferta de cuidados integrados",
@@ -21435,6 +21504,7 @@
     "olho",
     "olhos",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
@@ -22543,6 +22613,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -22631,6 +22702,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -22747,6 +22819,7 @@
     "oftalmológicos",
     "oftalmologista",
     "olhos",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -22837,6 +22910,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -22956,6 +23030,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -23188,6 +23263,7 @@
     "oftalmologista",
     "cirurgias oftalmológicas",
     "procedimentos oftalmológicos",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -23262,6 +23338,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -23353,6 +23430,7 @@
     "oftalmologista",
     "oftalmo",
     "procedimentos oftalmológicos",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -23542,6 +23620,7 @@
     "oftalmológicos",
     "oftalmologista",
     "oferta de cuidados integrados",
+    "oftalmológica",
     "oftalmológicas",
     "retinopatia"
    ],
@@ -23630,6 +23709,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -23869,9 +23949,11 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
+    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
+    "oftalmológica",
     "oftalmológicas",
     "vitrectomia",
     "yag laser",
@@ -24007,6 +24089,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -24255,6 +24338,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -24349,6 +24433,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -24444,6 +24529,7 @@
     "oftalmologista",
     "cirurgias oftalmológicas",
     "procedimentos oftalmológicos",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -24592,6 +24678,7 @@
     "oftalmológicos",
     "oftalmologista",
     "oftalmo",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -24679,6 +24766,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -24764,6 +24852,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -24834,6 +24923,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -25043,6 +25133,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -25252,6 +25343,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -25465,6 +25557,7 @@
     "oftalmologista",
     "cirurgias oftalmológicas",
     "procedimentos oftalmológicos",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -25629,6 +25722,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -25697,6 +25791,7 @@
     "oftalmológicos",
     "oftalmologista",
     "oferta de cuidados integrados",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "chamada_diario": false,
@@ -25735,6 +25830,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -25825,6 +25921,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -25911,6 +26008,7 @@
     "cirurgias oftalmológicas",
     "pterígio",
     "procedimentos oftalmológicos",
+    "oftalmológica",
     "oftalmológicas"
    ],
    "req": {
@@ -28120,252 +28218,6 @@
    "publico": {
     "tipo": "municipio",
     "pop": 21155
-   }
-  },
-  {
-   "id": "pncp:46634531000137/2026/446",
-   "fonte": "PNCP",
-   "categoria": "Material/compra",
-   "uf": "SP",
-   "municipio": "Ibiúna",
-   "orgao": "MUNICIPIO DE IBIUNA",
-   "modalidade": "Pregão - Eletrônico",
-   "objeto": "AQUISIÇÃO DE EQUIPAMENTOS MÉDICO-HOSPITALARES, EQUIPAMENTOS E MATERIAIS DE OFTALMOLOGIA, EQUIPAMENTOS DE INFORMÁTICA, MOBILIÁRIOS, MATERIAIS TERAPÊUTICOS, LÚDICOS E PEDAGÓGICOS E DEMAIS BENS CORRELATOS, DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE DE IBIÚNA/SP, E DE SUAS UNIDADES E SERVIÇOS VINCULADOS, CONFORME AS CONDIÇÕES, QUANTIDADES, ESPECIFICAÇÕES TÉCNICAS E DEM",
-   "valor_total": null,
-   "faco": null,
-   "abertura": "",
-   "encerramento": "2026-12-21T08:15",
-   "publicado": "2026-12-08",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://pncp.gov.br/app/editais/46634531000137/2026/446",
-   "dist_km": 372,
-   "primeira_vez": "2026-12-08",
-   "termos": [
-    "oftalmologia",
-    "oftalmológico",
-    "oftalmologista",
-    "procedimentos oftalmológicos",
-    "oftalmológica",
-    "oftalmológicas"
-   ],
-   "chamada_diario": false,
-   "habitantes": 77801,
-   "coord": [
-    -23.6596,
-    -47.223
-   ],
-   "publico": {
-    "tipo": "municipio",
-    "pop": 77801
-   }
-  },
-  {
-   "id": "pncp:18151467000106/2026/1",
-   "fonte": "PNCP",
-   "categoria": "Material/compra",
-   "uf": "MG",
-   "municipio": "Uberlândia",
-   "orgao": "CONSORCIO PUBLICO INTERMUNICIPAL DE SAUDE DO TRIANGULO MINEIRO",
-   "modalidade": "Credenciamento",
-   "objeto": "[LICITANET] - Futura e eventual contratação de pessoa jurídica especializada para realização de consultas, exames, procedimentos médicos na especialidade de oftalmologia, visando atender os municípios consorciados do AMVAP SAÚDE.",
-   "valor_total": 181726.0,
-   "faco": null,
-   "abertura": "2026-01-23T00:00",
-   "encerramento": "2028-01-21T23:59",
-   "publicado": "2026-01-23",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "https://portal.licitanet.com.br/acesso-visitante/Wkptb25aS28=",
-   "link": "https://pncp.gov.br/app/editais/18151467000106/2026/1",
-   "dist_km": 185,
-   "primeira_vez": "2026-10-17",
-   "termos": [
-    "procedimentos oftalmológicos",
-    "yag laser",
-    "capsulotomia"
-   ],
-   "req": {
-    "status": "sem_texto",
-    "oferece": [],
-    "exige": [],
-    "emails": [],
-    "lidos": [
-     "169938_editais_1769193429.zip"
-    ],
-    "conferencia_necessaria": true
-   },
-   "estr": {
-    "publico": 2,
-    "filantropico": 0,
-    "olho": 5,
-    "privado": 13,
-    "total": 20,
-    "est": [
-     {
-      "cnes": 2151855,
-      "nome": "Hospital Santa Catarina Anexo Hmmdolc",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "público",
-      "olho": false,
-      "sus": true,
-      "tel": "(34)32330300"
-     },
-     {
-      "cnes": 2209179,
-      "nome": "Hospital Odontologico Da Universidade Federal De Uberlandia",
-      "tipo": "Clínica especializada",
-      "hosp": true,
-      "nat": "público",
-      "olho": false,
-      "sus": true,
-      "tel": "(34)32258138"
-     },
-     {
-      "cnes": 722146,
-      "nome": "Ceo Olhos",
-      "tipo": "Hospital-dia",
-      "hosp": true,
-      "nat": "privado",
-      "olho": true,
-      "sus": true,
-      "tel": "34 3211-3017"
-     },
-     {
-      "cnes": 2697254,
-      "nome": "Iso Olhos",
-      "tipo": "Hospital-dia",
-      "hosp": true,
-      "nat": "privado",
-      "olho": true,
-      "sus": true,
-      "tel": "34 3230 - 5050"
-     },
-     {
-      "cnes": 3015297,
-      "nome": "Hobc",
-      "tipo": "Hospital-dia",
-      "hosp": true,
-      "nat": "privado",
-      "olho": true,
-      "sus": true,
-      "tel": "(34)32579100"
-     },
-     {
-      "cnes": 3221393,
-      "nome": "Oftalmo Clinica",
-      "tipo": "Hospital-dia",
-      "hosp": true,
-      "nat": "privado",
-      "olho": true,
-      "sus": true,
-      "tel": "34 3235-7994"
-     },
-     {
-      "cnes": 3510999,
-      "nome": "Hco Hospital De Cirugia Ocular",
-      "tipo": "Hospital-dia",
-      "hosp": true,
-      "nat": "privado",
-      "olho": true,
-      "sus": false,
-      "tel": "34 32912400"
-     },
-     {
-      "cnes": 738654,
-      "nome": "Alysson Marcondes Cirurgia Plastica",
-      "tipo": "Hospital-dia",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": false,
-      "tel": "34 3216-1155"
-     },
-     {
-      "cnes": 965723,
-      "nome": "Centro Medico Clinico E Hospitalar Carlesso",
-      "tipo": "Hospital-dia",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": false,
-      "tel": "34 99662 6321"
-     },
-     {
-      "cnes": 2146355,
-      "nome": "Hospital De Clinicas De Uberlandia",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": true,
-      "tel": "(34)32182111"
-     },
-     {
-      "cnes": 2151812,
-      "nome": "Hospital Santa Genoveva",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": false,
-      "tel": "(34)3277-9000"
-     },
-     {
-      "cnes": 2151820,
-      "nome": "Hospital E Maternidade Sao Francisco De Paula Ltda",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": false,
-      "tel": "(34)32363616"
-     },
-     {
-      "cnes": 2151839,
-      "nome": "Hospital Do Triangulo",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": true,
-      "tel": "34 3292 3800"
-     },
-     {
-      "cnes": 2151847,
-      "nome": "Hospital Santa Marta",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": true,
-      "tel": "34 32110051"
-     },
-     {
-      "cnes": 2151871,
-      "nome": "Hospital Santa Clara",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": false,
-      "tel": "34 32396000"
-     }
-    ],
-    "data": "2026-11-18"
-   },
-   "chamada_diario": false,
-   "habitantes": 761835,
-   "coord": [
-    -18.9141,
-    -48.2749
-   ],
-   "publico": {
-    "tipo": "consorcio",
-    "cidades": 0,
-    "pop": null
    }
   },
   {
@@ -51134,8 +50986,7 @@
   {
    "nome": "PNCP (Portal Nacional de Contratações Públicas)",
    "ok": true,
-   "obs": "procura parcial: 4 de 93 consultas sem resposta",
-   "itens": 245
+   "itens": 243
   },
   {
    "nome": "Diários Oficiais municipais (Querido Diário)",
@@ -51288,6 +51139,6 @@
    "itens": 0
   }
  ],
- "rodada": "50696167239",
- "concluido": "2026-12-20 21:59"
+ "rodada": "50716271932",
+ "concluido": "2026-12-21 01:06"
 }
