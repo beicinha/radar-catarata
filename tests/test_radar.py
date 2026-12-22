@@ -331,6 +331,19 @@ class LimiteDeTempo(unittest.TestCase):
         self.assertEqual(chamadas, [])
         self.assertIn("limite de tempo", saida.getvalue())
 
+    def test_cnes_fora_do_ar_para_depois_de_8_falhas(self):
+        import estrutura_municipal
+        chamadas = []
+        cidades = ["Barretos", "Bebedouro", "Olímpia", "Colina", "Jaborandi", "Guaíra", "Terra Roxa",
+                   "Viradouro", "Monte Azul Paulista", "Pitangueiras", "Severínia", "Cajobi"]
+        itens = [{"municipio": c, "uf": "SP", "categoria": "Catarata"} for c in cidades]
+        with patch.object(estrutura_municipal, "carregar", return_value={}), \
+             patch.object(estrutura_municipal, "salvar"), \
+             patch.object(estrutura_municipal, "_consulta", side_effect=lambda ib: chamadas.append(ib)), \
+             contextlib.redirect_stdout(io.StringIO()):
+            coletor.aplicar_estrutura(itens)
+        self.assertEqual(len(chamadas), 8)
+
 
 if __name__ == '__main__':
     unittest.main()

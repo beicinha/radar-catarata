@@ -375,19 +375,23 @@ def aplicar_estrutura(itens):
     # e a procura do GitHub de 22/12/2026 parou aqui. Cidade que falhou não é tentada de novo na rodada.
     orcamento = int(os.environ.get("ESTR_ORCAMENTO_S", "0"))
     prazo = time.time() + orcamento if orcamento else None
-    falhou, cortado = set(), False
+    falhou, cortado, acertos = set(), False, 0
     for i in alvo:
         ib = estrutura_municipal.ibge_de(i["municipio"], i["uf"], MUN)
         ja = ib in ce
         antes = ce.get(ib)
         fresco = bool(antes) and antes.get("data", "") >= (datetime.now() - timedelta(days=30)).strftime("%Y-%m-%d")
-        sem_tempo = bool(prazo) and time.time() > prazo
+        # CNES fora do ar (22/12/2026: 238 cidades sem resposta, ~24 min perdidos no servidor):
+        # depois de 8 falhas sem nenhum acerto, para de consultar nesta rodada.
+        sem_tempo = (bool(prazo) and time.time() > prazo) or (len(falhou) >= 8 and not acertos)
         consultar = ib not in falhou and not sem_tempo
         if ib and not fresco and sem_tempo:
             cortado = True
         c = estrutura_municipal.estrutura(ib, ce, consultar=consultar)
         if consultar and ib and not fresco and ce.get(ib) is antes:
             falhou.add(ib)  # CNES não respondeu: não insistir nesta rodada
+        elif consultar and ib and not fresco:
+            acertos += 1
         i["estr"] = estrutura_municipal.resumo(c)
         if ib and not ja and ib in ce:
             feitos += 1
