@@ -117,6 +117,20 @@ def load(f, default):
         return default
 
 
+def guardar(f, obj):
+    """Grava já (arquivo temporário + troca), para uma procura cortada no meio não perder o progresso.
+    Em 22/12/2026 as procuras eram cortadas por tempo antes de gravar os caches no fim e cada nova
+    procura recomeçava do zero (e era cortada de novo)."""
+    tmp = P(f + ".tmp")
+    with open(tmp, "w", encoding="utf-8") as arq:
+        json.dump(obj, arq, ensure_ascii=False)
+    os.replace(tmp, P(f))
+
+
+def etapa(msg):
+    print(f"[{datetime.now(BRT):%d/%m %H:%M}] {msg}", flush=True)
+
+
 MUN = load("municipios.json", {})
 
 
@@ -667,7 +681,7 @@ def main():
         if "--sem-pncp" in sys.argv:
             pncp = preservar("PNCP")
         else:
-            print("1/4 Buscando no PNCP...", flush=True)
+            etapa("1/4 Buscando no PNCP...")
             pncp = montar_pncp(buscar_pncp(), cache)
             if not pncp and preservar("PNCP"):
                 raise RuntimeError("PNCP sem resultados; verificar fonte")
@@ -686,7 +700,7 @@ def main():
         status.append({"nome": "PNCP (Portal Nacional de Contratações Públicas)", "ok": False,
                        "erro": "Coleta incompleta; dados anteriores preservados"})
         print("::warning::Falha no PNCP; preservados registros anteriores.", flush=True)
-    print("3/4 Lendo Diários Oficiais...", flush=True)
+    etapa("3/4 Lendo Diários Oficiais...")
     try:
         diarios = coletar_diarios(vistos)
         status.append({"nome": "Diários Oficiais municipais (Querido Diário)", "ok": True})
@@ -694,7 +708,7 @@ def main():
         diarios = preservar("Diário Oficial")
         status.append({"nome": "Diários Oficiais municipais (Querido Diário)", "ok": False,
                        "erro": "Fonte indisponível; dados anteriores preservados"})
-    print("3a/4 Diários das associações de municípios (AMM-MG, AMP-PR, FAMUP...)...", flush=True)
+    etapa("3a/4 Diários das associações de municípios (AMM-MG, AMP-PR, FAMUP...)...")
     cache_dom = load("cache_diarios.json", {})
     anteriores_dom = [i for i in anteriores.get("itens", []) if i.get("diario_rede") == diarios_municipais.REDE]
     try:
@@ -714,7 +728,9 @@ def main():
         diarios = [i for i in diarios if not i.get("diario_rede")] + [i for i in anteriores_dom if i.get("fonte") != mapeamento.FONTE]
         status.append({"nome": diarios_municipais.NOME_STATUS, "ok": False,
                        "erro": "Fonte indisponível; dados anteriores preservados"})
-    print("3c/4 Mapeamento: contratos e atas de catarata já assinados (PNCP)...", flush=True)
+    guardar("cache_diarios.json", cache_dom)
+    guardar("vistos_oss.json", vistos)
+    etapa("3c/4 Mapeamento: contratos e atas de catarata já assinados (PNCP)...")
     cache_map = load("cache_mapeamento.json", {})
     contratos_ant = [i for i in preservar(mapeamento.FONTE) if i.get("tipo_mapa") != "Publicação em diário"]
     try:
@@ -733,7 +749,8 @@ def main():
         status.append({"nome": mapeamento.NOME_STATUS, "ok": False,
                        "erro": "Fonte indisponível; dados anteriores preservados"})
     mapa = contratos + dom_mapa
-    print("3b/4 Plataformas privadas (Portal de Compras Públicas, BLL, BNC)...", flush=True)
+    guardar("cache_mapeamento.json", cache_map)
+    etapa("3b/4 Plataformas privadas (Portal de Compras Públicas, BLL, BNC)...")
     cache_plat = load("cache_plataformas.json", {})
     try:
         privadas, status_plat = plataformas.coletar(curl, cjson, cache_plat, HOJE, MUN, dist_km, pncp, cache,
@@ -743,6 +760,8 @@ def main():
         status_plat = [{"nome": n, "ok": False, "erro": "Fonte indisponível; dados anteriores preservados"}
                        for n in sorted(PLATAFORMAS_NOMES)]
     status += status_plat
+    guardar("cache_plataformas.json", cache_plat)
+    guardar("cache_pncp.json", cache)
     try:
         aplicar_estrutura(pncp + diarios + privadas)
     except Exception:
@@ -753,7 +772,7 @@ def main():
         print(f"  consórcios: {n} edital(is) lido(s) para achar as cidades consorciadas", flush=True)
     except Exception:
         print("::warning::Falha ao ler as cidades dos consórcios; população do consórcio fica sem soma.")
-    print("4/4 Varrendo sites de OSS/AMEs...", flush=True)
+    etapa("4/4 Varrendo sites de OSS/AMEs...")
     oss, status_oss = coletar_oss(vistos)
     dados = revisar_dados({"atualizado": AGORA.strftime("%Y-%m-%d %H:%M"), "base": BASE_NOME,
                            "itens": pncp + diarios + privadas + oss + mapa, "fontes_status": status + status_oss,
@@ -766,7 +785,7 @@ def main():
     json.dump(cache_plat, open(P("cache_plataformas.json"), "w", encoding="utf-8"), ensure_ascii=False)
     json.dump(dados, open(P("dados.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     gerar_html(dados)
-    print(f"OK: {len(dados['itens'])} registros revisados. Painel: radar.html", flush=True)
+    etapa(f"OK: {len(dados['itens'])} registros revisados. Painel: radar.html")
 
 
 if __name__ == "__main__":
