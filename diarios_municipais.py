@@ -94,13 +94,26 @@ def classificar(m, texto):
     return None
 
 
-def coletar(curl, cache, hoje, mun_idx, ibge7, dist_km, vistos, dias=60, pausa=0.4):
-    """Retorna (oportunidades, mapeamento, status). cache: {codigo: {...}}."""
+def coletar(curl, cache, hoje, mun_idx, ibge7, dist_km, vistos, dias=60, pausa=0.4, orcamento_s=None):
+    """Retorna (oportunidades, mapeamento, status). cache: {codigo: {...}}.
+
+    orcamento_s: limite de tempo (segundos) desta fonte. No GitHub o site fica muito lento
+    (rodadas de 21/12/2026 passaram de 1 hora aqui e foram canceladas sem avisar ninguém).
+    Ao atingir o limite, para de procurar e devolve o que achou, com status["parcial"] = True.
+    """
     inicio = (datetime.fromisoformat(hoje) - timedelta(days=dias)).strftime("%Y-%m-%d")
-    achados, falhas, abertas = {}, [], 0
+    prazo = time.time() + orcamento_s if orcamento_s else None
+    estourou = lambda: prazo is not None and time.time() > prazo
+    achados, falhas, abertas, parcial = {}, [], 0, False
     for slug, sigla, uf in ASSOCIACOES:
+        if estourou():
+            parcial = True
+            break
         ok_assoc = False
         for termo in TERMOS:
+            if estourou():
+                parcial = True
+                break
             for pag in range(1, MAX_PAGINAS + 1):
                 q = urllib.parse.urlencode({"busca_avancada[texto]": termo, "busca_avancada[dataInicio]": inicio,
                                             "busca_avancada[dataFim]": hoje, "busca_avancada[ordenacao]": "recente",
@@ -120,11 +133,13 @@ def coletar(curl, cache, hoje, mun_idx, ibge7, dist_km, vistos, dias=60, pausa=0
                 time.sleep(pausa)
                 if pag * 10 >= total or not cards:
                     break
-        if not ok_assoc:
+        if not ok_assoc and not parcial:
             falhas.append(sigla)
     for cod, a in achados.items():
         c = cache.get(cod)
-        if c is None and abertas < MAX_MATERIAS_NOVAS:
+        if c is None and abertas < MAX_MATERIAS_NOVAS and estourou():
+            parcial = True  # sem tempo: abre esta matéria numa próxima rodada
+        elif c is None and abertas < MAX_MATERIAS_NOVAS:
             texto = ""
             try:
                 texto = ler_materia(curl(a["url"], timeout=40, tries=2))
@@ -164,6 +179,9 @@ def coletar(curl, cache, hoje, mun_idx, ibge7, dist_km, vistos, dias=60, pausa=0
     status = {"nome": NOME_STATUS, "ok": True, "associacoes": len(ASSOCIACOES) - len(falhas)}
     if falhas:
         status["sem_resposta"] = falhas
+    if parcial:
+        status["parcial"] = True
+        status["obs"] = "procura parcial: limite de tempo atingido"
     return oportunidades, mapa, status
 
 

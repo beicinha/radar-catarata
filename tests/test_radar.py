@@ -280,5 +280,32 @@ class Consorcio(unittest.TestCase):
                                                 "publico": {"pop": 50000}}))
 
 
+class LimiteDeTempo(unittest.TestCase):
+    """Diários das associações: com limite de tempo estourado, devolve parcial em vez de travar."""
+
+    def test_limite_estourado_para_sem_erro(self):
+        import diarios_municipais
+        chamadas = []
+        def curl_falso(url, timeout=40, tries=2):
+            chamadas.append(url)
+            return "busca_avancada"
+        op, mapa, st = diarios_municipais.coletar(curl_falso, {}, "2026-12-22", {}, lambda *a: None,
+                                                  lambda ib: None, {}, pausa=0, orcamento_s=-1)
+        self.assertEqual((op, mapa, chamadas), ([], [], []))
+        self.assertTrue(st["parcial"])
+        self.assertNotIn("sem_resposta", st)
+
+    def test_sem_limite_procura_normalmente(self):
+        import diarios_municipais
+        chamadas = []
+        def curl_falso(url, timeout=40, tries=2):
+            chamadas.append(url)
+            return "busca_avancada"
+        _, _, st = diarios_municipais.coletar(curl_falso, {}, "2026-12-22", {}, lambda *a: None,
+                                              lambda ib: None, {}, pausa=0)
+        self.assertEqual(len(chamadas), len(diarios_municipais.ASSOCIACOES) * len(diarios_municipais.TERMOS))
+        self.assertNotIn("parcial", st)
+
+
 if __name__ == '__main__':
     unittest.main()

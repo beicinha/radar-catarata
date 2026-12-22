@@ -24,7 +24,10 @@ jobs:
     outputs:
       rodar: ${{ steps.tempo.outputs.rodar }}
     steps:
-      - uses: actions/checkout@v4
+      # Se o GitHub falhar ao baixar o repositório (erro 503 em 18/12/2026), a procura segue mesmo assim:
+      # sem o dados.json, o passo abaixo decide procurar agora.
+      - uses: actions/checkout@v7
+        continue-on-error: true
         with:
           sparse-checkout: dados.json
           sparse-checkout-cone-mode: false
@@ -61,11 +64,23 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        id: checkout1
+        continue-on-error: true
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-python@v5
+      # 2ª tentativa depois de 1 minuto, caso o GitHub tenha respondido 503 na primeira
+      - name: Esperar antes de tentar baixar de novo
+        if: steps.checkout1.outcome == 'failure'
+        run: sleep 60
+
+      - uses: actions/checkout@v7
+        if: steps.checkout1.outcome == 'failure'
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
 
@@ -75,9 +90,14 @@ jobs:
       - name: Verificar filtros e avisos sem enviar
         run: python -m unittest discover -s tests -v
 
+      # Limites de tempo: desde 21/12/2026 o PNCP e os diários das associações ficam muito lentos
+      # para o GitHub; sem limite a procura passava de 90 min, era cancelada e o e-mail não saía.
       - name: Coletar licitações
         id: coleta
-        run: python coletor.py
+        env:
+          PNCP_ORCAMENTO_S: "1500"
+          DOM_ORCAMENTO_S: "1200"
+        run: timeout 65m python coletor.py
 
       - name: Avisar por e-mail e WhatsApp só se houver novidade
         if: ${{ always() && !cancelled() }}
@@ -113,14 +133,14 @@ jobs:
         if: ${{ !cancelled() && steps.coleta.outcome == 'success' }}
         run: mkdir -p _site && cp radar.html _site/index.html
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         if: ${{ !cancelled() && steps.coleta.outcome == 'success' }}
         with:
           path: _site
 
       - id: deploy
         if: ${{ !cancelled() && steps.coleta.outcome == 'success' }}
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
       - name: Sinalizar falha da etapa de avisos
         if: ${{ !cancelled() && steps.avisos.outcome == 'failure' }}

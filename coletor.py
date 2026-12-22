@@ -684,7 +684,13 @@ def main():
     anteriores_dom = [i for i in anteriores.get("itens", []) if i.get("diario_rede") == diarios_municipais.REDE]
     try:
         dom_op, dom_mapa, st_dom = diarios_municipais.coletar(
-            curl, cache_dom, HOJE, plataformas.indice_municipios(MUN), plataformas.ibge7, dist_km, vistos)
+            curl, cache_dom, HOJE, plataformas.indice_municipios(MUN), plataformas.ibge7, dist_km, vistos,
+            orcamento_s=int(os.environ.get("DOM_ORCAMENTO_S", "0")) or None)
+        if st_dom.get("parcial"):
+            # procura cortada pelo limite de tempo: mantém o que já tinha sido achado antes
+            ja = {i["id"] for i in dom_op + dom_mapa}
+            dom_op += [i for i in anteriores_dom if i.get("fonte") != mapeamento.FONTE and i["id"] not in ja]
+            dom_mapa += [i for i in anteriores_dom if i.get("fonte") == mapeamento.FONTE and i["id"] not in ja]
         diarios = [i for i in diarios if not i.get("diario_rede")] + dom_op
         status.append(st_dom)
         diarios_municipais.podar(cache_dom, HOJE)
