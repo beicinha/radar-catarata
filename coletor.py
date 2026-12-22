@@ -357,18 +357,33 @@ def aplicar_estrutura(itens):
     alvo = [i for i in itens if i.get("municipio") and i.get("uf")
             and i["categoria"] in ("Catarata", "Oftalmologia", "Mutirão cirúrgico")]
     feitos = 0
+    # Limite de tempo (ESTR_ORCAMENTO_S): quando o CNES não responde, cada cidade custava ~2 min
+    # e a procura do GitHub de 22/12/2026 parou aqui. Cidade que falhou não é tentada de novo na rodada.
+    orcamento = int(os.environ.get("ESTR_ORCAMENTO_S", "0"))
+    prazo = time.time() + orcamento if orcamento else None
+    falhou, cortado = set(), False
     for i in alvo:
         ib = estrutura_municipal.ibge_de(i["municipio"], i["uf"], MUN)
         ja = ib in ce
-        c = estrutura_municipal.estrutura(ib, ce)
+        antes = ce.get(ib)
+        fresco = bool(antes) and antes.get("data", "") >= (datetime.now() - timedelta(days=30)).strftime("%Y-%m-%d")
+        sem_tempo = bool(prazo) and time.time() > prazo
+        consultar = ib not in falhou and not sem_tempo
+        if ib and not fresco and sem_tempo:
+            cortado = True
+        c = estrutura_municipal.estrutura(ib, ce, consultar=consultar)
+        if consultar and ib and not fresco and ce.get(ib) is antes:
+            falhou.add(ib)  # CNES não respondeu: não insistir nesta rodada
         i["estr"] = estrutura_municipal.resumo(c)
-        if ib and not ja:
+        if ib and not ja and ib in ce:
             feitos += 1
             if feitos % 20 == 0:
                 estrutura_municipal.salvar(ce)
                 print(f"  municípios consultados no CNES: {feitos}", flush=True)
     estrutura_municipal.salvar(ce)
-    print(f"  estrutura municipal: {feitos} municípios consultados agora", flush=True)
+    print(f"  estrutura municipal: {feitos} municípios consultados agora"
+          + (f"; {len(falhou)} sem resposta" if falhou else "")
+          + ("; limite de tempo atingido (o resto fica para a próxima)" if cortado else ""), flush=True)
 
 
 # ---------------------------------------------------------------- Diários Oficiais (Querido Diário)
@@ -733,7 +748,8 @@ def main():
     except Exception:
         print("::warning::Falha na consulta de estrutura municipal; não concluir ausência de estrutura.")
     try:
-        n = consorcios.aplicar(pncp, cache, MUN, HOJE)
+        n = consorcios.aplicar(pncp, cache, MUN, HOJE,
+                               orcamento_s=int(os.environ.get("CONS_ORCAMENTO_S", "0")) or None)
         print(f"  consórcios: {n} edital(is) lido(s) para achar as cidades consorciadas", flush=True)
     except Exception:
         print("::warning::Falha ao ler as cidades dos consórcios; população do consórcio fica sem soma.")

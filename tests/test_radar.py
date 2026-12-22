@@ -306,6 +306,31 @@ class LimiteDeTempo(unittest.TestCase):
         self.assertEqual(len(chamadas), len(diarios_municipais.ASSOCIACOES) * len(diarios_municipais.TERMOS))
         self.assertNotIn("parcial", st)
 
+    def test_cnes_sem_resposta_nao_repete_a_mesma_cidade(self):
+        import estrutura_municipal
+        chamadas = []
+        itens = [{"municipio": "Barretos", "uf": "SP", "categoria": "Catarata"},
+                 {"municipio": "Barretos", "uf": "SP", "categoria": "Oftalmologia"}]
+        with patch.object(estrutura_municipal, "carregar", return_value={}), \
+             patch.object(estrutura_municipal, "salvar"), \
+             patch.object(estrutura_municipal, "_consulta", side_effect=lambda ib: chamadas.append(ib)), \
+             contextlib.redirect_stdout(io.StringIO()):
+            coletor.aplicar_estrutura(itens)
+        self.assertEqual(len(chamadas), 1)
+
+    def test_cnes_com_limite_estourado_usa_so_o_guardado(self):
+        import estrutura_municipal
+        chamadas = []
+        itens = [{"municipio": "Barretos", "uf": "SP", "categoria": "Catarata"}]
+        with patch.dict("os.environ", {"ESTR_ORCAMENTO_S": "-1"}), \
+             patch.object(estrutura_municipal, "carregar", return_value={}), \
+             patch.object(estrutura_municipal, "salvar"), \
+             patch.object(estrutura_municipal, "_consulta", side_effect=lambda ib: chamadas.append(ib)), \
+             contextlib.redirect_stdout(io.StringIO()) as saida:
+            coletor.aplicar_estrutura(itens)
+        self.assertEqual(chamadas, [])
+        self.assertIn("limite de tempo", saida.getvalue())
+
 
 if __name__ == '__main__':
     unittest.main()

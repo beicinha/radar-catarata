@@ -9,6 +9,7 @@ e ordenar pelo potencial (pacientes x valor por cirurgia).
   estimativa de 3 cirurgias por 1.000 habitantes por ano (ordem de grandeza da produção SUS);
   sem valor, a tabela SUS (R$ 771,60).
 """
+import time
 import json
 import os
 import re
@@ -95,13 +96,17 @@ def _cnpj(item):
     return m.group(0) if m else ""
 
 
-def aplicar(itens, cache_pncp, mun, hoje):
+def aplicar(itens, cache_pncp, mun, hoje, orcamento_s=None):
     """Lê (uma vez) a lista de cidades consorciadas nos editais do PNCP e guarda em cache_consorcios.json.
     Só busca na internet consórcio ainda sem lista e edital ainda não tentado."""
     manual = _carregar(MANUAL, {})
     cache = _carregar(CACHE, {})
     lidos = 0
+    # orcamento_s: limite de tempo; o que não der tempo de ler fica para a próxima rodada
+    prazo = time.time() + orcamento_s if orcamento_s else None
     for i in itens:
+        if prazo and time.time() > prazo:
+            break
         if not RE_CONSORCIO.search(i.get("orgao") or "") or not (i.get("id") or "").startswith("pncp:"):
             continue
         chave = i["id"].split(":", 1)[1]

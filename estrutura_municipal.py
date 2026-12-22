@@ -88,11 +88,12 @@ def salvar(c):
     json.dump(c, open(CACHE, "w", encoding="utf-8"), ensure_ascii=False)
 
 
-def estrutura(ibge6, cache, dias=30):
+def estrutura(ibge6, cache, dias=30, consultar=True):
+    """consultar=False: só o que já está guardado (sem internet), mesmo que antigo."""
     if not ibge6:
         return None
     c = cache.get(ibge6)
-    if c and c.get("data", "") >= (datetime.now() - timedelta(days=dias)).strftime("%Y-%m-%d"):
+    if not consultar or (c and c.get("data", "") >= (datetime.now() - timedelta(days=dias)).strftime("%Y-%m-%d")):
         return c
     est = _consulta(ibge6)
     if est is None:

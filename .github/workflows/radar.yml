@@ -59,7 +59,7 @@ jobs:
     needs: verificar
     if: needs.verificar.outputs.rodar == 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -90,14 +90,16 @@ jobs:
       - name: Verificar filtros e avisos sem enviar
         run: python -m unittest discover -s tests -v
 
-      # Limites de tempo: desde 21/12/2026 o PNCP e os diários das associações ficam muito lentos
+      # Limites de tempo: desde 21/12/2026 o PNCP, os diários das associações e o CNES ficam muito lentos
       # para o GitHub; sem limite a procura passava de 90 min, era cancelada e o e-mail não saía.
       - name: Coletar licitações
         id: coleta
         env:
-          PNCP_ORCAMENTO_S: "1500"
-          DOM_ORCAMENTO_S: "1200"
-        run: timeout 65m python coletor.py
+          PNCP_ORCAMENTO_S: "1800"   # PNCP: até 30 min
+          DOM_ORCAMENTO_S: "900"     # diários das associações: até 15 min
+          ESTR_ORCAMENTO_S: "300"    # hospitais da cidade no CNES (só enriquece o painel): até 5 min
+          CONS_ORCAMENTO_S: "300"    # cidades dos consórcios (só enriquece o painel): até 5 min
+        run: timeout 100m python coletor.py
 
       - name: Avisar por e-mail e WhatsApp só se houver novidade
         if: ${{ always() && !cancelled() }}
