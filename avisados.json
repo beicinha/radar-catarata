@@ -921,8 +921,8 @@
     },
     "whatsapp": {
       "status": "conta_pausada",
-      "ultima_tentativa": "2026-12-22T06:08:34.017385-03:00",
-      "tentativas": 29,
+      "ultima_tentativa": "2026-12-22T10:43:25.783708-03:00",
+      "tentativas": 30,
       "aceitas": 0
     }
   },
@@ -935,8 +935,8 @@
     },
     "whatsapp": {
       "status": "conta_pausada",
-      "ultima_tentativa": "2026-12-22T06:08:34.017385-03:00",
-      "tentativas": 29,
+      "ultima_tentativa": "2026-12-22T10:43:25.783708-03:00",
+      "tentativas": 30,
       "aceitas": 0
     }
   },
@@ -973,8 +973,8 @@
     },
     "whatsapp": {
       "status": "conta_pausada",
-      "ultima_tentativa": "2026-12-22T06:08:34.017385-03:00",
-      "tentativas": 21,
+      "ultima_tentativa": "2026-12-22T10:43:25.783708-03:00",
+      "tentativas": 22,
       "aceitas": 0
     }
   },
@@ -1068,6 +1068,50 @@
     "email": {
       "status": "enviado",
       "ultima_tentativa": "2026-12-17T21:15:07.101073-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "pncp:46068425000133/2027/99": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-22T10:43:25.783708-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    },
+    "whatsapp": {
+      "status": "conta_pausada",
+      "ultima_tentativa": "2026-12-22T10:43:25.783708-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "pncp:11425245000187/2026/9": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-22T10:43:25.783708-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    },
+    "whatsapp": {
+      "status": "conta_pausada",
+      "ultima_tentativa": "2026-12-22T10:43:25.783708-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "priv:lista:11631dd6d169bce3": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-22T10:43:25.783708-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "dou:https://www.diariomunicipal.com.br/aprece/materia/8BDD23EF": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-22T10:43:25.783708-03:00",
       "tentativas": 1,
       "aceitas": 0
     }
