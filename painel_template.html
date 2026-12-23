@@ -374,7 +374,7 @@ function detalhe(id){
     ["E-mails no edital",req&&(req.emails||[]).length?esc(req.emails.join(" · ")):""], ["Encontrado por",(i.termos||[]).length?esc(i.termos.join(", ")):""],
     ["Fonte",esc(i.fonte)]].filter(r=>r[1]);
   const hosp = i.estr&&i.estr.total ? `<details class="bl"><summary>Hospitais com centro cirúrgico na cidade (${i.estr.est.length})</summary><ul>${i.estr.est.map(e=>`<li><b>${esc(e.nome)}</b> · ${esc(e.nat||"")}${e.olho?" · oftalmologia":""}${e.sus?" · SUS":""}${e.tel?" · tel. "+esc(e.tel):""}</li>`).join("")}</ul></details>` : "";
-  const abrir = i.priv?"Abrir na "+esc(i.plataforma_nome||"plataforma"):i.fonte==="PNCP"?"Abrir edital no PNCP":i.mapa?"Abrir o documento":i.fonte==="Diário Oficial"?"Abrir o diário":"Abrir no site";
+  const abrir = i.link_alerta?"Abrir a fonte original":i.priv?"Abrir na "+esc(i.plataforma_nome||"plataforma"):i.fonte==="PNCP"?"Abrir edital no PNCP":i.mapa?"Abrir o documento":i.fonte==="Diário Oficial"?"Abrir o diário":"Abrir no site";
   $("dlg-c").innerHTML=`
     <div class="dlg-t"><div><h2>${esc(i.municipio?i.municipio+" / "+i.uf:titulo(i.orgao))}</h2><p>${esc(titulo(i.orgao))}</p></div><button type="button" class="x" data-fechar aria-label="Fechar">✕</button></div>
     <div class="fatos">${valor}${prazo}${fato("Distância",i.dist_km!=null?nfmt(i.dist_km)+" km":"","de "+BASES[base].nome)}</div>
@@ -388,6 +388,7 @@ function detalhe(id){
     ${mais.length?`<details class="bl"><summary>Mais informações</summary><ul>${mais.map(([k,v])=>`<li>${k}: ${v}</li>`).join("")}</ul></details>`:""}
     <div class="acoes">
       <a class="btn pri" href="${esc(i.link)}" target="_blank" rel="noopener">${abrir} ↗</a>
+      ${i.link_alerta&&/^https?:/.test(i.link_alerta)?`<a class="btn" href="${esc(i.link_alerta)}" target="_blank" rel="noopener">Ver no Alerta Licitação ↗</a>`:""}
       ${!i.priv&&i.plataforma&&/^https?:/.test(i.plataforma)?`<a class="btn" href="${esc(i.plataforma)}" target="_blank" rel="noopener">Plataforma ↗</a>`:""}
       <button type="button" class="btn" data-acao="acomp" data-id="${esc(i.id)}" aria-pressed="${m==="acomp"}">${m==="acomp"?"★ Salvo":"☆ Salvar"}</button>
       <button type="button" class="btn" data-acao="desc" data-id="${esc(i.id)}">${m==="desc"?"Restaurar":"Descartar"}</button>

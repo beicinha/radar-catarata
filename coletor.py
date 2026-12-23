@@ -12,6 +12,7 @@ import math, os, re, subprocess, sys, time, html, urllib.parse
 from datetime import datetime, timezone, timedelta
 from html.parser import HTMLParser
 import unicodedata
+import alerta_licitacao
 import analise_editais
 import consorcios
 import estrutura_municipal
@@ -651,7 +652,7 @@ def revisar_dados(dados):
     dados["base"] = BASE_NOME
     for status in dados.get("fontes_status", []):
         nome = status.get("nome", "")
-        if nome in PLATAFORMAS_NOMES:
+        if nome in PLATAFORMAS_NOMES or nome == alerta_licitacao.NOME:
             status["itens"] = sum(i.get("fonte") == plataformas.FONTE and i.get("plataforma_nome") == nome
                                   for i in revisados)
             continue
@@ -756,15 +757,30 @@ def main():
     guardar("cache_mapeamento.json", cache_map)
     etapa("3b/4 Plataformas privadas (Portal de Compras Públicas, BLL, BNC)...")
     cache_plat = load("cache_plataformas.json", {})
+    plat_ant = [i for i in preservar(plataformas.FONTE) if i.get("plataforma_nome") != alerta_licitacao.NOME]
     try:
         privadas, status_plat = plataformas.coletar(curl, cjson, cache_plat, HOJE, MUN, dist_km, pncp, cache,
-                                                    preservar(plataformas.FONTE))
+                                                    plat_ant)
     except Exception:
-        privadas = preservar(plataformas.FONTE)
+        privadas = plat_ant
         status_plat = [{"nome": n, "ok": False, "erro": "Fonte indisponível; dados anteriores preservados"}
                        for n in sorted(PLATAFORMAS_NOMES)]
     status += status_plat
     guardar("cache_plataformas.json", cache_plat)
+    # Alerta Licitação: API paga, só no servidor (a chave fica presa ao IP dele). Sem chave, pula.
+    cache_al = load("cache_alerta.json", {})
+    try:
+        al_itens, status_al = alerta_licitacao.coletar(cache_al, HOJE, AGORA, MUN, dist_km, pncp, cache,
+                                                       diarios + privadas)
+        if status_al:
+            etapa(f"3c/4 Alerta Licitação: {len(al_itens)} item(ns); {status_al[0].get('obs') or status_al[0].get('erro')}")
+            guardar("cache_alerta.json", cache_al)
+    except Exception:
+        al_itens = [i for i in preservar(plataformas.FONTE) if i.get("plataforma_nome") == alerta_licitacao.NOME]
+        status_al = [{"nome": alerta_licitacao.NOME, "ok": False,
+                      "erro": "Fonte indisponível; dados anteriores preservados"}] if alerta_licitacao.chave() else []
+    privadas += al_itens
+    status += status_al
     guardar("cache_pncp.json", cache)
     try:
         aplicar_estrutura(pncp + diarios + privadas)
