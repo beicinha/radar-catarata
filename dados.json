@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23 17:47",
+ "atualizado": "2026-12-23 21:57",
  "base": "Barretos/SP",
  "itens": [
   {
@@ -51832,8 +51832,8 @@
  "fontes_status": [
   {
    "nome": "PNCP (Portal Nacional de Contratações Públicas)",
-   "ok": true,
-   "obs": "procura parcial: 6 de 90 consultas sem resposta",
+   "ok": false,
+   "erro": "Coleta incompleta; dados anteriores preservados",
    "itens": 253
   },
   {
@@ -51892,7 +51892,8 @@
   },
   {
    "nome": "AME Ituverava (Santa Casa de Ituverava)",
-   "ok": true,
+   "ok": false,
+   "erro": "Fonte indisponível; dados anteriores preservados",
    "itens": 0
   },
   {
@@ -51938,7 +51939,8 @@
   },
   {
    "nome": "SPDM",
-   "ok": true,
+   "ok": false,
+   "erro": "Fonte indisponível; dados anteriores preservados",
    "itens": 0
   },
   {
@@ -51973,7 +51975,8 @@
   },
   {
    "nome": "AME Taquaritinga",
-   "ok": true,
+   "ok": false,
+   "erro": "Fonte indisponível; dados anteriores preservados",
    "itens": 0
   },
   {
@@ -51987,6 +51990,6 @@
    "itens": 0
   }
  ],
- "rodada": "51434408451",
- "concluido": "2026-12-23 18:26"
+ "rodada": "51477731288",
+ "concluido": "2026-12-23 22:40"
 }
