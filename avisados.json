@@ -921,8 +921,8 @@
     },
     "whatsapp": {
       "status": "conta_pausada",
-      "ultima_tentativa": "2026-12-24T05:04:22.557498-03:00",
-      "tentativas": 38,
+      "ultima_tentativa": "2026-12-24T12:55:54.688635-03:00",
+      "tentativas": 39,
       "aceitas": 0
     }
   },
@@ -935,8 +935,8 @@
     },
     "whatsapp": {
       "status": "conta_pausada",
-      "ultima_tentativa": "2026-12-24T05:04:22.557498-03:00",
-      "tentativas": 38,
+      "ultima_tentativa": "2026-12-24T12:55:54.688635-03:00",
+      "tentativas": 39,
       "aceitas": 0
     }
   },
@@ -973,8 +973,8 @@
     },
     "whatsapp": {
       "status": "conta_pausada",
-      "ultima_tentativa": "2026-12-24T05:04:22.557498-03:00",
-      "tentativas": 30,
+      "ultima_tentativa": "2026-12-24T12:55:54.688635-03:00",
+      "tentativas": 31,
       "aceitas": 0
     }
   },
@@ -1081,8 +1081,8 @@
     },
     "whatsapp": {
       "status": "conta_pausada",
-      "ultima_tentativa": "2026-12-24T05:04:22.557498-03:00",
-      "tentativas": 9,
+      "ultima_tentativa": "2026-12-24T12:55:54.688635-03:00",
+      "tentativas": 10,
       "aceitas": 0
     }
   },
@@ -1095,8 +1095,8 @@
     },
     "whatsapp": {
       "status": "conta_pausada",
-      "ultima_tentativa": "2026-12-24T05:04:22.557498-03:00",
-      "tentativas": 9,
+      "ultima_tentativa": "2026-12-24T12:55:54.688635-03:00",
+      "tentativas": 10,
       "aceitas": 0
     }
   },
@@ -1112,6 +1112,14 @@
     "email": {
       "status": "enviado",
       "ultima_tentativa": "2026-12-22T10:43:25.783708-03:00",
+      "tentativas": 1,
+      "aceitas": 0
+    }
+  },
+  "pncp:63761993000134/2026/200": {
+    "email": {
+      "status": "enviado",
+      "ultima_tentativa": "2026-12-24T12:55:54.688635-03:00",
       "tentativas": 1,
       "aceitas": 0
     }
