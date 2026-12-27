@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26 19:09",
+ "atualizado": "2026-12-26 22:42",
  "base": "Barretos/SP",
  "itens": [
   {
@@ -527,11 +527,9 @@
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
-    "mutirão de catarata",
     "mutirão de cirurgias",
     "cirurgias eletivas",
     "cirurgia eletiva",
-    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
@@ -951,7 +949,6 @@
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "cirurgia eletiva",
-    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
@@ -1348,7 +1345,6 @@
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "cirurgia eletiva",
-    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
@@ -2117,7 +2113,6 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
-    "mutirão de catarata",
     "mutirão de cirurgias",
     "mutirão de facoemulsificação",
     "procedimentos oftalmológicos",
@@ -2581,7 +2576,6 @@
     "multirão de facoemulsificação",
     "cirurgias eletivas",
     "cirurgia eletiva",
-    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
@@ -3124,6 +3118,7 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -3377,6 +3372,7 @@
     "cirurgia de facoemulsificação",
     "facectomia",
     "lente intraocular",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -3386,6 +3382,7 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "vitrectomia",
@@ -3609,10 +3606,12 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "yag laser"
@@ -3713,6 +3712,7 @@
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
     "facectomia",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -3721,6 +3721,7 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "vitrectomia",
@@ -3812,6 +3813,7 @@
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
     "lente intraocular",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -3820,6 +3822,7 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "yag laser",
@@ -3934,6 +3937,7 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -3942,7 +3946,7 @@
     "pterígio",
     "cirurgias eletivas",
     "cirurgia eletiva",
-    "procedimentos cirúrgicos eletivos",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -4028,6 +4032,7 @@
     "cirurgia de catarata",
     "cirurgias de catarata",
     "lente intraocular",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -4158,11 +4163,13 @@
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
     "lente intraocular",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -4241,11 +4248,13 @@
     "cirurgia de catarata",
     "cirurgias de catarata",
     "facectomia",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgia ocular",
     "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "glaucoma"
@@ -4368,6 +4377,7 @@
     "cirurgias de catarata",
     "facectomia",
     "lente intraocular",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -4494,12 +4504,14 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "oftalmo",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -4594,6 +4606,7 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -4714,6 +4727,7 @@
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
     "lente intraocular",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -4954,11 +4968,13 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -5045,6 +5061,7 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -5144,6 +5161,7 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -5226,10 +5244,12 @@
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
     "lente intraocular",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -5367,6 +5387,7 @@
     "cirurgia de facoemulsificação",
     "facectomia",
     "lente intraocular",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -5375,6 +5396,7 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "vitrectomia",
@@ -5558,6 +5580,7 @@
    "primeira_vez": "2026-10-17",
    "termos": [
     "catarata",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -5639,6 +5662,7 @@
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
     "lente intraocular",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -5646,6 +5670,7 @@
     "cirurgia de olho",
     "cirurgia ocular",
     "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "glaucoma"
@@ -5721,6 +5746,7 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -5850,6 +5876,7 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -5954,6 +5981,7 @@
     "cirurgias de catarata",
     "facectomia",
     "lente intraocular",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -5963,6 +5991,7 @@
     "cirurgia de olho",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "yag laser",
@@ -6125,11 +6154,13 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -6223,6 +6254,7 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -6314,6 +6346,7 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -6419,12 +6452,14 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "yag laser",
@@ -6525,12 +6560,14 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "oftalmo",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "yag laser",
@@ -6623,6 +6660,7 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "vitrectomia",
     "yag laser",
     "capsulotomia",
@@ -7355,7 +7393,6 @@
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "cirurgia eletiva",
-    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
@@ -7569,6 +7606,7 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "oferta de cuidados integrados",
     "0405050372",
     "oftalmológica",
     "oftalmológicas",
@@ -7919,7 +7957,6 @@
     "pterígio",
     "cirurgias eletivas",
     "cirurgia eletiva",
-    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
@@ -8021,7 +8058,6 @@
     "pterígio",
     "cirurgias eletivas",
     "cirurgia eletiva",
-    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
@@ -8135,7 +8171,6 @@
     "pterígio",
     "cirurgias eletivas",
     "cirurgia eletiva",
-    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
@@ -8399,7 +8434,6 @@
     "pterígio",
     "cirurgias eletivas",
     "cirurgia eletiva",
-    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
@@ -8611,6 +8645,7 @@
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
     "lente intraocular",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -8723,6 +8758,7 @@
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
     "lente intraocular",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -8903,11 +8939,13 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgia ocular",
     "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -9019,6 +9057,7 @@
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
     "facectomia",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -9026,6 +9065,7 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "vitrectomia",
@@ -9142,11 +9182,13 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -9268,6 +9310,7 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -9364,11 +9407,13 @@
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
     "lente intraocular",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "yag laser",
@@ -9474,11 +9519,13 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgia ocular",
     "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -9597,6 +9644,7 @@
     "cirurgia de facoemulsificação",
     "facectomia",
     "lente intraocular",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -9605,6 +9653,7 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "vitrectomia",
@@ -9802,6 +9851,7 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -9812,7 +9862,8 @@
     "pterígio",
     "cirurgias eletivas",
     "cirurgia eletiva",
-    "procedimentos cirúrgicos eletivos",
+    "oferta de cuidados integrados",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "yag laser",
@@ -9920,11 +9971,13 @@
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
     "lente intraocular",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -10022,12 +10075,14 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
     "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "vitrectomia",
@@ -10264,6 +10319,7 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -10272,6 +10328,7 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "glaucoma"
@@ -10359,10 +10416,12 @@
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
     "lente intraocular",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -10466,12 +10525,14 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "vitrectomia",
@@ -10588,6 +10649,7 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -10596,6 +10658,7 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "vitrectomia",
@@ -10701,6 +10764,7 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "glaucoma"
    ],
    "req": {
@@ -11331,6 +11395,7 @@
     "cirurgia de facoemulsificação",
     "cirurgia ocular",
     "cirurgias oftalmológicas",
+    "cirurgias eletivas",
     "cirurgia eletiva",
     "0405050372"
    ],
@@ -11423,8 +11488,9 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "cirurgias eletivas",
     "cirurgia eletiva",
-    "procedimentos cirúrgicos eletivos",
+    "procedimentos oftalmológicos",
     "yag laser",
     "capsulotomia"
    ],
@@ -11517,6 +11583,7 @@
     "olho",
     "cirurgia de olho",
     "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos",
     "vitrectomia"
    ],
    "req": {
@@ -12079,6 +12146,7 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "oferta de cuidados integrados",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
@@ -12789,6 +12857,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oferta de cuidados integrados",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
@@ -14131,6 +14200,7 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oferta de cuidados integrados",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -14842,6 +14912,7 @@
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
+    "oferta de cuidados integrados",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
@@ -16376,6 +16447,7 @@
    "dist_km": 1027,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -16458,6 +16530,7 @@
    "dist_km": 577,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -16567,6 +16640,7 @@
    "dist_km": 582,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -16822,6 +16896,7 @@
    "dist_km": 175,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -16938,6 +17013,7 @@
    "dist_km": 319,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -17036,13 +17112,13 @@
    "dist_km": 1664,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "cirurgia eletiva",
-    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
@@ -17212,6 +17288,7 @@
    "dist_km": 2002,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -17308,6 +17385,7 @@
    "dist_km": 1017,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -17432,6 +17510,7 @@
    "dist_km": 2059,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -17539,6 +17618,7 @@
    "dist_km": 2146,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -17640,9 +17720,11 @@
    "dist_km": 351,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oferta de cuidados integrados",
     "oftalmológica",
     "oftalmológicas",
     "retinopatia"
@@ -17740,6 +17822,7 @@
    "dist_km": 934,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -17799,9 +17882,11 @@
    "dist_km": 1979,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -17884,6 +17969,7 @@
    "dist_km": 2029,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -18005,6 +18091,7 @@
    "dist_km": 948,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -18120,6 +18207,7 @@
    "dist_km": 386,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -18362,6 +18450,7 @@
    "dist_km": 934,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -18497,6 +18586,7 @@
    "dist_km": 467,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -18571,6 +18661,7 @@
    "dist_km": 1994,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -18578,7 +18669,7 @@
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "cirurgia eletiva",
-    "procedimentos cirúrgicos eletivos",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -18645,6 +18736,7 @@
    "dist_km": 2024,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -18710,6 +18802,7 @@
    "dist_km": 595,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -18717,6 +18810,8 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "agora tem especialistas",
+    "oferta de cuidados integrados",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -18776,6 +18871,7 @@
    "dist_km": 328,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -18856,9 +18952,11 @@
    "dist_km": 318,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -18953,6 +19051,7 @@
    "dist_km": 1252,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -19056,6 +19155,7 @@
    "dist_km": 828,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -19156,6 +19256,7 @@
    "dist_km": 1953,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -19255,6 +19356,7 @@
    "dist_km": 524,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -19340,11 +19442,13 @@
    "dist_km": 1038,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "mutirão de cirurgias",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -19452,6 +19556,7 @@
    "dist_km": 1904,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -19535,11 +19640,13 @@
    "dist_km": 1038,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "mutirão de cirurgias",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -19647,11 +19754,13 @@
    "dist_km": 1038,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "mutirão de cirurgias",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -19759,6 +19868,7 @@
    "dist_km": 671,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -19861,9 +19971,11 @@
    "dist_km": 822,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "glaucoma"
@@ -19980,6 +20092,7 @@
    "dist_km": 1762,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -20083,6 +20196,7 @@
    "dist_km": 628,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -20201,6 +20315,7 @@
    "dist_km": 545,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -20285,10 +20400,12 @@
    "dist_km": 183,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -20420,6 +20537,7 @@
    "dist_km": 183,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -20529,9 +20647,11 @@
    "dist_km": 1753,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -20612,6 +20732,7 @@
    "dist_km": 436,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -20707,6 +20828,7 @@
    "dist_km": 822,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -20831,11 +20953,13 @@
    "dist_km": 650,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "olhos",
     "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -20940,9 +21064,11 @@
    "dist_km": 549,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -21014,6 +21140,7 @@
    "dist_km": 346,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -21022,6 +21149,7 @@
     "cirurgia de olho",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "yag laser",
@@ -21095,6 +21223,7 @@
    "dist_km": 2124,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -21330,6 +21459,7 @@
    "dist_km": 1480,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -21422,6 +21552,7 @@
    "dist_km": 687,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -21529,13 +21660,14 @@
    "dist_km": 963,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "cirurgia eletiva",
-    "procedimentos cirúrgicos eletivos",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -21646,6 +21778,7 @@
    "dist_km": 577,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -21753,10 +21886,12 @@
    "dist_km": 2017,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -21868,6 +22003,7 @@
    "dist_km": 1801,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -21943,6 +22079,7 @@
    "dist_km": 569,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -21952,6 +22089,7 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "yag laser",
@@ -22052,6 +22190,7 @@
    "dist_km": 1095,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -22167,6 +22306,7 @@
    "dist_km": 77,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -22413,6 +22553,7 @@
    "dist_km": 80,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -22529,6 +22670,7 @@
    "dist_km": 1094,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -22606,6 +22748,7 @@
    "dist_km": 749,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -22735,6 +22878,7 @@
    "dist_km": 826,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -22822,9 +22966,11 @@
    "dist_km": 613,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -23045,6 +23191,7 @@
    "dist_km": 840,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -23133,6 +23280,7 @@
    "dist_km": 1819,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -23248,6 +23396,7 @@
    "dist_km": 576,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -23339,6 +23488,7 @@
    "dist_km": 591,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -23458,6 +23608,7 @@
    "dist_km": 2025,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -23688,10 +23839,12 @@
    "dist_km": 742,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -23763,6 +23916,7 @@
    "dist_km": 2061,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -23852,10 +24006,12 @@
    "dist_km": 1174,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "oftalmo",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -24041,9 +24197,11 @@
    "dist_km": 720,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
+    "oferta de cuidados integrados",
     "oftalmológica",
     "oftalmológicas",
     "retinopatia"
@@ -24129,6 +24287,7 @@
    "dist_km": 386,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -24366,6 +24525,7 @@
    "dist_km": 631,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -24374,6 +24534,7 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
     "vitrectomia",
@@ -24506,6 +24667,7 @@
    "dist_km": 77,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -24754,6 +24916,7 @@
    "dist_km": 832,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -24848,6 +25011,7 @@
    "dist_km": 714,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -24941,10 +25105,12 @@
    "dist_km": 983,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -25089,6 +25255,7 @@
    "dist_km": 1519,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -25177,6 +25344,7 @@
    "dist_km": 506,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -25262,6 +25430,7 @@
    "dist_km": 1769,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -25332,6 +25501,7 @@
    "dist_km": 1254,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -25541,6 +25711,7 @@
    "dist_km": 1254,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -25750,6 +25921,7 @@
    "dist_km": 1254,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -25961,10 +26133,12 @@
    "dist_km": 828,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -26126,6 +26300,7 @@
    "dist_km": 723,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
@@ -26334,6 +26509,8 @@
    "primeira_vez": "2026-10-17",
    "termos": [
     "oftalmo",
+    "oferta de cuidados integrados",
+    "procedimentos oftalmológicos",
     "retinopatia"
    ],
    "req": {
@@ -26570,7 +26747,8 @@
    "termos": [
     "olho",
     "cirurgia de olho",
-    "cirurgias oftalmológicas"
+    "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos"
    ],
    "req": {
     "status": "ok",
@@ -26701,6 +26879,7 @@
    "termos": [
     "olho",
     "olhos",
+    "procedimentos oftalmológicos",
     "yag laser",
     "capsulotomia"
    ],
@@ -26916,7 +27095,8 @@
    "dist_km": 185,
    "primeira_vez": "2026-10-17",
    "termos": [
-    "olhos"
+    "olhos",
+    "procedimentos oftalmológicos"
    ],
    "req": {
     "status": "ok",
@@ -27250,7 +27430,8 @@
    "primeira_vez": "2026-10-17",
    "termos": [
     "cirurgias oftalmológicas",
-    "pterígio"
+    "pterígio",
+    "procedimentos oftalmológicos"
    ],
    "req": {
     "status": "ok",
@@ -27347,8 +27528,9 @@
    "primeira_vez": "2026-10-17",
    "termos": [
     "cirurgias oftalmológicas",
+    "cirurgias eletivas",
     "cirurgia eletiva",
-    "procedimentos cirúrgicos eletivos"
+    "procedimentos oftalmológicos"
    ],
    "req": {
     "status": "ok",
@@ -27436,7 +27618,8 @@
    "dist_km": 211,
    "primeira_vez": "2026-10-17",
    "termos": [
-    "cirurgias oftalmológicas"
+    "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos"
    ],
    "req": {
     "status": "ok",
@@ -27557,7 +27740,8 @@
    "dist_km": 821,
    "primeira_vez": "2026-10-17",
    "termos": [
-    "cirurgias oftalmológicas"
+    "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos"
    ],
    "req": {
     "status": "ok",
@@ -27653,7 +27837,8 @@
    "dist_km": 1021,
    "primeira_vez": "2026-10-17",
    "termos": [
-    "cirurgias oftalmológicas"
+    "cirurgias oftalmológicas",
+    "procedimentos oftalmológicos"
    ],
    "req": {
     "status": "ok",
@@ -27737,7 +27922,9 @@
    "dist_km": 800,
    "primeira_vez": "2026-10-17",
    "termos": [
-    "cirurgias oftalmológicas"
+    "cirurgias oftalmológicas",
+    "oferta de cuidados integrados",
+    "procedimentos oftalmológicos"
    ],
    "req": {
     "status": "ok",
@@ -27944,99 +28131,6 @@
    "publico": {
     "tipo": "municipio",
     "pop": 21052
-   }
-  },
-  {
-   "id": "pncp:18178400000157/2026/24",
-   "fonte": "PNCP",
-   "categoria": "Oftalmologia",
-   "uf": "MG",
-   "municipio": "Campestre",
-   "orgao": "MUNICIPIO DE CAMPESTRE",
-   "modalidade": "Credenciamento",
-   "objeto": "CREDENCIAMENTO de serviços médicos especializados em oftalmologia, compreendendo carteira de serviço especializado com a consulta médica e a realização de exames oftalmológicos, de forma complementar ao Sistema Único de Saúde (SUS), no Município de Campestre/MG, conforme as descrições do Anexo I – Termo de Referência",
-   "valor_total": 249920.0,
-   "faco": null,
-   "abertura": "2026-01-29T00:00",
-   "encerramento": "2027-01-28T23:59",
-   "publicado": "2026-01-28",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "https://app2.ammlicita.org.br/pesquisa/89594",
-   "link": "https://pncp.gov.br/app/editais/18178400000157/2026/24",
-   "dist_km": 274,
-   "primeira_vez": "2026-10-17",
-   "termos": [
-    "retinopatia"
-   ],
-   "req": {
-    "status": "ok",
-    "oferece": [],
-    "exige": [
-     {
-      "r": "Atendimento no município/região",
-      "t": "…rão ser realizados em consultórios próprios da empresa credenciada, obrigatoriamente localizados no Município de Campestre/MG, considerando que o município não dispõe de estrutura física nem de equipamentos adequados para a realização de consultas e exames oftalmológicos especia…"
-     },
-     {
-      "r": "CNES ativo",
-      "t": "…o pela vigilância do Estado de Minas Gerais. r) Cadastro do estabelecimento ativo do CNES; s) Relação completa dos equipamentos necessários à realização das PCI em oftalmologia contemplando no mínimo: s1) Biomicroscopio (Lampada De Fenda); s2) Cadeira Oftalmo…"
-     },
-     {
-      "r": "Licença sanitária/alvará",
-      "t": "…ra o corpo clínico e lhe presta serviços. 6.2.5 - HABILITAÇÃO TÉCNICA OPERACIONAL q) Alvará Sanitário do estabelecimento emitido pela vigilância do Estado de Minas Gerais. r) Cadastro do estabelecimento ativo do CNES; s) Relação completa dos equipamentos necessários à re…"
-     },
-     {
-      "r": "CRM-MG",
-      "t": "…o. 2. As consultas e exames deverão observar rigorosamente as diretrizes do CFM e do CRM/MG. 3. Em caso de substituição do(s) profissional(ais) executor(es), a empresa deverá apresentar, a relação nominal dos profissionais, com antecedência mínima de 30 dias, u…"
-     },
-     {
-      "r": "RQE / título de especialista",
-      "t": "…cina de Minas Gerais; n) Comprovante de que o profissional médico tem especialidade (RQE) em oftalmologia, devidamente registrado e regularizado no conselho regional de medicina; o) Certidão de ética profissional emitida pelo Conselho Regional de Medicina de…"
-     },
-     {
-      "r": "Vistoria",
-      "t": "…ca ou equipamentos Baixa Alto Médio Exigência de alvará sanitário, CNES atualizado e vistorias periódicas Empresa 6 Descontinuidade do serviço por rescisão unilateral Baixa Alto Médio Credenciamento de múltiplos prestadores e substituição imediata Administração 7…"
-     }
-    ],
-    "emails": [
-     "licitacao@campestre.mg.gov.br"
-    ],
-    "lidos": [
-     "10__Edital_26012026.pdf",
-     "19__ata_reuniao_credenciamento.pdf",
-     "Fase_interna.pdf"
-    ],
-    "conferencia_necessaria": true
-   },
-   "estr": {
-    "publico": 0,
-    "filantropico": 1,
-    "olho": 0,
-    "privado": 0,
-    "total": 1,
-    "est": [
-     {
-      "cnes": 2205009,
-      "nome": "Santa Casa Mis Caridade De Campestre",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "filantrópico",
-      "olho": false,
-      "sus": true,
-      "tel": "(35)37431329"
-     }
-    ],
-    "data": "2026-11-21"
-   },
-   "chamada_diario": false,
-   "habitantes": 21155,
-   "coord": [
-    -21.7079,
-    -46.2381
-   ],
-   "publico": {
-    "tipo": "municipio",
-    "pop": 21155
    }
   },
   {
@@ -28409,6 +28503,99 @@
    "publico": {
     "tipo": "municipio",
     "pop": 48999
+   }
+  },
+  {
+   "id": "pncp:18178400000157/2026/24",
+   "fonte": "PNCP",
+   "categoria": "Oftalmologia",
+   "uf": "MG",
+   "municipio": "Campestre",
+   "orgao": "MUNICIPIO DE CAMPESTRE",
+   "modalidade": "Credenciamento",
+   "objeto": "CREDENCIAMENTO de serviços médicos especializados em oftalmologia, compreendendo carteira de serviço especializado com a consulta médica e a realização de exames oftalmológicos, de forma complementar ao Sistema Único de Saúde (SUS), no Município de Campestre/MG, conforme as descrições do Anexo I – Termo de Referência",
+   "valor_total": 249920.0,
+   "faco": null,
+   "abertura": "2026-01-29T00:00",
+   "encerramento": "2027-01-28T23:59",
+   "publicado": "2026-01-28",
+   "vencedores": [],
+   "docs_resultado": [],
+   "plataforma": "https://app2.ammlicita.org.br/pesquisa/89594",
+   "link": "https://pncp.gov.br/app/editais/18178400000157/2026/24",
+   "dist_km": 274,
+   "primeira_vez": "2026-10-17",
+   "termos": [
+    "retinopatia"
+   ],
+   "req": {
+    "status": "ok",
+    "oferece": [],
+    "exige": [
+     {
+      "r": "Atendimento no município/região",
+      "t": "…rão ser realizados em consultórios próprios da empresa credenciada, obrigatoriamente localizados no Município de Campestre/MG, considerando que o município não dispõe de estrutura física nem de equipamentos adequados para a realização de consultas e exames oftalmológicos especia…"
+     },
+     {
+      "r": "CNES ativo",
+      "t": "…o pela vigilância do Estado de Minas Gerais. r) Cadastro do estabelecimento ativo do CNES; s) Relação completa dos equipamentos necessários à realização das PCI em oftalmologia contemplando no mínimo: s1) Biomicroscopio (Lampada De Fenda); s2) Cadeira Oftalmo…"
+     },
+     {
+      "r": "Licença sanitária/alvará",
+      "t": "…ra o corpo clínico e lhe presta serviços. 6.2.5 - HABILITAÇÃO TÉCNICA OPERACIONAL q) Alvará Sanitário do estabelecimento emitido pela vigilância do Estado de Minas Gerais. r) Cadastro do estabelecimento ativo do CNES; s) Relação completa dos equipamentos necessários à re…"
+     },
+     {
+      "r": "CRM-MG",
+      "t": "…o. 2. As consultas e exames deverão observar rigorosamente as diretrizes do CFM e do CRM/MG. 3. Em caso de substituição do(s) profissional(ais) executor(es), a empresa deverá apresentar, a relação nominal dos profissionais, com antecedência mínima de 30 dias, u…"
+     },
+     {
+      "r": "RQE / título de especialista",
+      "t": "…cina de Minas Gerais; n) Comprovante de que o profissional médico tem especialidade (RQE) em oftalmologia, devidamente registrado e regularizado no conselho regional de medicina; o) Certidão de ética profissional emitida pelo Conselho Regional de Medicina de…"
+     },
+     {
+      "r": "Vistoria",
+      "t": "…ca ou equipamentos Baixa Alto Médio Exigência de alvará sanitário, CNES atualizado e vistorias periódicas Empresa 6 Descontinuidade do serviço por rescisão unilateral Baixa Alto Médio Credenciamento de múltiplos prestadores e substituição imediata Administração 7…"
+     }
+    ],
+    "emails": [
+     "licitacao@campestre.mg.gov.br"
+    ],
+    "lidos": [
+     "10__Edital_26012026.pdf",
+     "19__ata_reuniao_credenciamento.pdf",
+     "Fase_interna.pdf"
+    ],
+    "conferencia_necessaria": true
+   },
+   "estr": {
+    "publico": 0,
+    "filantropico": 1,
+    "olho": 0,
+    "privado": 0,
+    "total": 1,
+    "est": [
+     {
+      "cnes": 2205009,
+      "nome": "Santa Casa Mis Caridade De Campestre",
+      "tipo": "Hospital geral",
+      "hosp": true,
+      "nat": "filantrópico",
+      "olho": false,
+      "sus": true,
+      "tel": "(35)37431329"
+     }
+    ],
+    "data": "2026-11-21"
+   },
+   "chamada_diario": false,
+   "habitantes": 21155,
+   "coord": [
+    -21.7079,
+    -46.2381
+   ],
+   "publico": {
+    "tipo": "municipio",
+    "pop": 21155
    }
   },
   {
@@ -50759,7 +50946,7 @@
   {
    "nome": "PNCP (Portal Nacional de Contratações Públicas)",
    "ok": true,
-   "obs": "procura parcial: 4 de 92 consultas sem resposta",
+   "obs": "procura parcial: 2 de 94 consultas sem resposta",
    "itens": 249
   },
   {
@@ -50914,6 +51101,6 @@
    "itens": 0
   }
  ],
- "rodada": "52015913590",
- "concluido": "2026-12-26 19:37"
+ "rodada": "52039542670",
+ "concluido": "2026-12-26 23:09"
 }
