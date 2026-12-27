@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26 22:42",
+ "atualizado": "2026-12-27 04:51",
  "base": "Barretos/SP",
  "itens": [
   {
@@ -527,9 +527,11 @@
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
+    "mutirão de catarata",
     "mutirão de cirurgias",
     "cirurgias eletivas",
     "cirurgia eletiva",
+    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
@@ -949,6 +951,7 @@
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "cirurgia eletiva",
+    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
@@ -1345,6 +1348,7 @@
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "cirurgia eletiva",
+    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
@@ -2113,6 +2117,7 @@
     "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
+    "mutirão de catarata",
     "mutirão de cirurgias",
     "mutirão de facoemulsificação",
     "procedimentos oftalmológicos",
@@ -2576,6 +2581,7 @@
     "multirão de facoemulsificação",
     "cirurgias eletivas",
     "cirurgia eletiva",
+    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
@@ -3946,6 +3952,7 @@
     "pterígio",
     "cirurgias eletivas",
     "cirurgia eletiva",
+    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
@@ -7393,6 +7400,7 @@
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "cirurgia eletiva",
+    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
@@ -7957,6 +7965,7 @@
     "pterígio",
     "cirurgias eletivas",
     "cirurgia eletiva",
+    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
@@ -8058,6 +8067,7 @@
     "pterígio",
     "cirurgias eletivas",
     "cirurgia eletiva",
+    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
@@ -8171,6 +8181,7 @@
     "pterígio",
     "cirurgias eletivas",
     "cirurgia eletiva",
+    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
@@ -8434,6 +8445,7 @@
     "pterígio",
     "cirurgias eletivas",
     "cirurgia eletiva",
+    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
@@ -9863,6 +9875,7 @@
     "cirurgias eletivas",
     "cirurgia eletiva",
     "oferta de cuidados integrados",
+    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas",
@@ -11490,6 +11503,7 @@
     "pterígio",
     "cirurgias eletivas",
     "cirurgia eletiva",
+    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "yag laser",
     "capsulotomia"
@@ -17119,6 +17133,7 @@
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "cirurgia eletiva",
+    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
@@ -18669,6 +18684,7 @@
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "cirurgia eletiva",
+    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
@@ -21667,6 +21683,7 @@
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "cirurgia eletiva",
+    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos",
     "oftalmológica",
     "oftalmológicas"
@@ -27530,6 +27547,7 @@
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "cirurgia eletiva",
+    "procedimentos cirúrgicos eletivos",
     "procedimentos oftalmológicos"
    ],
    "req": {
@@ -29676,7 +29694,7 @@
     ],
     "data": "2026-11-18"
    },
-   "chamada_diario": true,
+   "chamada_diario": false,
    "habitantes": 75112,
    "coord": [
     -10.5105,
@@ -50946,7 +50964,6 @@
   {
    "nome": "PNCP (Portal Nacional de Contratações Públicas)",
    "ok": true,
-   "obs": "procura parcial: 2 de 94 consultas sem resposta",
    "itens": 249
   },
   {
@@ -50963,8 +50980,8 @@
   },
   {
    "nome": "PNCP – contratos e atas assinados (mapeamento)",
-   "ok": true,
-   "obs": "atualizado uma vez por dia",
+   "ok": false,
+   "erro": "Fonte indisponível; dados anteriores preservados",
    "itens": 390
   },
   {
@@ -51101,6 +51118,6 @@
    "itens": 0
   }
  ],
- "rodada": "52039542670",
- "concluido": "2026-12-26 23:09"
+ "rodada": "52077499980",
+ "concluido": "2026-12-27 05:34"
 }
