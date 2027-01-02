@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01 17:34",
+ "atualizado": "2027-01-01 22:37",
  "base": "Barretos/SP",
  "itens": [
   {
@@ -123,7 +123,6 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -253,14 +252,14 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia",
+    "lente intraocular",
     "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
     "olho",
+    "olhos",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -516,6 +515,7 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "lente intraocular",
     "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
@@ -627,11 +627,11 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
     "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas",
@@ -935,6 +935,7 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
     "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
@@ -1005,6 +1006,7 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
     "pterígio"
    ],
    "req": {
@@ -1126,6 +1128,9 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
@@ -1196,6 +1201,9 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
@@ -1296,8 +1304,10 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -1415,8 +1425,9 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -1531,6 +1542,9 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
@@ -1625,11 +1639,11 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -1737,11 +1751,12 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "mutirão de catarata",
@@ -1843,6 +1858,8 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
@@ -2109,11 +2126,12 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "multirão de catarata",
     "multirão",
@@ -2308,7 +2326,7 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia"
+    "lente intraocular"
    ],
    "req": {
     "status": "ok",
@@ -2442,11 +2460,12 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -2543,10 +2562,13 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
+    "olhos",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -2651,6 +2673,8 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -2762,6 +2786,7 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
     "olho",
     "cirurgia de olho"
    ],
@@ -2899,11 +2924,13 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
+    "olhos",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -2911,8 +2938,7 @@
     "vitrectomia",
     "yag laser",
     "capsulotomia",
-    "glaucoma",
-    "retinopatia"
+    "glaucoma"
    ],
    "req": {
     "status": "ok",
@@ -3129,6 +3155,8 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -3230,11 +3258,11 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -3327,10 +3355,12 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -3449,10 +3479,12 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -3566,9 +3598,9 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
-    "facectomia",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas",
@@ -3690,9 +3722,11 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
-    "facectomia",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
+    "olhos",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -3814,8 +3848,9 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "oftalmo",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -3912,6 +3947,8 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
@@ -4029,6 +4066,9 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
@@ -4267,6 +4307,8 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
@@ -4356,6 +4398,8 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
@@ -4453,6 +4497,9 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -4590,11 +4637,12 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -4602,8 +4650,7 @@
     "vitrectomia",
     "yag laser",
     "capsulotomia",
-    "glaucoma",
-    "retinopatia"
+    "glaucoma"
    ],
    "req": {
     "status": "sem_texto",
@@ -4789,10 +4836,12 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas",
@@ -4869,6 +4918,8 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -4996,8 +5047,9 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -5096,10 +5148,12 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
-    "facectomia",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "oftalmo",
     "olho",
+    "olhos",
     "cirurgia de olho",
     "cirurgias oftalmológicas",
     "pterígio",
@@ -5265,6 +5319,8 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
@@ -5364,8 +5420,10 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
+    "olhos",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -5466,8 +5524,8 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -5570,8 +5628,8 @@
     "catarata",
     "cirurgia de catarata",
     "cirurgias de catarata",
+    "oftalmológicos",
     "oftalmologista",
-    "oftalmo",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -5659,7 +5717,8 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia",
+    "lente intraocular",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
@@ -5844,7 +5903,7 @@
    "primeira_vez": "2026-10-17",
    "termos": [
     "catarata",
-    "oftalmo"
+    "olhos"
    ],
    "req": {
     "status": "ok",
@@ -6128,7 +6187,7 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia",
+    "lente intraocular",
     "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
@@ -6236,6 +6295,7 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
     "oftalmologia",
     "oftalmológico",
     "oftalmológicos",
@@ -6335,11 +6395,12 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "0405050372",
@@ -6347,8 +6408,7 @@
     "oftalmológicas",
     "vitrectomia",
     "yag laser",
-    "capsulotomia",
-    "retinopatia"
+    "capsulotomia"
    ],
    "req": {
     "status": "ok",
@@ -6451,6 +6511,8 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -6678,10 +6740,11 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "cirurgias eletivas",
@@ -6776,8 +6839,10 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "cirurgias eletivas",
@@ -6883,10 +6948,11 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "cirurgias eletivas",
@@ -7039,10 +7105,11 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -7137,11 +7204,12 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "cirurgias eletivas",
@@ -7245,8 +7313,10 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -7350,6 +7420,9 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
@@ -7458,10 +7531,12 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "redução de filas",
@@ -7635,8 +7710,9 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas"
@@ -7748,9 +7824,10 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
+    "olhos",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -7869,6 +7946,8 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
@@ -7993,8 +8072,9 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "0405050372",
@@ -8085,6 +8165,9 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
@@ -8193,8 +8276,9 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas"
@@ -8312,11 +8396,12 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -8324,8 +8409,7 @@
     "vitrectomia",
     "yag laser",
     "capsulotomia",
-    "glaucoma",
-    "retinopatia"
+    "glaucoma"
    ],
    "req": {
     "status": "ok",
@@ -8516,10 +8600,11 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "cirurgias eletivas",
@@ -8528,8 +8613,7 @@
     "oftalmológicas",
     "yag laser",
     "capsulotomia",
-    "glaucoma",
-    "retinopatia"
+    "glaucoma"
    ],
    "req": {
     "status": "ok",
@@ -8630,6 +8714,9 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
@@ -8730,6 +8817,8 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
@@ -8960,6 +9049,9 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -9065,8 +9157,8 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -9185,10 +9277,10 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -9293,6 +9385,7 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
@@ -9377,7 +9470,8 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia",
+    "lente intraocular",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
@@ -9386,8 +9480,7 @@
     "oftalmológica",
     "oftalmológicas",
     "yag laser",
-    "capsulotomia",
-    "retinopatia"
+    "capsulotomia"
    ],
    "req": {
     "status": "ok",
@@ -9520,9 +9613,9 @@
     "facoemulsificação",
     "facoemulsificacao",
     "cirurgia de facoemulsificação",
-    "facectomia",
+    "lente intraocular",
+    "oftalmológicos",
     "oftalmologista",
-    "oftalmo",
     "olho",
     "cirurgia de olho",
     "cirurgias oftalmológicas",
@@ -9938,227 +10031,381 @@
    }
   },
   {
-   "id": "pncp:18151467000106/2025/54",
+   "id": "pncp:56023443000152/2026/825",
    "fonte": "PNCP",
-   "categoria": "Oftalmologia",
-   "uf": "MG",
-   "municipio": "Uberlândia",
-   "orgao": "CONSORCIO PUBLICO INTERMUNICIPAL DE SAUDE DO TRIANGULO MINEIRO",
-   "modalidade": "Credenciamento",
-   "objeto": "[LICITANET] - Futura e eventual contratação de pessoa jurídica especializada para realização de exames, procedimentos médicos e cirurgias na especialidade de oftalmologia, visando atender os municípios consorciados do AMVAP SAÚDE.",
-   "valor_total": 1686500.0,
-   "faco": {
-    "valor": 4570.0,
-    "qtd": 50.0,
-    "desc": "Procedimento de vitrectomia (via pars plana  endolaser  facectomia  lio), incluindo a consulta de avaliação pré-operatória e, pelo menos, du"
-   },
-   "abertura": "2025-10-15T00:00",
-   "encerramento": "2027-10-15T00:00",
-   "publicado": "2025-10-15",
+   "categoria": "Material/compra",
+   "uf": "SP",
+   "municipio": "Ribeirão Preto",
+   "orgao": "HOSPITAL DAS CLINICAS DA FACULDADE DE MEDICINA DE RPUSP",
+   "modalidade": "Pregão - Eletrônico",
+   "objeto": "SRP: MATERIAL MÉDICO - LENTE INTRAOCULAR",
+   "valor_total": null,
+   "faco": null,
+   "abertura": "",
+   "encerramento": "2027-01-15T09:00",
+   "publicado": "2026-12-30",
    "vencedores": [],
    "docs_resultado": [],
-   "plataforma": "https://portal.licitanet.com.br/acesso-visitante/Wkppbm1KT2c=",
-   "link": "https://pncp.gov.br/app/editais/18151467000106/2025/54",
-   "dist_km": 185,
-   "primeira_vez": "2026-10-17",
+   "plataforma": "",
+   "link": "https://pncp.gov.br/app/editais/56023443000152/2026/825",
+   "dist_km": 105,
+   "primeira_vez": "2026-12-30",
    "termos": [
-    "facectomia",
+    "lente intraocular"
+   ],
+   "chamada_diario": false,
+   "habitantes": 731639,
+   "coord": [
+    -21.1699,
+    -47.8099
+   ],
+   "publico": {
+    "tipo": "municipio",
+    "pop": 731639
+   }
+  },
+  {
+   "id": "pncp:60747318000162/2026/1772",
+   "fonte": "PNCP",
+   "categoria": "Material/compra",
+   "uf": "SP",
+   "municipio": "São Paulo",
+   "orgao": "INSTITUTO DE ASSISTENCIA MEDICA AO SERVIDOR PUBLICO ESTADUAL",
+   "modalidade": "Pregão - Eletrônico",
+   "objeto": "LENTE INTRAOCULAR E INJETOR P/ IMPLANTE - USO OFTALMOLÓGICO - COM COMODATO DE EQUIPAMENTOS E MANUTENÇÃO PREVENTIVA E CORRETIVA",
+   "valor_total": null,
+   "faco": null,
+   "abertura": "",
+   "encerramento": "2027-01-07T09:00",
+   "publicado": "2026-12-21",
+   "vencedores": [],
+   "docs_resultado": [],
+   "plataforma": "",
+   "link": "https://pncp.gov.br/app/editais/60747318000162/2026/1772",
+   "dist_km": 386,
+   "primeira_vez": "2026-12-21",
+   "termos": [
+    "lente intraocular",
+    "oftalmologia",
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "olho",
-    "cirurgia de olho",
+    "oftalmológica",
+    "oftalmológicas"
+   ],
+   "chamada_diario": false,
+   "habitantes": 11904961,
+   "coord": [
+    -23.5329,
+    -46.6395
+   ],
+   "publico": {
+    "tipo": "estadual",
+    "pop": null
+   }
+  },
+  {
+   "id": "pncp:15126437000305/2027/46",
+   "fonte": "PNCP",
+   "categoria": "Material/compra",
+   "uf": "MA",
+   "municipio": "São Luís",
+   "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
+   "modalidade": "Pregão - Eletrônico",
+   "objeto": "Aquisição de dispositivos médicos - LENTES INTRAOCULARES E LENTES PARA SIMBLÉFARO - a fim de atender às necessidades do Hospital Universitário do Maranhão (HU-UFMA), UASG 155010, ao qual sua gestão é realizada pela HU Brasil, por um período de 12 (doze) meses, conforme especificações e demais condições estabelecidas no Termo de Referência.",
+   "valor_total": null,
+   "faco": null,
+   "abertura": "",
+   "encerramento": "2027-01-12T09:30",
+   "publicado": "2026-12-19",
+   "vencedores": [],
+   "docs_resultado": [],
+   "plataforma": "",
+   "link": "https://pncp.gov.br/app/editais/15126437000305/2027/46",
+   "dist_km": 2056,
+   "primeira_vez": "2026-12-20",
+   "termos": [
+    "lente intraocular",
+    "oftalmologia",
+    "oftalmológico",
+    "oftalmológicos",
+    "oftalmologista",
+    "oftalmológica",
+    "oftalmológicas"
+   ],
+   "chamada_diario": false,
+   "habitantes": 1089215,
+   "coord": [
+    -2.53874,
+    -44.2825
+   ],
+   "publico": {
+    "tipo": "municipio",
+    "pop": 1089215
+   }
+  },
+  {
+   "id": "pncp:07954480000179/2026/28215",
+   "fonte": "PNCP",
+   "categoria": "Material/compra",
+   "uf": "CE",
+   "municipio": "Fortaleza",
+   "orgao": "ESTADO DO CEARA",
+   "modalidade": "Pregão - Eletrônico",
+   "objeto": " AQUISIÇÃO DE MATERIAL MÉDICO-HOSPITALAR (LENTE INTRAOCULAR \nDE CÂMARA POSTERIOR ASFÉRICA), para atender às necessidades do HGF, nas condições \nestabelecidas neste edital e seus anexos.",
+   "valor_total": null,
+   "faco": null,
+   "abertura": "",
+   "encerramento": "2027-01-08T08:30",
+   "publicado": "2026-12-18",
+   "vencedores": [],
+   "docs_resultado": [],
+   "plataforma": "",
+   "link": "https://pncp.gov.br/app/editais/07954480000179/2026/28215",
+   "dist_km": 2164,
+   "primeira_vez": "2026-12-18",
+   "termos": [
+    "lente intraocular"
+   ],
+   "chamada_diario": false,
+   "habitantes": 2578483,
+   "coord": [
+    -3.71664,
+    -38.5423
+   ],
+   "publico": {
+    "tipo": "estadual",
+    "pop": null
+   }
+  },
+  {
+   "id": "pncp:07954480000179/2026/28189",
+   "fonte": "PNCP",
+   "categoria": "Material/compra",
+   "uf": "CE",
+   "municipio": "Fortaleza",
+   "orgao": "ESTADO DO CEARA",
+   "modalidade": "Pregão - Eletrônico",
+   "objeto": "Aquisição de Lentes intraoculares (LIOs) de câmara posterior nos moldes estabelecidos no Edital e seus anexos",
+   "valor_total": null,
+   "faco": null,
+   "abertura": "",
+   "encerramento": "2027-01-08T08:30",
+   "publicado": "2026-12-17",
+   "vencedores": [],
+   "docs_resultado": [],
+   "plataforma": "",
+   "link": "https://pncp.gov.br/app/editais/07954480000179/2026/28189",
+   "dist_km": 2164,
+   "primeira_vez": "2026-12-17",
+   "termos": [
+    "lente intraocular"
+   ],
+   "chamada_diario": false,
+   "habitantes": 2578483,
+   "coord": [
+    -3.71664,
+    -38.5423
+   ],
+   "publico": {
+    "tipo": "estadual",
+    "pop": null
+   }
+  },
+  {
+   "id": "pncp:92787118000120/2026/1144",
+   "fonte": "PNCP",
+   "categoria": "Material/compra",
+   "uf": "RS",
+   "municipio": "Porto Alegre",
+   "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
+   "modalidade": "Pregão - Eletrônico",
+   "objeto": "O presente Pregão Eletrônico tem por objeto Órteses e Próteses e Materiais Especiais (LENTES INTRAOCULARES), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o GRUPO HOSPITALA",
+   "valor_total": null,
+   "faco": null,
+   "abertura": "",
+   "encerramento": "2027-01-04T09:30",
+   "publicado": "2026-12-04",
+   "vencedores": [],
+   "docs_resultado": [],
+   "plataforma": "",
+   "link": "https://pncp.gov.br/app/editais/92787118000120/2026/1144",
+   "dist_km": 1087,
+   "primeira_vez": "2026-12-04",
+   "termos": [
+    "lente intraocular"
+   ],
+   "chamada_diario": false,
+   "habitantes": 1388794,
+   "coord": [
+    -30.0318,
+    -51.2065
+   ],
+   "publico": {
+    "tipo": "municipio",
+    "pop": 1388794
+   }
+  },
+  {
+   "id": "pncp:11472134000121/2026/38",
+   "fonte": "PNCP",
+   "categoria": "Oftalmologia",
+   "uf": "PE",
+   "municipio": "Feira Nova",
+   "orgao": "FUNDO MUNICIPAL DE SAUDE DE FEIRA NOVA",
+   "modalidade": "Credenciamento",
+   "objeto": "Credenciamento de pessoas jurídicas especializadas para a prestação complementar de serviços de oftalmologia no âmbito do Sistema Único de Saúde, compreendendo a execução de Ofertas de Cuidados Integrados (OCIs), consultas especializadas, exames diagnósticos, procedimentos cirúrgicos e terapêuticos, conforme as necessidades assistenciais do Município de Feira Nova/PE",
+   "valor_total": 14416917.6,
+   "faco": {
+    "valor": 1303.2,
+    "qtd": 2400.0,
+    "desc": "04.05.05.011-9FACOEMULSIFICAÇÃO + LIO + COLÍRIOS - RIGIDA"
+   },
+   "abertura": "2026-12-01T00:00",
+   "encerramento": "2027-01-05T23:59",
+   "publicado": "2026-11-30",
+   "vencedores": [],
+   "docs_resultado": [],
+   "plataforma": "",
+   "link": "https://pncp.gov.br/app/editais/11472134000121/2026/38",
+   "dist_km": 1994,
+   "primeira_vez": "2026-11-30",
+   "termos": [
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
+    "oftalmologista",
     "cirurgias oftalmológicas",
+    "pterígio",
     "oftalmológica",
     "oftalmológicas",
-    "vitrectomia"
+    "yag laser"
    ],
    "req": {
-    "status": "sem_texto",
+    "status": "ok",
     "oferece": [],
-    "exige": [],
-    "emails": [],
+    "exige": [
+     {
+      "r": "CNES ativo",
+      "t": "…ra e profissionais aptos à prestação dos itens indicados no requerimento, observados CNES, licenças sanitárias e registros em conselhos profissionais. 4.2. Não poderão ser credenciadas pessoas jurídicas alcançadas pelas vedações do art. 14 da Lei nº 14.133/20…"
+     },
+     {
+      "r": "Licença sanitária/alvará",
+      "t": "…dimentos ofertados; c) licença ou al vará sanitário do estabelecimento de execução e alvará de funcionamento, quando exigíveis pela autoridade competente; d) pelo menos um atestado de capacidade técnico -operacional emitido por pessoa jurídica de direito público ou privado que…"
+     },
+     {
+      "r": "Atestado de capacidade técnica",
+      "t": "…onamento válido emitido pelo Município da sede do estabelecimento; e) Atestado(s) de Capacidade Técnico-Operacional (mínimo de 01 atestado), emitido(s) por pessoa jurídica de direito público ou privado, comprovando que o interessado já prestou ou vem prestando satisfatoriamente serviç…"
+     },
+     {
+      "r": "CRM do estado do órgão",
+      "t": "…anadas pelo Conselho Federal de Medicina; e) Estar devidamente registrado e ativo no Conselho Regional de Medicina da jurisdição onde os serviços serão prestados, garantindo a legalidade do exercício profissional; f) Observar e cumprir com as normas de documentação clínica; g) O médico deve conhec…"
+     },
+     {
+      "r": "RQE / título de especialista",
+      "t": "…crição regular no Conselho Regional de Medicina de cada médico executor e respectivo RQE em Angiologia e/ou Cirurgia Vascular, compatível com as atribuições desempenhadas; g) comprovação do vínculo dos profissionais com a credenciad a por contrato social, in…"
+     },
+     {
+      "r": "Balanço e índices financeiros",
+      "t": "…tribuidor da sede, emitida há até 90 dias, ressalvado prazo de validade próprio; (b) balanço patrimonial, demonstração do resultado e demais demonstrações contábeis do s dois últimos exercícios exigíveis, registrados ou apresentados via ECD/SPED, na forma da lei, observadas…"
+     },
+     {
+      "r": "Capital/patrimônio mínimo",
+      "t": "…presente índices de liquidez inferiores a 1,00 (um), será ad mitida a comprovação de Patrimônio Líquido mínimo correspondente a 5% (cinco por cento) do valor anual estimado para a cota de serviços pretendida, como garantia suficiente de estabilidade financeira para a execução do…"
+     },
+     {
+      "r": "Vistoria",
+      "t": "…citar e contratar com a Administração Pública Municipal. A documentação exigida será vistoriada pela Comissão de Contratação e setor jurídico, e analisada juntamente com a Secretaria Municipal de Saúde. Após cr edenciamento será publicada a lista dos CREDENCIADOS…"
+     },
+     {
+      "r": "Empresa fornece LIO/insumos",
+      "t": "…édica e à observância dos protocolos do SUS e exigências sanitárias. 13.3. Compete à credenciada disponibilizar profissionais habilitados, todos os equipamentos, insumos, materiais e estrutura necessários; manter licenças, registros e CNES válidos; registrar os atendimentos; prestar informações à regulação; manter prontuários; observar a acessibili…"
+     }
+    ],
+    "emails": [
+     "contratacaodiretafmsfn2025@gmail.com",
+     "fmsfn2025@gmail.com"
+    ],
     "lidos": [
-     "7 Edital CR 18Completo",
-     "158440_editais_1760524596.zip"
+     "Edital de Credenciamento"
     ],
     "conferencia_necessaria": true
    },
    "estr": {
-    "publico": 2,
+    "publico": 1,
     "filantropico": 0,
-    "olho": 5,
-    "privado": 13,
-    "total": 20,
+    "olho": 0,
+    "privado": 0,
+    "total": 1,
     "est": [
      {
-      "cnes": 2151855,
-      "nome": "Hospital Santa Catarina Anexo Hmmdolc",
+      "cnes": 2712024,
+      "nome": "Hospital Municipal Josefa Eusebia Da Rocha",
       "tipo": "Hospital geral",
       "hosp": true,
       "nat": "público",
       "olho": false,
       "sus": true,
-      "tel": "(34)32330300"
-     },
-     {
-      "cnes": 2209179,
-      "nome": "Hospital Odontologico Da Universidade Federal De Uberlandia",
-      "tipo": "Clínica especializada",
-      "hosp": true,
-      "nat": "público",
-      "olho": false,
-      "sus": true,
-      "tel": "(34)32258138"
-     },
-     {
-      "cnes": 722146,
-      "nome": "Ceo Olhos",
-      "tipo": "Hospital-dia",
-      "hosp": true,
-      "nat": "privado",
-      "olho": true,
-      "sus": true,
-      "tel": "34 3211-3017"
-     },
-     {
-      "cnes": 2697254,
-      "nome": "Iso Olhos",
-      "tipo": "Hospital-dia",
-      "hosp": true,
-      "nat": "privado",
-      "olho": true,
-      "sus": true,
-      "tel": "34 3230 - 5050"
-     },
-     {
-      "cnes": 3015297,
-      "nome": "Hobc",
-      "tipo": "Hospital-dia",
-      "hosp": true,
-      "nat": "privado",
-      "olho": true,
-      "sus": true,
-      "tel": "(34)32579100"
-     },
-     {
-      "cnes": 3221393,
-      "nome": "Oftalmo Clinica",
-      "tipo": "Hospital-dia",
-      "hosp": true,
-      "nat": "privado",
-      "olho": true,
-      "sus": true,
-      "tel": "34 3235-7994"
-     },
-     {
-      "cnes": 3510999,
-      "nome": "Hco Hospital De Cirugia Ocular",
-      "tipo": "Hospital-dia",
-      "hosp": true,
-      "nat": "privado",
-      "olho": true,
-      "sus": false,
-      "tel": "34 32912400"
-     },
-     {
-      "cnes": 738654,
-      "nome": "Alysson Marcondes Cirurgia Plastica",
-      "tipo": "Hospital-dia",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": false,
-      "tel": "34 3216-1155"
-     },
-     {
-      "cnes": 965723,
-      "nome": "Centro Medico Clinico E Hospitalar Carlesso",
-      "tipo": "Hospital-dia",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": false,
-      "tel": "34 99662 6321"
-     },
-     {
-      "cnes": 2146355,
-      "nome": "Hospital De Clinicas De Uberlandia",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": true,
-      "tel": "(34)32182111"
-     },
-     {
-      "cnes": 2151812,
-      "nome": "Hospital Santa Genoveva",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": false,
-      "tel": "(34)3277-9000"
-     },
-     {
-      "cnes": 2151820,
-      "nome": "Hospital E Maternidade Sao Francisco De Paula Ltda",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": false,
-      "tel": "(34)32363616"
-     },
-     {
-      "cnes": 2151839,
-      "nome": "Hospital Do Triangulo",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": true,
-      "tel": "34 3292 3800"
-     },
-     {
-      "cnes": 2151847,
-      "nome": "Hospital Santa Marta",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": true,
-      "tel": "34 32110051"
-     },
-     {
-      "cnes": 2151871,
-      "nome": "Hospital Santa Clara",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": false,
-      "tel": "34 32396000"
+      "tel": "(81)36451192"
      }
     ],
-    "data": "2026-11-18"
+    "data": "2026-12-01"
    },
    "chamada_diario": false,
-   "habitantes": 761835,
+   "habitantes": 22222,
    "coord": [
-    -18.9141,
-    -48.2749
+    -7.94704,
+    -35.3801
    ],
    "publico": {
-    "tipo": "consorcio",
-    "cidades": 0,
-    "pop": null
+    "tipo": "municipio",
+    "pop": 22222
    },
    "potencial": {
-    "pacientes": 50,
+    "pacientes": 2400,
     "base": "edital",
-    "valor": 4570.0,
+    "valor": 1303.2,
     "valor_base": "edital",
-    "total": 228500
+    "total": 3127680
+   }
+  },
+  {
+   "id": "pncp:46068425000133/2027/25",
+   "fonte": "PNCP",
+   "categoria": "Material/compra",
+   "uf": "SP",
+   "municipio": "Campinas",
+   "orgao": "UNIVERSIDADE ESTADUAL DE CAMPINAS",
+   "modalidade": "Pregão - Eletrônico",
+   "objeto": "PE DGA 90516/2026 - Registro de Preços de Insumos Oftalmológicos",
+   "valor_total": null,
+   "faco": null,
+   "abertura": "",
+   "encerramento": "2027-01-08T09:00",
+   "publicado": "2026-11-26",
+   "vencedores": [],
+   "docs_resultado": [],
+   "plataforma": "",
+   "link": "https://pncp.gov.br/app/editais/46068425000133/2027/25",
+   "dist_km": 304,
+   "primeira_vez": "2026-11-26",
+   "termos": [
+    "lente intraocular",
+    "oftalmológico",
+    "oftalmológicos",
+    "oftalmologista",
+    "oftalmológica",
+    "oftalmológicas"
+   ],
+   "chamada_diario": false,
+   "habitantes": 1187974,
+   "coord": [
+    -22.9053,
+    -47.0659
+   ],
+   "publico": {
+    "tipo": "estadual",
+    "pop": null
    }
   },
   {
@@ -10537,8 +10784,7 @@
     "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
-    "oftalmológicas",
-    "retinopatia"
+    "oftalmológicas"
    ],
    "req": {
     "status": "ok",
@@ -11024,45 +11270,6 @@
    }
   },
   {
-   "id": "pncp:60747318000162/2026/1772",
-   "fonte": "PNCP",
-   "categoria": "Material/compra",
-   "uf": "SP",
-   "municipio": "São Paulo",
-   "orgao": "INSTITUTO DE ASSISTENCIA MEDICA AO SERVIDOR PUBLICO ESTADUAL",
-   "modalidade": "Pregão - Eletrônico",
-   "objeto": "LENTE INTRAOCULAR E INJETOR P/ IMPLANTE - USO OFTALMOLÓGICO - COM COMODATO DE EQUIPAMENTOS E MANUTENÇÃO PREVENTIVA E CORRETIVA",
-   "valor_total": null,
-   "faco": null,
-   "abertura": "",
-   "encerramento": "2027-01-07T09:00",
-   "publicado": "2026-12-21",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://pncp.gov.br/app/editais/60747318000162/2026/1772",
-   "dist_km": 386,
-   "primeira_vez": "2026-12-21",
-   "termos": [
-    "oftalmologia",
-    "oftalmológico",
-    "oftalmológicos",
-    "oftalmologista",
-    "oftalmológica",
-    "oftalmológicas"
-   ],
-   "chamada_diario": false,
-   "habitantes": 11904961,
-   "coord": [
-    -23.5329,
-    -46.6395
-   ],
-   "publico": {
-    "tipo": "estadual",
-    "pop": null
-   }
-  },
-  {
    "id": "pncp:00445188000181/2027/2",
    "fonte": "PNCP",
    "categoria": "Material/compra",
@@ -11101,45 +11308,6 @@
     "tipo": "consorcio",
     "cidades": 0,
     "pop": null
-   }
-  },
-  {
-   "id": "pncp:15126437000305/2027/46",
-   "fonte": "PNCP",
-   "categoria": "Material/compra",
-   "uf": "MA",
-   "municipio": "São Luís",
-   "orgao": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
-   "modalidade": "Pregão - Eletrônico",
-   "objeto": "Aquisição de dispositivos médicos - LENTES INTRAOCULARES E LENTES PARA SIMBLÉFARO - a fim de atender às necessidades do Hospital Universitário do Maranhão (HU-UFMA), UASG 155010, ao qual sua gestão é realizada pela HU Brasil, por um período de 12 (doze) meses, conforme especificações e demais condições estabelecidas no Termo de Referência.",
-   "valor_total": null,
-   "faco": null,
-   "abertura": "",
-   "encerramento": "2027-01-12T09:30",
-   "publicado": "2026-12-19",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://pncp.gov.br/app/editais/15126437000305/2027/46",
-   "dist_km": 2056,
-   "primeira_vez": "2026-12-20",
-   "termos": [
-    "oftalmologia",
-    "oftalmológico",
-    "oftalmológicos",
-    "oftalmologista",
-    "oftalmológica",
-    "oftalmológicas"
-   ],
-   "chamada_diario": false,
-   "habitantes": 1089215,
-   "coord": [
-    -2.53874,
-    -44.2825
-   ],
-   "publico": {
-    "tipo": "municipio",
-    "pop": 1089215
    }
   },
   {
@@ -11430,11 +11598,9 @@
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
-    "oftalmológicas",
-    "retinopatia"
+    "oftalmológicas"
    ],
    "req": {
     "status": "ok",
@@ -11577,7 +11743,6 @@
     "oftalmológico",
     "oftalmológicos",
     "oftalmologista",
-    "oftalmo",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -11884,6 +12049,8 @@
    "dist_km": 1087,
    "primeira_vez": "2026-12-08",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -12115,6 +12282,8 @@
    "dist_km": 1857,
    "primeira_vez": "2026-12-08",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -12202,6 +12371,8 @@
    "dist_km": 351,
    "primeira_vez": "2026-12-04",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -12252,6 +12423,8 @@
    "dist_km": 1829,
    "primeira_vez": "2026-12-03",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -12472,8 +12645,9 @@
    "dist_km": 546,
    "primeira_vez": "2026-12-02",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "oftalmo",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -12509,8 +12683,9 @@
    "dist_km": 546,
    "primeira_vez": "2026-12-02",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "oftalmo",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -12523,128 +12698,6 @@
    "publico": {
     "tipo": "estadual",
     "pop": null
-   }
-  },
-  {
-   "id": "pncp:11472134000121/2026/38",
-   "fonte": "PNCP",
-   "categoria": "Oftalmologia",
-   "uf": "PE",
-   "municipio": "Feira Nova",
-   "orgao": "FUNDO MUNICIPAL DE SAUDE DE FEIRA NOVA",
-   "modalidade": "Credenciamento",
-   "objeto": "Credenciamento de pessoas jurídicas especializadas para a prestação complementar de serviços de oftalmologia no âmbito do Sistema Único de Saúde, compreendendo a execução de Ofertas de Cuidados Integrados (OCIs), consultas especializadas, exames diagnósticos, procedimentos cirúrgicos e terapêuticos, conforme as necessidades assistenciais do Município de Feira Nova/PE",
-   "valor_total": 14416917.6,
-   "faco": {
-    "valor": 1303.2,
-    "qtd": 2400.0,
-    "desc": "04.05.05.011-9FACOEMULSIFICAÇÃO + LIO + COLÍRIOS - RIGIDA"
-   },
-   "abertura": "2026-12-01T00:00",
-   "encerramento": "2027-01-05T23:59",
-   "publicado": "2026-11-30",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://pncp.gov.br/app/editais/11472134000121/2026/38",
-   "dist_km": 1994,
-   "primeira_vez": "2026-11-30",
-   "termos": [
-    "oftalmologista",
-    "cirurgia ocular",
-    "cirurgias oftalmológicas",
-    "pterígio",
-    "oftalmológica",
-    "oftalmológicas",
-    "yag laser",
-    "retinopatia"
-   ],
-   "req": {
-    "status": "ok",
-    "oferece": [],
-    "exige": [
-     {
-      "r": "CNES ativo",
-      "t": "…ra e profissionais aptos à prestação dos itens indicados no requerimento, observados CNES, licenças sanitárias e registros em conselhos profissionais. 4.2. Não poderão ser credenciadas pessoas jurídicas alcançadas pelas vedações do art. 14 da Lei nº 14.133/20…"
-     },
-     {
-      "r": "Licença sanitária/alvará",
-      "t": "…dimentos ofertados; c) licença ou al vará sanitário do estabelecimento de execução e alvará de funcionamento, quando exigíveis pela autoridade competente; d) pelo menos um atestado de capacidade técnico -operacional emitido por pessoa jurídica de direito público ou privado que…"
-     },
-     {
-      "r": "Atestado de capacidade técnica",
-      "t": "…onamento válido emitido pelo Município da sede do estabelecimento; e) Atestado(s) de Capacidade Técnico-Operacional (mínimo de 01 atestado), emitido(s) por pessoa jurídica de direito público ou privado, comprovando que o interessado já prestou ou vem prestando satisfatoriamente serviç…"
-     },
-     {
-      "r": "CRM do estado do órgão",
-      "t": "…anadas pelo Conselho Federal de Medicina; e) Estar devidamente registrado e ativo no Conselho Regional de Medicina da jurisdição onde os serviços serão prestados, garantindo a legalidade do exercício profissional; f) Observar e cumprir com as normas de documentação clínica; g) O médico deve conhec…"
-     },
-     {
-      "r": "RQE / título de especialista",
-      "t": "…crição regular no Conselho Regional de Medicina de cada médico executor e respectivo RQE em Angiologia e/ou Cirurgia Vascular, compatível com as atribuições desempenhadas; g) comprovação do vínculo dos profissionais com a credenciad a por contrato social, in…"
-     },
-     {
-      "r": "Balanço e índices financeiros",
-      "t": "…tribuidor da sede, emitida há até 90 dias, ressalvado prazo de validade próprio; (b) balanço patrimonial, demonstração do resultado e demais demonstrações contábeis do s dois últimos exercícios exigíveis, registrados ou apresentados via ECD/SPED, na forma da lei, observadas…"
-     },
-     {
-      "r": "Capital/patrimônio mínimo",
-      "t": "…presente índices de liquidez inferiores a 1,00 (um), será ad mitida a comprovação de Patrimônio Líquido mínimo correspondente a 5% (cinco por cento) do valor anual estimado para a cota de serviços pretendida, como garantia suficiente de estabilidade financeira para a execução do…"
-     },
-     {
-      "r": "Vistoria",
-      "t": "…citar e contratar com a Administração Pública Municipal. A documentação exigida será vistoriada pela Comissão de Contratação e setor jurídico, e analisada juntamente com a Secretaria Municipal de Saúde. Após cr edenciamento será publicada a lista dos CREDENCIADOS…"
-     },
-     {
-      "r": "Empresa fornece LIO/insumos",
-      "t": "…édica e à observância dos protocolos do SUS e exigências sanitárias. 13.3. Compete à credenciada disponibilizar profissionais habilitados, todos os equipamentos, insumos, materiais e estrutura necessários; manter licenças, registros e CNES válidos; registrar os atendimentos; prestar informações à regulação; manter prontuários; observar a acessibili…"
-     }
-    ],
-    "emails": [
-     "contratacaodiretafmsfn2025@gmail.com",
-     "fmsfn2025@gmail.com"
-    ],
-    "lidos": [
-     "Edital de Credenciamento"
-    ],
-    "conferencia_necessaria": true
-   },
-   "estr": {
-    "publico": 1,
-    "filantropico": 0,
-    "olho": 0,
-    "privado": 0,
-    "total": 1,
-    "est": [
-     {
-      "cnes": 2712024,
-      "nome": "Hospital Municipal Josefa Eusebia Da Rocha",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "público",
-      "olho": false,
-      "sus": true,
-      "tel": "(81)36451192"
-     }
-    ],
-    "data": "2026-12-01"
-   },
-   "chamada_diario": false,
-   "habitantes": 22222,
-   "coord": [
-    -7.94704,
-    -35.3801
-   ],
-   "publico": {
-    "tipo": "municipio",
-    "pop": 22222
-   },
-   "potencial": {
-    "pacientes": 2400,
-    "base": "edital",
-    "valor": 1303.2,
-    "valor_base": "edital",
-    "total": 3127680
    }
   },
   {
@@ -12673,6 +12726,8 @@
    "dist_km": 1847,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -12795,6 +12850,8 @@
    "dist_km": 699,
    "primeira_vez": "2026-11-21",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -12905,42 +12962,6 @@
    }
   },
   {
-   "id": "pncp:46068425000133/2027/25",
-   "fonte": "PNCP",
-   "categoria": "Material/compra",
-   "uf": "SP",
-   "municipio": "Campinas",
-   "orgao": "UNIVERSIDADE ESTADUAL DE CAMPINAS",
-   "modalidade": "Pregão - Eletrônico",
-   "objeto": "PE DGA 90516/2026 - Registro de Preços de Insumos Oftalmológicos",
-   "valor_total": null,
-   "faco": null,
-   "abertura": "",
-   "encerramento": "2027-01-08T09:00",
-   "publicado": "2026-11-26",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://pncp.gov.br/app/editais/46068425000133/2027/25",
-   "dist_km": 304,
-   "primeira_vez": "2026-11-26",
-   "termos": [
-    "oftalmologista",
-    "oftalmológica",
-    "oftalmológicas"
-   ],
-   "chamada_diario": false,
-   "habitantes": 1187974,
-   "coord": [
-    -22.9053,
-    -47.0659
-   ],
-   "publico": {
-    "tipo": "estadual",
-    "pop": null
-   }
-  },
-  {
    "id": "pncp:02319394000170/2026/93",
    "fonte": "PNCP",
    "categoria": "Oftalmologia",
@@ -12961,6 +12982,8 @@
    "dist_km": 301,
    "primeira_vez": "2026-11-26",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -13087,8 +13110,9 @@
    "dist_km": 1423,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas"
@@ -13186,10 +13210,12 @@
    "dist_km": 940,
    "primeira_vez": "2026-11-21",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
+    "olhos",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas",
@@ -13265,8 +13291,10 @@
    "dist_km": 567,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "cirurgia ocular",
+    "olhos",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -13382,6 +13410,8 @@
    "dist_km": 472,
    "primeira_vez": "2026-11-21",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -13622,6 +13652,8 @@
    "dist_km": 1799,
    "primeira_vez": "2026-11-21",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "pterígio",
@@ -13712,6 +13744,8 @@
    "dist_km": 617,
    "primeira_vez": "2026-11-07",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -13778,10 +13812,12 @@
    "dist_km": 940,
    "primeira_vez": "2026-10-31",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
+    "olhos",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas",
@@ -13856,10 +13892,12 @@
    "dist_km": 940,
    "primeira_vez": "2026-10-31",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
+    "olhos",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas",
@@ -13935,6 +13973,8 @@
    "dist_km": 2051,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -14010,6 +14050,8 @@
    "dist_km": 1087,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -14243,8 +14285,9 @@
    "dist_km": 723,
    "primeira_vez": "2026-10-21",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "oftalmo",
     "olho",
     "oftalmológica",
     "oftalmológicas"
@@ -14338,6 +14381,8 @@
    "dist_km": 1027,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -14419,6 +14464,8 @@
    "dist_km": 582,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -14671,6 +14718,8 @@
    "dist_km": 175,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -14781,6 +14830,8 @@
    "dist_km": 2002,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -14875,6 +14926,8 @@
    "dist_km": 1017,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas",
@@ -14997,12 +15050,13 @@
    "dist_km": 2059,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas",
     "yag laser",
-    "capsulotomia",
-    "retinopatia"
+    "capsulotomia"
    ],
    "req": {
     "status": "ok",
@@ -15101,6 +15155,8 @@
    "dist_km": 2146,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -15206,6 +15262,8 @@
    "dist_km": 934,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "oftalmológica",
@@ -15262,6 +15320,8 @@
    "dist_km": 1979,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -15345,6 +15405,8 @@
    "dist_km": 2029,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -15464,6 +15526,8 @@
    "dist_km": 948,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -15574,6 +15638,8 @@
    "dist_km": 934,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -15709,8 +15775,9 @@
    "dist_km": 1994,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "oftalmo",
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
     "procedimentos cirúrgicos eletivos",
@@ -15780,6 +15847,8 @@
    "dist_km": 2024,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "oftalmológica",
@@ -15843,9 +15912,9 @@
    "dist_km": 595,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "oftalmo",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "agora tem especialistas",
     "oftalmológica",
@@ -15909,6 +15978,8 @@
    "dist_km": 318,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -16004,6 +16075,8 @@
    "dist_km": 1252,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -16105,6 +16178,8 @@
    "dist_km": 828,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -16203,6 +16278,8 @@
    "dist_km": 1953,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -16295,6 +16372,8 @@
    "dist_km": 1904,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -16376,6 +16455,8 @@
    "dist_km": 822,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas",
@@ -16493,6 +16574,8 @@
    "dist_km": 1762,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -16598,6 +16681,8 @@
    "dist_km": 545,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -16680,6 +16765,8 @@
    "dist_km": 183,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -16813,6 +16900,8 @@
    "dist_km": 183,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -16920,6 +17009,8 @@
    "dist_km": 1753,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -17001,10 +17092,11 @@
    "dist_km": 436,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
-    "oftalmológicas",
-    "retinopatia"
+    "oftalmológicas"
    ],
    "req": {
     "status": "ok",
@@ -17094,6 +17186,8 @@
    "dist_km": 822,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -17216,7 +17310,10 @@
    "dist_km": 650,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
+    "olhos",
     "cirurgias oftalmológicas",
     "oftalmológica",
     "oftalmológicas"
@@ -17322,6 +17419,8 @@
    "dist_km": 549,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -17398,6 +17497,8 @@
    "dist_km": 2124,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -17631,6 +17732,8 @@
    "dist_km": 687,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -17736,6 +17839,8 @@
    "dist_km": 963,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
@@ -17850,6 +17955,8 @@
    "dist_km": 2017,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -17963,6 +18070,8 @@
    "dist_km": 1801,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -18036,10 +18145,12 @@
    "dist_km": 569,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "olho",
+    "olhos",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -18142,6 +18253,8 @@
    "dist_km": 1095,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -18255,6 +18368,8 @@
    "dist_km": 77,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -18499,6 +18614,8 @@
    "dist_km": 80,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -18613,6 +18730,8 @@
    "dist_km": 1094,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -18690,6 +18809,8 @@
    "dist_km": 826,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -18775,6 +18896,8 @@
    "dist_km": 613,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -18994,6 +19117,8 @@
    "dist_km": 1819,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -19107,7 +19232,10 @@
    "dist_km": 576,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
+    "olhos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -19195,6 +19323,8 @@
    "dist_km": 2025,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -19426,6 +19556,8 @@
    "dist_km": 2061,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -19513,8 +19645,9 @@
    "dist_km": 1174,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológico",
+    "oftalmológicos",
     "oftalmologista",
-    "oftalmo",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -19700,10 +19833,10 @@
    "dist_km": 720,
    "primeira_vez": "2026-10-18",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
-    "oftalmológicas",
-    "retinopatia"
+    "oftalmológicas"
    ],
    "req": {
     "status": "ok",
@@ -19784,10 +19917,10 @@
    "dist_km": 631,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "olho",
     "cirurgia de olho",
-    "cirurgia ocular",
     "cirurgias oftalmológicas",
     "pterígio",
     "oftalmológica",
@@ -19922,6 +20055,7 @@
    "dist_km": 77,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -20168,6 +20302,7 @@
    "dist_km": 832,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -20260,6 +20395,7 @@
    "dist_km": 714,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -20351,6 +20487,7 @@
    "dist_km": 983,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -20497,8 +20634,8 @@
    "dist_km": 1519,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
-    "oftalmo",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -20583,6 +20720,7 @@
    "dist_km": 1769,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -20651,6 +20789,7 @@
    "dist_km": 1254,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -20858,6 +20997,7 @@
    "dist_km": 1254,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -21065,6 +21205,7 @@
    "dist_km": 1254,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -21274,6 +21415,7 @@
    "dist_km": 828,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -21437,6 +21579,7 @@
    "dist_km": 1301,
    "primeira_vez": "2026-11-21",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -21473,6 +21616,7 @@
    "dist_km": 515,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -21561,6 +21705,7 @@
    "dist_km": 1518,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -21640,6 +21785,7 @@
    "dist_km": 832,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -21734,10 +21880,10 @@
    "dist_km": 274,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
-    "oftalmológicas",
-    "retinopatia"
+    "oftalmológicas"
    ],
    "req": {
     "status": "ok",
@@ -21832,6 +21978,7 @@
    "dist_km": 272,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -21908,6 +22055,7 @@
    "dist_km": 672,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -21976,6 +22124,7 @@
    "dist_km": 1275,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "cirurgias eletivas",
@@ -22069,6 +22218,7 @@
    "dist_km": 211,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -22196,6 +22346,7 @@
    "dist_km": 77,
    "primeira_vez": "2026-12-31",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -22440,11 +22591,11 @@
    "dist_km": 758,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "pterígio",
     "oftalmológica",
-    "oftalmológicas",
-    "retinopatia"
+    "oftalmológicas"
    ],
    "req": {
     "status": "ok",
@@ -22527,6 +22678,7 @@
    "dist_km": 821,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -22628,6 +22780,7 @@
    "dist_km": 77,
    "primeira_vez": "2027-01-01",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -22874,6 +23027,7 @@
    "dist_km": 77,
    "primeira_vez": "2027-01-01",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -23118,6 +23272,7 @@
    "dist_km": 828,
    "primeira_vez": "2026-11-21",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -23286,7 +23441,9 @@
    "dist_km": 185,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
+    "olhos",
     "oftalmológica",
     "oftalmológicas"
    ],
@@ -23523,6 +23680,7 @@
    "dist_km": 1021,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -23612,6 +23770,7 @@
    "dist_km": 1829,
    "primeira_vez": "2027-01-01",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -23810,6 +23969,230 @@
    }
   },
   {
+   "id": "pncp:18151467000106/2025/54",
+   "fonte": "PNCP",
+   "categoria": "Oftalmologia",
+   "uf": "MG",
+   "municipio": "Uberlândia",
+   "orgao": "CONSORCIO PUBLICO INTERMUNICIPAL DE SAUDE DO TRIANGULO MINEIRO",
+   "modalidade": "Credenciamento",
+   "objeto": "[LICITANET] - Futura e eventual contratação de pessoa jurídica especializada para realização de exames, procedimentos médicos e cirurgias na especialidade de oftalmologia, visando atender os municípios consorciados do AMVAP SAÚDE.",
+   "valor_total": 1686500.0,
+   "faco": {
+    "valor": 4570.0,
+    "qtd": 50.0,
+    "desc": "Procedimento de vitrectomia (via pars plana  endolaser  facectomia  lio), incluindo a consulta de avaliação pré-operatória e, pelo menos, du"
+   },
+   "abertura": "2025-10-15T00:00",
+   "encerramento": "2027-10-15T00:00",
+   "publicado": "2025-10-15",
+   "vencedores": [],
+   "docs_resultado": [],
+   "plataforma": "https://portal.licitanet.com.br/acesso-visitante/Wkppbm1KT2c=",
+   "link": "https://pncp.gov.br/app/editais/18151467000106/2025/54",
+   "dist_km": 185,
+   "primeira_vez": "2026-10-17",
+   "termos": [
+    "oftalmológicos",
+    "oftalmologista",
+    "olho",
+    "cirurgia de olho",
+    "cirurgias oftalmológicas",
+    "oftalmológica",
+    "oftalmológicas",
+    "vitrectomia"
+   ],
+   "req": {
+    "status": "sem_texto",
+    "oferece": [],
+    "exige": [],
+    "emails": [],
+    "lidos": [
+     "7 Edital CR 18Completo",
+     "158440_editais_1760524596.zip"
+    ],
+    "conferencia_necessaria": true
+   },
+   "estr": {
+    "publico": 2,
+    "filantropico": 0,
+    "olho": 5,
+    "privado": 13,
+    "total": 20,
+    "est": [
+     {
+      "cnes": 2151855,
+      "nome": "Hospital Santa Catarina Anexo Hmmdolc",
+      "tipo": "Hospital geral",
+      "hosp": true,
+      "nat": "público",
+      "olho": false,
+      "sus": true,
+      "tel": "(34)32330300"
+     },
+     {
+      "cnes": 2209179,
+      "nome": "Hospital Odontologico Da Universidade Federal De Uberlandia",
+      "tipo": "Clínica especializada",
+      "hosp": true,
+      "nat": "público",
+      "olho": false,
+      "sus": true,
+      "tel": "(34)32258138"
+     },
+     {
+      "cnes": 722146,
+      "nome": "Ceo Olhos",
+      "tipo": "Hospital-dia",
+      "hosp": true,
+      "nat": "privado",
+      "olho": true,
+      "sus": true,
+      "tel": "34 3211-3017"
+     },
+     {
+      "cnes": 2697254,
+      "nome": "Iso Olhos",
+      "tipo": "Hospital-dia",
+      "hosp": true,
+      "nat": "privado",
+      "olho": true,
+      "sus": true,
+      "tel": "34 3230 - 5050"
+     },
+     {
+      "cnes": 3015297,
+      "nome": "Hobc",
+      "tipo": "Hospital-dia",
+      "hosp": true,
+      "nat": "privado",
+      "olho": true,
+      "sus": true,
+      "tel": "(34)32579100"
+     },
+     {
+      "cnes": 3221393,
+      "nome": "Oftalmo Clinica",
+      "tipo": "Hospital-dia",
+      "hosp": true,
+      "nat": "privado",
+      "olho": true,
+      "sus": true,
+      "tel": "34 3235-7994"
+     },
+     {
+      "cnes": 3510999,
+      "nome": "Hco Hospital De Cirugia Ocular",
+      "tipo": "Hospital-dia",
+      "hosp": true,
+      "nat": "privado",
+      "olho": true,
+      "sus": false,
+      "tel": "34 32912400"
+     },
+     {
+      "cnes": 738654,
+      "nome": "Alysson Marcondes Cirurgia Plastica",
+      "tipo": "Hospital-dia",
+      "hosp": true,
+      "nat": "privado",
+      "olho": false,
+      "sus": false,
+      "tel": "34 3216-1155"
+     },
+     {
+      "cnes": 965723,
+      "nome": "Centro Medico Clinico E Hospitalar Carlesso",
+      "tipo": "Hospital-dia",
+      "hosp": true,
+      "nat": "privado",
+      "olho": false,
+      "sus": false,
+      "tel": "34 99662 6321"
+     },
+     {
+      "cnes": 2146355,
+      "nome": "Hospital De Clinicas De Uberlandia",
+      "tipo": "Hospital geral",
+      "hosp": true,
+      "nat": "privado",
+      "olho": false,
+      "sus": true,
+      "tel": "(34)32182111"
+     },
+     {
+      "cnes": 2151812,
+      "nome": "Hospital Santa Genoveva",
+      "tipo": "Hospital geral",
+      "hosp": true,
+      "nat": "privado",
+      "olho": false,
+      "sus": false,
+      "tel": "(34)3277-9000"
+     },
+     {
+      "cnes": 2151820,
+      "nome": "Hospital E Maternidade Sao Francisco De Paula Ltda",
+      "tipo": "Hospital geral",
+      "hosp": true,
+      "nat": "privado",
+      "olho": false,
+      "sus": false,
+      "tel": "(34)32363616"
+     },
+     {
+      "cnes": 2151839,
+      "nome": "Hospital Do Triangulo",
+      "tipo": "Hospital geral",
+      "hosp": true,
+      "nat": "privado",
+      "olho": false,
+      "sus": true,
+      "tel": "34 3292 3800"
+     },
+     {
+      "cnes": 2151847,
+      "nome": "Hospital Santa Marta",
+      "tipo": "Hospital geral",
+      "hosp": true,
+      "nat": "privado",
+      "olho": false,
+      "sus": true,
+      "tel": "34 32110051"
+     },
+     {
+      "cnes": 2151871,
+      "nome": "Hospital Santa Clara",
+      "tipo": "Hospital geral",
+      "hosp": true,
+      "nat": "privado",
+      "olho": false,
+      "sus": false,
+      "tel": "34 32396000"
+     }
+    ],
+    "data": "2026-11-18"
+   },
+   "chamada_diario": false,
+   "habitantes": 761835,
+   "coord": [
+    -18.9141,
+    -48.2749
+   ],
+   "publico": {
+    "tipo": "consorcio",
+    "cidades": 0,
+    "pop": null
+   },
+   "potencial": {
+    "pacientes": 50,
+    "base": "edital",
+    "valor": 4570.0,
+    "valor_base": "edital",
+    "total": 228500
+   }
+  },
+  {
    "id": "pncp:88814181000130/2025/551",
    "fonte": "PNCP",
    "categoria": "Oftalmologia",
@@ -23830,6 +24213,7 @@
    "dist_km": 1052,
    "primeira_vez": "2026-11-21",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "oftalmológica",
     "oftalmológicas"
@@ -23918,6 +24302,7 @@
    "dist_km": 800,
    "primeira_vez": "2026-10-17",
    "termos": [
+    "oftalmológicos",
     "oftalmologista",
     "cirurgias oftalmológicas",
     "oftalmológica",
@@ -24183,6 +24568,198 @@
    }
   },
   {
+   "id": "pncp:18659334000137/2025/353",
+   "fonte": "PNCP",
+   "categoria": "Oftalmologia",
+   "uf": "MG",
+   "municipio": "Campo Belo",
+   "orgao": "MUNICIPIO DE CAMPO BELO",
+   "modalidade": "Credenciamento",
+   "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS ESPECIALIZADAS EM OFTALMOLOGIA PARA REALIZAÇÃO DOS PROCEDIMENTOS DE CAPSULOTOMIA YAG LASER (1 OLHO E 2 OLHOS) E FOTOCOAGULAÇÃO (1 OLHO E 2 OLHOS), VISANDO ATENDER A DEMANDA DE PACIENTES DO SETOR DE TRATAMENTO FORA DO DOMICÍLIO DA SECRETARIA MUNICIPAL DE SAÚDE, COM VALORES FIXADOS CONFORME O DECRETO Nº 3.188 DE 14 DE JANEIRO DE 2016.",
+   "valor_total": 9350000.0,
+   "faco": null,
+   "abertura": "2025-06-11T08:00",
+   "encerramento": "2030-06-11T08:00",
+   "publicado": "2025-06-04",
+   "vencedores": [],
+   "docs_resultado": [],
+   "plataforma": "",
+   "link": "https://pncp.gov.br/app/editais/18659334000137/2025/353",
+   "dist_km": 345,
+   "primeira_vez": "2026-10-17",
+   "termos": [
+    "olho",
+    "olhos",
+    "yag laser",
+    "capsulotomia"
+   ],
+   "req": {
+    "status": "ok",
+    "oferece": [],
+    "exige": [
+     {
+      "r": "CNES ativo",
+      "t": "…itido pela Vigilância Sanitária estadual ou municipal. V) Comprovante de cadastro no CNES - Cadastro Nacional de Estabelecimento de Saúde. VI) Apresentar o Anexo I com as especificações dos procedimentos, carimbado e assinado. VII) Cópia autenticada por cartó…"
+     },
+     {
+      "r": "Licença sanitária/alvará",
+      "t": "…e máxima de atendimento diário, concordando com os valores constantes na tabela. IV) Alvará Sanitário emitido pela Vigilância Sanitária estadual ou municipal. V) Comprovante de cadastro no CNES - Cadastro Nacional de Estabelecimento de Saúde. VI) Apresentar o Anexo I com…"
+     },
+     {
+      "r": "RQE / título de especialista",
+      "t": "…tenticada por cartório competente do diploma de residência médica em oftalmologia ou título de especialista em oftalmologia ou conclusão de pós-graduação em oftalmologia, ou as cópias poderão ser autenticadas no setor de licitações mediante apresentação dos originais. 4.14.2 C…"
+     }
+    ],
+    "emails": [
+     "tfdcampobelo@gmail.com"
+    ],
+    "lidos": [
+     "022__assinado__TR_Credenciamento_Yag_e_fotocoagulacao.pdf",
+     "PUBLICACAO_RETIFICACAO_EDITAL.pdf",
+     "022_assinado___DFD_Yag_e_Fotocoagulacao.pdf"
+    ],
+    "conferencia_necessaria": true
+   },
+   "estr": {
+    "publico": 0,
+    "filantropico": 1,
+    "olho": 0,
+    "privado": 1,
+    "total": 2,
+    "est": [
+     {
+      "cnes": 2192020,
+      "nome": "Santa Casa De Campo Belo",
+      "tipo": "Hospital geral",
+      "hosp": true,
+      "nat": "filantrópico",
+      "olho": false,
+      "sus": true,
+      "tel": "(35) 38317800"
+     },
+     {
+      "cnes": 2160951,
+      "nome": "Hospital Sao Lucas Ltda",
+      "tipo": "Hospital geral",
+      "hosp": true,
+      "nat": "privado",
+      "olho": false,
+      "sus": true,
+      "tel": "(35)3831-1038"
+     }
+    ],
+    "data": "2026-11-18"
+   },
+   "chamada_diario": false,
+   "habitantes": 54027,
+   "coord": [
+    -20.8932,
+    -45.2699
+   ],
+   "publico": {
+    "tipo": "municipio",
+    "pop": 54027
+   }
+  },
+  {
+   "id": "pncp:00394452000103/2023/15471",
+   "fonte": "PNCP",
+   "categoria": "Oftalmologia",
+   "uf": "GO",
+   "municipio": "Cristalina",
+   "orgao": "COMANDO DO EXERCITO",
+   "modalidade": "Credenciamento",
+   "objeto": "Contratação dos serviços médico-hospitalares, fonoaudiologia, psicologia, nutrição, oftalmologia, fisioterapia, odontologia radiológica e exames laboratoriais prestados pelas Organizações Civis de Saúde (OCS), eventualmente credenciados no presente processo administrativo, se dará mediante adesão, por parte dos interessados neste credenciamento, aos parâmetros previamente autorizadas pela Diretoria de Saúde, órgão do Departamento-Geral do Pessoal (DGP), a quem compete estabelecer os valores a serem pagos pelos serviços prestados, conforme a região do país em que se localiza a Organização Milit",
+   "valor_total": 504835.44,
+   "faco": null,
+   "abertura": "2024-10-30T10:00",
+   "encerramento": "2029-10-30T16:00",
+   "publicado": "2024-10-29",
+   "vencedores": [
+    "CEME MEDICINE LTDA",
+    "HOSPITAL JOLART LTDA",
+    "SOCIEDADE MEDICA LUZIANIA LTDA",
+    "A F FREITAS CLINICA MEDICA LTDA",
+    "LABORATORIO SABIN DE ANALISES CLINICAS S.A.",
+    "KARINE DOS REIS SOARES - FISIOTERAPIA",
+    "AGILE RH & SAUDE OCUPACIONAL LTDA",
+    "ALINE VIEIRA FISIOTERAPIA LTDA",
+    "RIBEIRO E XAVIER LTDA",
+    "FISIOMOV LTDA",
+    "MG CLINICA DE OLHOS LTDA",
+    "QUALIMAGEM RADIOLOGIA LTDA",
+    "DEISY DA SILVA GONCALVES",
+    "CENTRUS - CENTRO DE TOMOGRAFIA COMPUTADORIZADA, RESSONANCIA MAGNETICA E ULTRA - SONOGRAFIA LTDA",
+    "POLICLINICA SAUDE E VIDA LTDA"
+   ],
+   "docs_resultado": [
+    "15 - MINUTA CONTRATO FISIO E FONO.docx",
+    "16 - MINUTA CONTRATO LAB.docx",
+    "17 - MINUTA CONTRATO PSICOLOGIA.docx",
+    "18 - MINUTA CONTRATO NUTRICAO.docx",
+    "19 - MINUTA CONTRATO CLINICAS MEDICAS ESPECIALIZADAS.docx"
+   ],
+   "plataforma": "",
+   "link": "https://pncp.gov.br/app/editais/00394452000103/2023/15471",
+   "dist_km": 433,
+   "primeira_vez": "2026-10-17",
+   "termos": [
+    "olhos"
+   ],
+   "req": {
+    "status": "ok",
+    "oferece": [],
+    "exige": [],
+    "emails": [],
+    "lidos": [
+     "1 - EDITAL.pdf",
+     "14 - ANEXO H - LISTA DE PARAMETROS DE REMUNERACAO DE SERVICOS HOSPITALARES -.pdf",
+     "2 - TERMO DE REFERENCIA.pdf"
+    ],
+    "conferencia_necessaria": true
+   },
+   "estr": {
+    "publico": 1,
+    "filantropico": 0,
+    "olho": 0,
+    "privado": 1,
+    "total": 2,
+    "est": [
+     {
+      "cnes": 2383896,
+      "nome": "Hospital Municipal De Cristalina Chaud Salles",
+      "tipo": "Hospital geral",
+      "hosp": true,
+      "nat": "público",
+      "olho": false,
+      "sus": true,
+      "tel": "(61)36121010"
+     },
+     {
+      "cnes": 6829228,
+      "nome": "Hospital Nossa Senhora Do Rosario",
+      "tipo": "Hospital geral",
+      "hosp": true,
+      "nat": "privado",
+      "olho": false,
+      "sus": true,
+      "tel": ""
+     }
+    ],
+    "data": "2026-11-21"
+   },
+   "chamada_diario": false,
+   "habitantes": 66827,
+   "coord": [
+    -16.7676,
+    -47.6131
+   ],
+   "publico": {
+    "tipo": "municipio",
+    "pop": 66827
+   }
+  },
+  {
    "id": "pncp:10572048001523/2026/2",
    "fonte": "PNCP",
    "categoria": "Oftalmologia",
@@ -24419,333 +24996,6 @@
    "publico": {
     "tipo": "municipio",
     "pop": 405408
-   }
-  },
-  {
-   "id": "pncp:18659334000137/2025/353",
-   "fonte": "PNCP",
-   "categoria": "Oftalmologia",
-   "uf": "MG",
-   "municipio": "Campo Belo",
-   "orgao": "MUNICIPIO DE CAMPO BELO",
-   "modalidade": "Credenciamento",
-   "objeto": "CREDENCIAMENTO DE PESSOAS JURÍDICAS ESPECIALIZADAS EM OFTALMOLOGIA PARA REALIZAÇÃO DOS PROCEDIMENTOS DE CAPSULOTOMIA YAG LASER (1 OLHO E 2 OLHOS) E FOTOCOAGULAÇÃO (1 OLHO E 2 OLHOS), VISANDO ATENDER A DEMANDA DE PACIENTES DO SETOR DE TRATAMENTO FORA DO DOMICÍLIO DA SECRETARIA MUNICIPAL DE SAÚDE, COM VALORES FIXADOS CONFORME O DECRETO Nº 3.188 DE 14 DE JANEIRO DE 2016.",
-   "valor_total": 9350000.0,
-   "faco": null,
-   "abertura": "2025-06-11T08:00",
-   "encerramento": "2030-06-11T08:00",
-   "publicado": "2025-06-04",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://pncp.gov.br/app/editais/18659334000137/2025/353",
-   "dist_km": 345,
-   "primeira_vez": "2026-10-17",
-   "termos": [
-    "olho",
-    "yag laser",
-    "capsulotomia"
-   ],
-   "req": {
-    "status": "ok",
-    "oferece": [],
-    "exige": [
-     {
-      "r": "CNES ativo",
-      "t": "…itido pela Vigilância Sanitária estadual ou municipal. V) Comprovante de cadastro no CNES - Cadastro Nacional de Estabelecimento de Saúde. VI) Apresentar o Anexo I com as especificações dos procedimentos, carimbado e assinado. VII) Cópia autenticada por cartó…"
-     },
-     {
-      "r": "Licença sanitária/alvará",
-      "t": "…e máxima de atendimento diário, concordando com os valores constantes na tabela. IV) Alvará Sanitário emitido pela Vigilância Sanitária estadual ou municipal. V) Comprovante de cadastro no CNES - Cadastro Nacional de Estabelecimento de Saúde. VI) Apresentar o Anexo I com…"
-     },
-     {
-      "r": "RQE / título de especialista",
-      "t": "…tenticada por cartório competente do diploma de residência médica em oftalmologia ou título de especialista em oftalmologia ou conclusão de pós-graduação em oftalmologia, ou as cópias poderão ser autenticadas no setor de licitações mediante apresentação dos originais. 4.14.2 C…"
-     }
-    ],
-    "emails": [
-     "tfdcampobelo@gmail.com"
-    ],
-    "lidos": [
-     "022__assinado__TR_Credenciamento_Yag_e_fotocoagulacao.pdf",
-     "PUBLICACAO_RETIFICACAO_EDITAL.pdf",
-     "022_assinado___DFD_Yag_e_Fotocoagulacao.pdf"
-    ],
-    "conferencia_necessaria": true
-   },
-   "estr": {
-    "publico": 0,
-    "filantropico": 1,
-    "olho": 0,
-    "privado": 1,
-    "total": 2,
-    "est": [
-     {
-      "cnes": 2192020,
-      "nome": "Santa Casa De Campo Belo",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "filantrópico",
-      "olho": false,
-      "sus": true,
-      "tel": "(35) 38317800"
-     },
-     {
-      "cnes": 2160951,
-      "nome": "Hospital Sao Lucas Ltda",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": true,
-      "tel": "(35)3831-1038"
-     }
-    ],
-    "data": "2026-11-18"
-   },
-   "chamada_diario": false,
-   "habitantes": 54027,
-   "coord": [
-    -20.8932,
-    -45.2699
-   ],
-   "publico": {
-    "tipo": "municipio",
-    "pop": 54027
-   }
-  },
-  {
-   "id": "pncp:56023443000152/2026/825",
-   "fonte": "PNCP",
-   "categoria": "Material/compra",
-   "uf": "SP",
-   "municipio": "Ribeirão Preto",
-   "orgao": "HOSPITAL DAS CLINICAS DA FACULDADE DE MEDICINA DE RPUSP",
-   "modalidade": "Pregão - Eletrônico",
-   "objeto": "SRP: MATERIAL MÉDICO - LENTE INTRAOCULAR",
-   "valor_total": null,
-   "faco": null,
-   "abertura": "",
-   "encerramento": "2027-01-15T09:00",
-   "publicado": "2026-12-30",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://pncp.gov.br/app/editais/56023443000152/2026/825",
-   "dist_km": 105,
-   "primeira_vez": "2026-12-30",
-   "termos": [
-    "lente intraocular"
-   ],
-   "chamada_diario": false,
-   "habitantes": 731639,
-   "coord": [
-    -21.1699,
-    -47.8099
-   ],
-   "publico": {
-    "tipo": "municipio",
-    "pop": 731639
-   }
-  },
-  {
-   "id": "pncp:07954480000179/2026/28215",
-   "fonte": "PNCP",
-   "categoria": "Material/compra",
-   "uf": "CE",
-   "municipio": "Fortaleza",
-   "orgao": "ESTADO DO CEARA",
-   "modalidade": "Pregão - Eletrônico",
-   "objeto": " AQUISIÇÃO DE MATERIAL MÉDICO-HOSPITALAR (LENTE INTRAOCULAR \nDE CÂMARA POSTERIOR ASFÉRICA), para atender às necessidades do HGF, nas condições \nestabelecidas neste edital e seus anexos.",
-   "valor_total": null,
-   "faco": null,
-   "abertura": "",
-   "encerramento": "2027-01-08T08:30",
-   "publicado": "2026-12-18",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://pncp.gov.br/app/editais/07954480000179/2026/28215",
-   "dist_km": 2164,
-   "primeira_vez": "2026-12-18",
-   "termos": [
-    "lente intraocular"
-   ],
-   "chamada_diario": false,
-   "habitantes": 2578483,
-   "coord": [
-    -3.71664,
-    -38.5423
-   ],
-   "publico": {
-    "tipo": "estadual",
-    "pop": null
-   }
-  },
-  {
-   "id": "pncp:07954480000179/2026/28189",
-   "fonte": "PNCP",
-   "categoria": "Material/compra",
-   "uf": "CE",
-   "municipio": "Fortaleza",
-   "orgao": "ESTADO DO CEARA",
-   "modalidade": "Pregão - Eletrônico",
-   "objeto": "Aquisição de Lentes intraoculares (LIOs) de câmara posterior nos moldes estabelecidos no Edital e seus anexos",
-   "valor_total": null,
-   "faco": null,
-   "abertura": "",
-   "encerramento": "2027-01-08T08:30",
-   "publicado": "2026-12-17",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://pncp.gov.br/app/editais/07954480000179/2026/28189",
-   "dist_km": 2164,
-   "primeira_vez": "2026-12-17",
-   "termos": [
-    "lente intraocular"
-   ],
-   "chamada_diario": false,
-   "habitantes": 2578483,
-   "coord": [
-    -3.71664,
-    -38.5423
-   ],
-   "publico": {
-    "tipo": "estadual",
-    "pop": null
-   }
-  },
-  {
-   "id": "pncp:92787118000120/2026/1144",
-   "fonte": "PNCP",
-   "categoria": "Material/compra",
-   "uf": "RS",
-   "municipio": "Porto Alegre",
-   "orgao": "HOSPITAL NOSSA SENHORA DA CONCEICAO S/A",
-   "modalidade": "Pregão - Eletrônico",
-   "objeto": "O presente Pregão Eletrônico tem por objeto Órteses e Próteses e Materiais Especiais (LENTES INTRAOCULARES), pelo Sistema de Registro de Preços, pelo período de 12 (doze) meses, podendo a ata de registro de preços ser prorrogada, no todo ou em parte, até o limite estabelecido do Regulamento Interno de licitações do Grupo Hospitalar Conceição, mediante acordo entre as partes, para o GRUPO HOSPITALA",
-   "valor_total": null,
-   "faco": null,
-   "abertura": "",
-   "encerramento": "2027-01-04T09:30",
-   "publicado": "2026-12-04",
-   "vencedores": [],
-   "docs_resultado": [],
-   "plataforma": "",
-   "link": "https://pncp.gov.br/app/editais/92787118000120/2026/1144",
-   "dist_km": 1087,
-   "primeira_vez": "2026-12-04",
-   "termos": [
-    "lente intraocular"
-   ],
-   "chamada_diario": false,
-   "habitantes": 1388794,
-   "coord": [
-    -30.0318,
-    -51.2065
-   ],
-   "publico": {
-    "tipo": "municipio",
-    "pop": 1388794
-   }
-  },
-  {
-   "id": "pncp:00394452000103/2023/15471",
-   "fonte": "PNCP",
-   "categoria": "Oftalmologia",
-   "uf": "GO",
-   "municipio": "Cristalina",
-   "orgao": "COMANDO DO EXERCITO",
-   "modalidade": "Credenciamento",
-   "objeto": "Contratação dos serviços médico-hospitalares, fonoaudiologia, psicologia, nutrição, oftalmologia, fisioterapia, odontologia radiológica e exames laboratoriais prestados pelas Organizações Civis de Saúde (OCS), eventualmente credenciados no presente processo administrativo, se dará mediante adesão, por parte dos interessados neste credenciamento, aos parâmetros previamente autorizadas pela Diretoria de Saúde, órgão do Departamento-Geral do Pessoal (DGP), a quem compete estabelecer os valores a serem pagos pelos serviços prestados, conforme a região do país em que se localiza a Organização Milit",
-   "valor_total": 504835.44,
-   "faco": null,
-   "abertura": "2024-10-30T10:00",
-   "encerramento": "2029-10-30T16:00",
-   "publicado": "2024-10-29",
-   "vencedores": [
-    "CEME MEDICINE LTDA",
-    "HOSPITAL JOLART LTDA",
-    "SOCIEDADE MEDICA LUZIANIA LTDA",
-    "A F FREITAS CLINICA MEDICA LTDA",
-    "LABORATORIO SABIN DE ANALISES CLINICAS S.A.",
-    "KARINE DOS REIS SOARES - FISIOTERAPIA",
-    "AGILE RH & SAUDE OCUPACIONAL LTDA",
-    "ALINE VIEIRA FISIOTERAPIA LTDA",
-    "RIBEIRO E XAVIER LTDA",
-    "FISIOMOV LTDA",
-    "MG CLINICA DE OLHOS LTDA",
-    "QUALIMAGEM RADIOLOGIA LTDA",
-    "DEISY DA SILVA GONCALVES",
-    "CENTRUS - CENTRO DE TOMOGRAFIA COMPUTADORIZADA, RESSONANCIA MAGNETICA E ULTRA - SONOGRAFIA LTDA",
-    "POLICLINICA SAUDE E VIDA LTDA"
-   ],
-   "docs_resultado": [
-    "15 - MINUTA CONTRATO FISIO E FONO.docx",
-    "16 - MINUTA CONTRATO LAB.docx",
-    "17 - MINUTA CONTRATO PSICOLOGIA.docx",
-    "18 - MINUTA CONTRATO NUTRICAO.docx",
-    "19 - MINUTA CONTRATO CLINICAS MEDICAS ESPECIALIZADAS.docx"
-   ],
-   "plataforma": "",
-   "link": "https://pncp.gov.br/app/editais/00394452000103/2023/15471",
-   "dist_km": 433,
-   "primeira_vez": "2026-10-17",
-   "termos": [
-    "olhos"
-   ],
-   "req": {
-    "status": "ok",
-    "oferece": [],
-    "exige": [],
-    "emails": [],
-    "lidos": [
-     "1 - EDITAL.pdf",
-     "14 - ANEXO H - LISTA DE PARAMETROS DE REMUNERACAO DE SERVICOS HOSPITALARES -.pdf",
-     "2 - TERMO DE REFERENCIA.pdf"
-    ],
-    "conferencia_necessaria": true
-   },
-   "estr": {
-    "publico": 1,
-    "filantropico": 0,
-    "olho": 0,
-    "privado": 1,
-    "total": 2,
-    "est": [
-     {
-      "cnes": 2383896,
-      "nome": "Hospital Municipal De Cristalina Chaud Salles",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "público",
-      "olho": false,
-      "sus": true,
-      "tel": "(61)36121010"
-     },
-     {
-      "cnes": 6829228,
-      "nome": "Hospital Nossa Senhora Do Rosario",
-      "tipo": "Hospital geral",
-      "hosp": true,
-      "nat": "privado",
-      "olho": false,
-      "sus": true,
-      "tel": ""
-     }
-    ],
-    "data": "2026-11-21"
-   },
-   "chamada_diario": false,
-   "habitantes": 66827,
-   "coord": [
-    -16.7676,
-    -47.6131
-   ],
-   "publico": {
-    "tipo": "municipio",
-    "pop": 66827
    }
   },
   {
@@ -28435,8 +28685,8 @@
    "publicado": "2026-12-30",
    "vencedores": [],
    "docs_resultado": [],
-   "plataforma": "https://bnccompras.com/Process/ProcessView?param1=%5Bgkz%5DsVzAj6zLeujLlJ%2FRL1oFikvNGv5a37qbQU389A5Bj6u6OMHPiUntTHFEz_cMlwTc%2FURidKPX9YF12dmoKXv8Hzs9IH6yu_1BYzMU6hguOGo%3D",
-   "link": "https://bnccompras.com/Process/ProcessView?param1=%5Bgkz%5DsVzAj6zLeujLlJ%2FRL1oFikvNGv5a37qbQU389A5Bj6u6OMHPiUntTHFEz_cMlwTc%2FURidKPX9YF12dmoKXv8Hzs9IH6yu_1BYzMU6hguOGo%3D",
+   "plataforma": "https://bnccompras.com/Process/ProcessView?param1=%5Bgkz%5DvRoawL_HTDzcvYhUR8MwyI6JQ6fvECAFL3GsdJJw_EVr2WsGfJ%2FpxPJoJ4QtJd0XybgguW1g9sDZ%2F_2RS2xKTbi3vGDY53rLwvRJSsCza6Q%3D",
+   "link": "https://bnccompras.com/Process/ProcessView?param1=%5Bgkz%5DvRoawL_HTDzcvYhUR8MwyI6JQ6fvECAFL3GsdJJw_EVr2WsGfJ%2FpxPJoJ4QtJd0XybgguW1g9sDZ%2F_2RS2xKTbi3vGDY53rLwvRJSsCza6Q%3D",
    "dist_km": 2017,
    "primeira_vez": "2026-12-18",
    "termos": [],
@@ -47779,7 +48029,7 @@
   {
    "nome": "PNCP (Portal Nacional de Contratações Públicas)",
    "ok": true,
-   "obs": "procura parcial: 10 de 74 consultas sem resposta",
+   "obs": "procura parcial: 9 de 78 consultas sem resposta",
    "itens": 214
   },
   {
@@ -47796,8 +48046,8 @@
   {
    "nome": "PNCP – contratos e atas assinados (mapeamento)",
    "ok": true,
-   "itens": 410,
-   "parcial": "1 de 21 consultas sem resposta"
+   "obs": "atualizado uma vez por dia",
+   "itens": 410
   },
   {
    "nome": "Portal de Compras Públicas",
@@ -47933,6 +48183,6 @@
    "itens": 0
   }
  ],
- "rodada": "53195865561",
- "concluido": "2027-01-01 18:10"
+ "rodada": "53230509037",
+ "concluido": "2027-01-01 23:05"
 }
